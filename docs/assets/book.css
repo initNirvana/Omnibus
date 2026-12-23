@@ -33,3 +33,13 @@
   .md-typeset table:has(td:nth-child(4)) td:nth-child(2):has(> a:only-child) ~ td:nth-child(4) { font-size: inherit; color: inherit; }
   .md-typeset table:has(td:nth-child(4)) td:nth-child(3) > br { display: none; }
 }
+
+/* 누르면 용어집 풀이가 뜨는 말 */
+.md-typeset a.term { color: inherit; text-decoration: underline dotted var(--md-default-fg-color--light); text-underline-offset: .25em; }
+.md-typeset a.term:is(:hover, :focus-visible) { color: var(--md-typeset-a-color); }
+.term-box { position: fixed; inset: auto; margin: 0; box-sizing: border-box; width: max-content; max-width: min(28rem, calc(100vw - 16px)); max-height: 60vh; overflow: auto; padding: .7em 1em; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .3em; font-size: .75rem; color: var(--md-typeset-color); background: var(--md-default-bg-color); box-shadow: var(--md-shadow-z2); }
+.term-box p { margin: .3em 0 .5em; }
+
+/* 장별 목차의 요약 목록 */
+.md-typeset td > ul { margin: 0; }
+.md-typeset td > ul > li { margin: 0 0 .2em 1.2em; }

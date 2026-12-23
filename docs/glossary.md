@@ -1,6 +1,6 @@
 # 용어집
 
-[장별 뒷이야기](since_the_book.md)를 읽다가 막히는 말을 찾아보는 곳이다. 분야별로 나누고 그 안에서는 가나다순으로 적었다. 사이트의 검색창에 낱말을 넣으면 더 빨리 찾는다.
+[장별 뒷이야기](since_the_book.md)를 읽다가 막히는 말을 찾아보는 곳이다. 분야별로 나누고 그 안에서는 가나다순으로 적었다. 사이트에서는 본문의 점선 밑줄이 있는 말을 누르면 풀이가 바로 뜨고, 검색창에서도 찾을 수 있다.
 
 "나오는 곳"은 그 말이 나오는 대표적인 장이고, 전부는 아닐 수 있다.
 
@@ -46,7 +46,7 @@ SAT에서 절마다 변수를 3개까지만 쓰도록 제한하면 3-SAT이고, 
 
 계산하는 동안 쓰는 메모리의 양이다. 메모리는 지우고 다시 쓸 수 있지만 지나간 시간은 다시 쓸 수 없어서, 적은 공간으로도 긴 계산을 할 수 있다. $\mathrm{DSPACE}(n)$은 결정적 기계가, $\mathrm{NSPACE}(n)$은 비결정적 기계가 입력 길이 $n$에 비례하는 공간으로 푸는 문제의 모임이다.
 
-나오는 곳: [7장](updates/07_chomsky_hierarchy.md), [26장](updates/26_nondeterminism.md), [27장](updates/27_perceptrons.md), [41장](updates/41_np_completeness.md)
+나오는 곳: [7장](updates/07_chomsky_hierarchy.md), [26장](updates/26_nondeterminism.md), [41장](updates/41_np_completeness.md)
 
 ### 규칙 110 (Rule 110)
 
@@ -1606,7 +1606,7 @@ X선을 이루는 빛 알갱이(광자)를 하나씩 세는 검출기다. 기존
 
 컴퓨터가 한 번에 다루는 비트 묶음이다. 요즘 컴퓨터는 대개 64비트이고, 부호 없는 정수라면 약 1,844경까지 한 워드에 들어간다. 알고리즘 이론에서는 워드끼리의 덧셈이나 비교를 한 번의 연산으로 친다.
 
-나오는 곳: [22장](updates/22_minimum_spanning_trees.md), [35장](updates/35_sequential_sorting.md), [60장](updates/60_computer_viruses.md), [61장](updates/61_searching_strings.md)
+나오는 곳: [22장](updates/22_minimum_spanning_trees.md), [35장](updates/35_sequential_sorting.md), [61장](updates/61_searching_strings.md)
 
 ### 웨이퍼 (wafer)
 
