@@ -2,30 +2,31 @@
 
 - 원서: 9장, 56–62쪽 (1993년판)
 - 상태: `미해결, 진전`
-- 한 줄 요약: 만델브로트 집합 경계의 하우스도르프 차원이 분수가 아니라 정확히 2임이 확정되었고 국소 연결성(MLC) 추측도 Feigenbaum 점(2026 출판)까지 진전되었으나 완전 해결은 아직이며, 섭동 기법과 GPU로 딥 줌 렌더링 한계가 크게 바뀌었다.
+- 한 줄 요약: 만델브로트 집합이 어느 점 근처에서도 이어져 있다는 국소 연결성(MLC) 추측은 여러 점에서 증명되었지만 아직 미해결이다.
 
 ## 원서의 말
 
-원서는 1905년 Pierre Fatou의 복소 동역학($z = z^2 + c$)과 $|z|>2$ 발산 판정법을 소개하며, 컴퓨터가 있어도 발산까지 임의로 오래 걸리는 "까다로운 경우가 무한히 많이 남는다(an infinity of tough cases will always remain)"고 지적한다(56–59쪽). 또한 Adrien Douady와 John Hubbard가 증명한 연결성 정리를 소개하면서 만델브로트 집합을 "분수 차원을 가진 대상(an object with a fractional dimension)"인 프랙탈로 서술한다(59쪽).
+원서는 컴퓨터가 수학을 바꾼 예로 4색 정리의 컴퓨터 증명을 든다(56쪽). 이어 Pierre Fatou의 복소 동역학($z = z^2 + c$)과 $|z|>2$ 발산 판정법을 소개한다. 컴퓨터가 있어도 발산하기까지 아주 오래 걸리는 "까다로운 경우가 무한히 많이 남는다(an infinity of tough cases will always remain)"고 한다(56–59쪽). Adrien Douady와 John Hubbard의 연구에서 나온 연결성 정리를 소개하면서, 만델브로트 집합을 "분수 차원을 가진 대상(an object with a fractional dimension)"인 프랙탈이라고 부른다(59쪽).
 
-이어 150×150 화소, 최대 100회 반복의 기본 알고리즘을 제시하고, 150×150 그림 하나를 계산하는 데도 일반적으로 오랜 시간이 걸리며 고배율 확대 시 반복 횟수를 훨씬 늘려야 해 어셈블리·특수 산술 프로세서·병렬 기계에 의존해야 할 수 있다고 적는다(60–62쪽).
+그다음 150×150 화소, 최대 100회 반복의 기본 알고리즘을 제시한다. 그림 하나를 계산하는 데도 대체로 오래 걸리고, 크게 확대하면 반복 횟수를 훨씬 늘려야 한다. 더 빨리 그리려면 어셈블리나 특수 산술 프로세서, 병렬 기계를 써야 할 수도 있다고 적는다(60–62쪽).
 
 ## 연도별 변화 (1993–2026)
 
 | 연도 | 내용 | 출처 | 확인 |
 | --- | --- | --- | --- |
-| 1997 | Mikhail Lyubich가 이차 다항식의 동역학·모듈라이·강성 이론을 정립해, 유한 재규격화 가능 점에 대한 Yoccoz 정리(1990년대 초)를 넘어 무한 재규격화 가능 영역으로 국소 연결성(MLC) 연구를 확장했다. | [Lyubich, Acta Math. 1997 / arXiv:math/9309215](https://arxiv.org/abs/math/9309215) | 초록 확인 |
-| 1998 | Mitsuhiro Shishikura가 만델브로트 집합 경계($\partial M$)의 하우스도르프 차원이 분수가 아니라 정확히 **2**임을 증명한 논문을 *Annals of Mathematics*에 출판했다(프리프린트 1991년). 이는 원서(59쪽)의 "분수 차원" 설명을 정밀하게 수정하는 결과다. | [Shishikura, arXiv:math/9201282](https://arxiv.org/abs/math/9201282) · [Ann. Math. 1998](https://doi.org/10.2307/121009) | 초록 확인 |
-| 2005 | Peter Hertling이 계산 가능 해석학(computable analysis) 틀에서 만델브로트 집합의 계산 가능성을 분석해, 쌍곡성 추측(hyperbolicity conjecture)이 참이면 만델브로트 집합과 거리 함수가 계산 가능함을 보였다(온라인 공개 2004년). | [Hertling, Math. Logic Q. 2005](https://doi.org/10.1002/malq.200310124) | 2차 출처 |
-| 2012 | Xavier Buff와 Arnaud Chéritat가 양의 르베그 측도(양의 넓이)를 갖는 이차 줄리아 집합의 존재를 *Annals of Mathematics*에 증명했다. 반면 만델브로트 집합 경계 $\partial M$의 넓이가 0인지 여부는 미해결로 남았다. | [Buff & Chéritat, Ann. Math. 2012](https://annals.math.princeton.edu/2012/176-2/p01) | 초록 확인 |
-| 2013 | K. I. Martin이 *SuperFractalThing*과 함께 섭동 이론(perturbation theory)과 급수 근사(series approximation)를 만델브로트 렌더링에 대중화했다. 기준 궤도 하나만 임의 정밀도로 계산하고 인접 화소는 하드웨어 부동소수점 차이로 계산해 초고배율 렌더링 속도를 수백 배 이상 높였다. | [Claude Heiland-Allen, Deep zoom theory and practice](https://mathr.co.uk/blog/2021-05-14_deep_zoom_theory_and_practice.html) | 원문 확인 |
-| 2018 | Dzmitry Dudko와 Mikhail Lyubich가 유계 유형의 일부 위성(satellite) 재규격화 매개변수에서 만델브로트 집합의 국소 연결성(MLC)을 증명했다. | [Dudko & Lyubich, arXiv:1808.10425](https://arxiv.org/abs/1808.10425) | 초록 확인 |
-| 2026 | Dzmitry Dudko와 Mikhail Lyubich가 유계 유형의 무한 재규격화 가능 이차 다항식(고전적 Feigenbaum 점 포함)에 대해 사전 경계(a priori bounds)와 만델브로트 집합의 국소 연결성(MLC)을 증명한 논문(프리프린트 2023년)을 *Publications Mathématiques de l'IHÉS*에 출판했다. | [Dudko & Lyubich, Publ. Math. IHÉS 2026](https://doi.org/10.5802/pmihes.2) · [arXiv:2309.02107](https://arxiv.org/abs/2309.02107) | 초록 확인 |
+| 1997 | Mikhail Lyubich가 무한 재규격화 가능한 점(아무리 확대해도 작은 복사본 안에 있는 점) 가운데 일부에서 MLC를 증명했다. 나머지 점은 Yoccoz가 이미 증명했다. 첫 공개는 1993년이다. | [Lyubich, arXiv:math/9309215](https://arxiv.org/abs/math/9309215) | 초록 확인 |
+| 1998 | Mitsuhiro Shishikura가 만델브로트 집합 경계($\partial M$)의 하우스도르프 차원(복잡한 도형의 차원을 재는 방법)이 정확히 2라는 증명을 출판했다. 첫 공개는 1991년이다. 원서(59쪽)의 "분수 차원"과 달리 정수다. | [Shishikura, arXiv:math/9201282](https://arxiv.org/abs/math/9201282) · [Ann. Math. 1998](https://doi.org/10.2307/121009) | 초록 확인 |
+| 2004 | Peter Hertling이 만델브로트 집합을 원하는 정밀도로 계산할 수 있는지 따졌다. 쌍곡성 추측이 참이라면 어떤 점에서 집합까지의 거리를 계산할 수 있다. 2005년 학술지에 실렸다. | [Hertling, Math. Logic Q. 2005](https://doi.org/10.1002/malq.200310124) | 초록 확인 |
+| 2005 | Georges Gonthier와 Benjamin Werner가 원서(56쪽)가 예로 든 4색 정리의 증명을 증명 보조기(증명의 모든 단계를 검사하는 프로그램) Coq로 검증했다. | [Wikipedia, Four color theorem](https://en.wikipedia.org/wiki/Four_color_theorem) · [증명 코드](https://github.com/coq-community/fourcolor) | 2차 출처 |
+| 2012 | Xavier Buff와 Arnaud Chéritat가 넓이가 0보다 큰 이차 줄리아 집합이 있음을 증명해 *Annals of Mathematics*에 실었다. 첫 공개는 2006년이다. | [Buff & Chéritat, Ann. Math. 2012](https://annals.math.princeton.edu/2012/176-2/p01) · [arXiv:math/0605514](https://arxiv.org/abs/math/0605514) | 초록 확인 |
+| 2013 | K. I. Martin의 *SuperFractalThing*이 섭동 기법을 널리 알렸다. 한 점만 높은 정밀도로 계산하고, 나머지 화소는 그 점과의 차이만 낮은 정밀도로 계산해 깊이 확대한 그림도 빨리 그린다. | [Claude Heiland-Allen, Deep zoom theory and practice](https://mathr.co.uk/blog/2021-05-14_deep_zoom_theory_and_practice.html) | 원문 확인 |
+| 2014 | Daniel Bittner 등이 만델브로트 집합의 넓이가 약 1.68288 이하라고 계산했다. 화소를 세어 어림한 값은 약 1.50659다. 정확한 값은 모른다. | [Bittner et al., arXiv:1410.1212](https://arxiv.org/abs/1410.1212) | 원문 확인 |
+| 2018 | Dzmitry Dudko와 Mikhail Lyubich가 큰 덩어리에 붙은 위성 복사본이 유계 유형으로 이어지는 점 일부에서 MLC를 증명했다. 이런 종류로는 첫 사례다. | [Dudko & Lyubich, arXiv:1808.10425](https://arxiv.org/abs/1808.10425) | 초록 확인 |
+| 2023 | Geoffrey Irving이 만델브로트 집합의 연결성 증명을 증명 보조기 Lean으로 검증했다. 원서(59쪽)가 소개한 정리다. | [공개 글](https://leanprover-community.github.io/archive/stream/116395-maths/topic/Mandelbrot.20connectedness.html) · [증명 코드](https://github.com/girving/ray) | 원문 확인 |
+| 2026 | Dudko와 Lyubich가 고전적인 점을 포함한 Feigenbaum 점들에서 MLC를 증명한 논문을 출판했다. 첫 공개는 2023년이다. 같은 해 Kahn 등 세 사람도 다른 부류의 점에서 MLC를 증명했다고 발표했다. 이 논문은 사전 공개본이라 검증 중이다. | [Dudko & Lyubich, Publ. Math. IHÉS 2026](https://doi.org/10.5802/pmihes.2) · [Kahn et al., arXiv:2606.27272](https://arxiv.org/abs/2606.27272) | 초록 확인 |
 
 ## 2026년 12월 현재
 
-원서(59쪽)가 Douady와 Hubbard의 연결성 정리를 소개하며 다룬 복소 동역학 분야는 지난 30여 년간 크게 진전되었지만, 핵심 미해결 문제인 **만델브로트 집합의 국소 연결성(MLC) 추측**, **경계 $\partial M$의 넓이가 0인지 여부**, 그리고 **쌍곡성 추측**(및 이에 연동된 무조건적 계산 가능성)은 2026년 12월 현재 여전히 완전히 풀리지 않았다. 다만 2026년 출판된 Dudko–Lyubich의 Feigenbaum 점 MLC 증명으로 오랫동안 난관으로 꼽히던 핵심 계층 하나가 해결되었다.
+만델브로트 집합이 연결되어 있다는 것은 원서가 나올 때 이미 증명되어 있었다(59쪽). 더 강한 성질인 MLC 추측은 아직 풀리지 않았다. Dudko가 2025년 12월에 쓴 [정리 글](https://arxiv.org/abs/2512.24171)은 남은 일을 두 가지로 나눈다. MLC가 참이면 쌍곡성 추측도 참이 되고, Hertling의 결과에 따라 거리도 계산할 수 있게 된다. 집합의 정확한 넓이도 모르며, 경계의 넓이가 0인지도 확인되지 않았다.
 
-원서(59쪽)의 "분수 차원" 서술과 달리, 만델브로트 집합 경계의 하우스도르프 차원은 평면과 같은 정수 2임이 1998년 공식 출판으로 확정되었다.
-
-계산 측면에서는 원서(61–62쪽)가 150×150 화소 그림 하나에도 오랜 시간이 걸린다고 적었던 한계가 GPU 병렬화와 섭동 이론(2013)·후속 이변수 선형 근사(BLA) 기법으로 근본적으로 바뀌어, 일반 개인용 컴퓨터에서도 극한 배율의 만델브로트 집합을 탐색할 수 있게 되었다.
+그림을 그리는 일은 훨씬 쉬워졌다. 원서(61–62쪽)는 150×150 화소 그림 하나에도 오래 걸린다고 했다. 지금은 섭동 기법도 있고 [이변수 선형 근사(BLA)](https://mrob.com/pub/muency/bivariatelinearapproximati.html)처럼 반복을 건너뛰는 기법도 있다. [GPU로 그리는 프로그램](https://github.com/KiranWells/corgi)은 $10^{250}$배가 넘는 확대 그림도 만든다.

@@ -2,29 +2,32 @@
 
 - 원서: 60장, 396–402쪽 (1993년판)
 - 상태: `전제 바뀜`
-- 한 줄 요약: ROM 불감염·파괴자 동기·메인프레임 전용 웜이라는 원서의 전제는 UEFI 펌웨어 부트킷과 랜섬웨어·국가 배후 사이버전 생태계로 깨졌으며, 끝없는 공방전 예측은 그대로 현실화되었다.
+- 한 줄 요약: 감염될 수 없다던 시작 프로그램이 공격받았고, 웜은 대형 컴퓨터를 넘어 개인용 컴퓨터와 작은 기기로 퍼졌다.
 
 ## 원서의 말
 
-원서는 1980년대 초부터 마이크로컴퓨터를 공격한 DOS 기반 파일 감염형·부트 섹터·메모리 상주 바이러스를 설명한다(396–400쪽). 부팅 단계별 감염 지점을 나열하면서 **"하드웨어의 읽기 전용 메모리(ROM)에 저장된 초기 루틴은 한 번 설치되면 감염될 수 없다. 애초에 그런 메모리에는 쓸 수 없기 때문이다(The primary routines, stored in the read-only memory (ROM) portion of the computer hardware, cannot be infected once they are installed. After all, such memory cannot be written on.)"**라고 단언한다(399쪽).
+원서는 1980년대 초부터 마이크로컴퓨터를 공격한 바이러스를 설명한다. 바이러스는 프로그램 파일이나 디스크의 부트 섹터에 숨거나 메모리에 눌러앉는다(396–400쪽). 부팅 과정에서 감염될 수 있는 곳을 짚으면서, 읽기 전용 메모리(ROM)에 든 첫 루틴은 한번 설치되면 감염될 수 없다고 말한다. 내용을 고쳐 쓸 수 없는 메모리이기 때문이다(399쪽).
 
-바이러스의 목적에 대해서는 13일의 금요일 트리거 폭탄(파일 삭제)이나 성가신 메시지 출력 등 "소프트웨어 파괴자(software vandal)의 감정적 만족(emotional payoff)"으로 설명한다(400–401쪽). 또한 바이러스(DOS 등 숙주 환경 의존)와 웜(독립 실행, "일반적으로 마이크로컴퓨터가 아니라 메인프레임을 감염"시키며 1988년 인터넷 모리스 웜이 대표적)을 구분한다(401쪽). 끝으로 Fred Cohen과 Eugene Spafford의 연구를 인용해 **"모든 시스템에는 침투 경로가 있고, 모든 바이러스에는 방어책이 있다(For every system there is a way in, for every virus there is a defence)"**는 끝없는 공방전 전망을 제시한다(401쪽).
+바이러스를 만드는 이유로는 소프트웨어를 망가뜨리는 사람이 얻는 "감정적 보상(emotional payoff)"을 든다(400쪽). 바이러스와 웜도 구분한다. 바이러스는 DOS 같은 환경에 기대어 퍼지고, 웜은 독립된 프로그램으로 보통 마이크로컴퓨터가 아니라 메인프레임(대형 컴퓨터)을 감염시킨다. 1988년의 인터넷 웜은 단어 목록으로 비밀번호를 맞혔다(401쪽). Cohen과 Spafford 같은 연구자의 장기 전망은 이렇게 요약한다. 어떤 시스템이든 들어가는 길이 있고, 어떤 바이러스든 막는 방법이 있다(401쪽).
 
 ## 연도별 변화 (1993–2026)
 
 | 연도 | 내용 | 출처 | 확인 |
 | --- | --- | --- | --- |
-| 1998 | 대만에서 제작된 **CIH(체르노빌)** 바이러스가 재기록 가능한 플래시 BIOS를 덮어써 메인보드를 부팅 불능 상태로 만들었다. 하드웨어 초기 부팅 코드는 쓸 수 없어 감염 불가능하다던 원서 399쪽의 전제가 플래시 ROM 보급과 함께 깨지기 시작했다. | [Wikipedia, CIH (computer virus)](https://en.wikipedia.org/wiki/CIH_(computer_virus)) | 2차 출처 |
-| 2000–2003 | **ILOVEYOU**(2000) 이메일 웜과 **SQL Slammer**(2003) 네트워크 웜 등이 전 세계 PC와 윈도우 서버를 수 시간~수십 분 만에 마비시켰다. 개인용 컴퓨터가 인터넷에 상시 연결되면서 "웜은 주로 메인프레임을 감염시킨다"는 원서 401쪽의 구분이 사실상 소멸했다. | [Wikipedia, ILOVEYOU](https://en.wikipedia.org/wiki/ILOVEYOU), [Wikipedia, SQL Slammer](https://en.wikipedia.org/wiki/SQL_Slammer) | 2차 출처 |
-| 2010 | 에어갭 산업제어시스템(PLC)과 이란 나탄즈 핵시설의 원심분리기를 표적으로 삼은 **Stuxnet**이 공개되었다. 다수의 제로데이 취약점과 탈취된 디지털 인증서를 결합해 물리적 설비를 파괴한 최초의 국가 배후 사이버 무기로, "감정적 만족을 노린 파괴자"(400쪽)의 시대가 끝났음을 보여 주었다. | [Wikipedia, Stuxnet](https://en.wikipedia.org/wiki/Stuxnet) | 2차 출처 |
-| 2017 | **WannaCry**가 SMBv1 취약점(MS17-010, EternalBlue)을 이용한 자동 전파 웜 기능과 파일 암호화 금전 갈취(랜섬웨어)를 결합해 전 세계 병원·기업·기관을 동시 마비시켰다. 같은 해 파괴형 와이퍼 NotPetya도 대규모 피해를 일으켰다. | [CISA, Indicators Associated With WannaCry Ransomware (2017-05-12)](https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware) | 원문 확인 |
-| 2018 | ESET가 실제 공격(Sednit/APT28)에서 사용된 최초의 야생 **UEFI 펌웨어 루트킷 LoJax**를 공개했다. 메인보드 SPI 플래시 메모리에 악성 UEFI 모듈을 심어 하드디스크 교체나 OS 재설치 후에도 생존함으로써, 원서 399쪽의 ROM 불감염 가정이 완전히 무너졌다. | [ESET WeLiveSecurity, LoJax: First UEFI rootkit found in the wild (2018-09-27)](https://www.welivesecurity.com/2018/09/27/lojax-first-uefi-rootkit-found-wild-courtesy-sednit-group/) | 원문 확인 |
-| 2020 | **SolarWinds** 빌드 파이프라인을 변조해 정상 서명된 소프트웨어 업데이트에 백도어를 심은 공급망 공격이 드러났다. 개별 실행 파일 감염(398–399쪽)에서 신뢰 체인 자체를 침해하는 형태로 공격 면이 이동했다. | [Wikipedia, 2020 United States federal government data breach](https://en.wikipedia.org/wiki/2020_United_States_federal_government_data_breach) | 2차 출처 |
-| 2023 | ESET가 최신 패치가 적용된 Windows 11에서 **UEFI Secure Boot**까지 우회(CVE-2022-21894 악용)해 BitLocker·HVCI·Defender를 무력화하는 야생 UEFI 부트킷 **BlackLotus**를 확인했다. | [ESET WeLiveSecurity, BlackLotus UEFI bootkit: Myth confirmed (2023-03-01)](https://www.welivesecurity.com/2023/03/01/blacklotus-uefi-bootkit-myth-confirmed/) | 원문 확인 |
-| 2021–2026 | 암호화·데이터 탈취·협박을 분업화한 **서비스형 랜섬웨어(RaaS)**가 산업화되어 의료·에너지·인프라에 반복적 타격을 입히고 있다(미국 CISA의 `#StopRansomware` 상시 대응 체계 등). 정적 시그니처 탐지(402쪽 문제 2–3)는 파일리스(fileless) 공격과 다형성 멀웨어 앞에서 한계를 보이며 EDR·행위 탐지·AI 기반 방어와 공격의 공방으로 이어지고 있다. | [CISA, Stop Ransomware](https://www.cisa.gov/stopransomware), [Wikipedia, Ransomware](https://en.wikipedia.org/wiki/Ransomware) | 원문 확인 |
+| 1998 | 대만에서 CIH(체르노빌) 바이러스가 발견되었다. 정해진 날이 되면 디스크를 덮어쓰고, 일부 컴퓨터에서는 메인보드의 플래시 BIOS까지 덮어써 켜지지 않게 만들었다. 시작 프로그램을 고쳐 쓸 수 있는 메모리에 담게 되면서 399쪽의 전제가 깨졌다. | [F-Secure, CIH](https://www.f-secure.com/v-descs/cih) | 원문 확인 |
+| 1999 | 멜리사 바이러스가 워드 문서의 매크로에 숨어 전자우편으로 퍼졌다. 주소록마다 앞의 50개 주소로 자신을 보냈다. 원서가 꼽은 감염 대상(400쪽)은 디스크와 프로그램이고, 문서는 없었다. | [CERT 권고문 CA-99-04](https://minnie.tuhs.org/ftp/pub/cert/cert_advisories/CA-99-04-Melissa-Macro-Virus.txt) | 원문 확인 |
+| 2000–2003 | 전자우편 웜 ILOVEYOU(2000)는 주소록의 모든 주소로 자신을 보냈다. SQL 슬래머(2003)는 취약한 컴퓨터 가운데 90%가 넘는 수를 10분 만에 감염시켰다. 표적은 Microsoft의 데이터베이스가 도는 서버와 개인용 컴퓨터였다. 웜은 주로 메인프레임을 감염시킨다는 401쪽의 구분과 맞지 않는다. | [CERT 권고문 CA-2000-04](https://attrition.org/security/advisory/cert/cert-advisory/CA-00.04.windows), [Moore et al., CAIDA (2003)](https://www.caida.org/catalog/papers/2003_sapphire/) | 원문 확인 (ILOVEYOU), 초록 확인 (슬래머) |
+| 2010 | 스턱스넷이 발견되었다. 이동식 디스크와 내부망으로 퍼져 산업 설비의 제어 장치를 몰래 다시 프로그래밍했고, 감염은 이란에 몰려 있었다. 원서의 "감정적 보상"(400쪽)으로는 설명하기 어려운 공격이다. | [Symantec, W32.Stuxnet Dossier](https://css.csail.mit.edu/6.566/2018/readings/stuxnet.pdf) | 원문 확인 |
+| 2016 | 미라이가 카메라와 공유기 같은 기기를 최대 약 60만 대 감염시켰다. 미리 정한 아이디와 비밀번호 62쌍을 시도했다. 1988년 웜(401쪽)의 비밀번호 추측이 작은 기기에서 다시 통했다. | [Antonakakis et al., USENIX Security 2017](https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/antonakakis) | 원문 확인 |
+| 2017 | 워너크라이가 윈도우의 파일 공유(SMB) 취약점을 타고 퍼지며 파일을 암호화하고 돈을 요구했다. 같은 해 데이터를 망가뜨리는 NotPetya도 큰 피해를 냈다. | [CISA 경보 (2017-05-12)](https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware) | 원문 확인 (워너크라이) |
+| 2018 | ESET이 실제 공격에서 발견된 첫 UEFI 루트킷(시작 펌웨어에 숨는 악성 코드) LoJax를 공개했다. 메인보드의 플래시 메모리에 들어 있어 운영체제를 다시 깔거나 하드디스크를 바꿔도 남는다. 399쪽에서 안전하다던 자리에 악성 코드가 숨게 되었다. | [ESET, LoJax (2018-09-27)](https://www.welivesecurity.com/2018/09/27/lojax-first-uefi-rootkit-found-wild-courtesy-sednit-group/) | 원문 확인 |
+| 2020 | 솔라윈즈의 관리 소프트웨어 Orion에 백도어가 심긴 사실이 드러났다. 이용자는 정상 제품을 받으면서 백도어도 함께 받았다. 파일을 하나씩 감염시키는 방식(398–399쪽)과 달리 배포 과정을 노렸다. | [CISA AA20-352A](https://www.cisa.gov/news-events/cybersecurity-advisories/aa20-352a) | 원문 확인 |
+| 2021–2026 | 악성 코드를 빌려주고 역할을 나눠 돈을 버는 서비스형 랜섬웨어가 퍼졌다. 미국과 영국, 호주의 기관이 2022년에 함께 경고했고, CISA는 대응 안내를 계속 제공한다. | [CISA AA22-040A (2022)](https://www.cisa.gov/uscert/ncas/alerts/aa22-040a), [CISA, Stop Ransomware](https://www.cisa.gov/stopransomware) | 원문 확인 |
+| 2023 | ESET이 UEFI 부트킷 BlackLotus를 분석했다. 시작할 때 서명을 확인하는 Secure Boot를 우회해, 최신 업데이트를 마친 윈도우 11에서도 동작했다. | [ESET, BlackLotus (2023-03-01)](https://www.welivesecurity.com/2023/03/01/blacklotus-uefi-bootkit-myth-confirmed/) | 원문 확인 |
+| 2025 | 샤이훌루드 웜이 자바스크립트 저장소 npm의 패키지 500개 이상을 감염시켰다. 훔친 개발자 인증 정보로 다른 패키지에 자신을 넣었다. 디스크에서 다음 파일을 찾던 바이러스(398쪽)처럼 저장소에서 다음 패키지를 찾는다. | [CISA 경보 (2025-09-23)](https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem) | 원문 확인 |
 
 ## 2026년 12월 현재
 
-원서가 1993년 기준으로 세웠던 세 가지 전제—① ROM 초기 부팅 루틴은 쓸 수 없어 감염 불가능하다(399쪽), ② 바이러스는 파괴자의 감정적 만족을 위한 것이다(400쪽), ③ 웜은 메인프레임 중심이다(401쪽)—는 모두 뒤집혔다. 플래시 가능한 BIOS/UEFI 보급 이후 LoJax(2018)와 BlackLotus(2023) 같은 펌웨어 루트킷·부트킷이 실전에 등장했고, 멀웨어 생태계는 개인 파괴자에서 조직화된 금전적 랜섬웨어(RaaS)와 국가 배후 공급망·인프라 공격으로 재편되었다.
+원서의 설명 가운데 세 가지는 이제 맞지 않는다. 시작 프로그램은 고쳐 쓸 수 있는 메모리에 담기면서 감염될 수 있게 되었다(399쪽). 악성 코드를 만드는 이유는 감정적 보상(400쪽)에서 돈과 산업 설비 파괴로 넓어졌다. 웜은 메인프레임(401쪽)보다 개인용 컴퓨터와 서버, 작은 기기에서 더 큰 문제가 되었다.
 
-반면 원서가 Cohen과 Spafford를 통해 제시한 **"모든 시스템에는 침투 경로가 있고, 모든 바이러스에는 방어책이 있다"**는 장기 전망(401쪽)과(이론적으로는 Fred Cohen이 1980년대에 보인 일반 바이러스 탐지의 결정 불가능성과 맞물려) 끝없는 공방 구도는 2026년 12월 현재도 정확히 유지되고 있다. 하드웨어 신뢰 루트(TPM·Secure Boot), 메모리 안전 언어, 코드 서명, 행위 기반 EDR과 AI 방어가 고도화되었지만, 취약점 악용·공급망 침해·AI 지원 공격 역시 함께 진화하며 공방은 계속되고 있다.
+들어가는 길과 막는 방법이 끝없이 맞선다는 전망(401쪽)은 지금도 맞다. Secure Boot 같은 방어가 나오자 BlackLotus처럼 이를 우회하는 공격이 뒤따랐다.

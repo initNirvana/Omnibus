@@ -2,26 +2,30 @@
 
 - 원서: 12장, 77–81쪽 (1993년판)
 - 상태: `진전, 기록 경신`
-- 한 줄 요약: 원서가 소개한 마리너 탐사선의 `(32, 5)` 리드-뮬러 부호 계열은 2023년 모든 대칭 채널에서 섀넌 용량에 도달함이 증명되었고, 심우주 원격 측정은 터보·LDPC 부호와 267 Mbps 광통신으로 발전했다.
+- 한 줄 요약: 매리너 탐사선이 쓴 리드-멀러 부호가 섀넌 한계에 도달한다는 증명이 2023년에 나왔다. 오래 비어 있던 668차 아다마르 행렬은 2026년에 채워졌다.
 
 ## 원서의 말
 
-원서는 화성 정찰 탐사선 마리너(Mariner) 시리즈가 32단계 회색조 화소(5비트)를 지구로 전송할 때 32비트 부호어로 확장하는 `(32, 5)` 리드-뮬러(Reed-Muller) 부호를 사용했다고 설명한다(77–78쪽). 이 부호는 아다마르 행렬의 재귀 정의 $H_{n+1} = H_n \otimes H_1$에서 유도한 $M_5$의 행들로 구성되며, 임의의 두 부호어 사이 해밍 거리가 $d = 16$이므로 최대 $\lfloor(d-1)/2\rfloor = 7$개의 오류를 정정하고 15개까지 검출할 수 있다(78–80쪽).
+원서는 화성 탐사선 매리너(Mariner)가 화소 하나를 32단계 회색(5비트)으로 나타낸 뒤 32비트 부호어로 늘려 보냈다고 설명한다(77–78쪽). 사실상 `(32, 5)` 리드-멀러(Reed-Muller) 부호다. 이 부호는 아다마르 행렬, 곧 성분이 +1과 -1이고 서로 다른 두 행이 늘 직교하는 행렬에서 나온다. 작은 행렬을 두 배씩 키우는 식 $H_{n+1} = H_n \otimes H_1$로 $H_5$를 만들고, 1을 0으로, -1을 1로 바꾸면 $M_5$가 된다. $M_5$의 행이 부호어다. 어느 두 부호어를 골라도 해밍 거리가 $d = 16$이라 오류를 최대 $\lfloor(d-1)/2\rfloor = 7$개까지 고치고 15개까지 알아챈다(78–80쪽).
 
-또한 후기 마리너 임무의 전송 속도는 초당 16,000비트 이상(초당 500화소)에 달했으며, 지상국에서는 이산 고속 푸리에 변환(FFT, 32장)을 구현한 특수 목적 컴퓨터로 실시간 복호를 수행했다고 전한다(80쪽).
+신호는 초당 16,000비트가 넘게 들어왔고 화소로는 초당 500개쯤이었다. 후기 매리너 임무에서는 이산 고속 푸리에 변환(32장)을 하는 전용 컴퓨터로 부호를 풀었다(80쪽).
 
 ## 연도별 변화 (1993–2026)
 
 | 연도 | 내용 | 출처 | 확인 |
 | --- | --- | --- | --- |
-| 1999–2011 | 국제 우주 데이터 시스템 자문위원회(CCSDS)가 심우주 원격 측정 표준(`CCSDS 131.0-B`)에 터보 부호(1999년 이후)와 저밀도 패리티 검사(LDPC) 부호(2006–2011년)를 편입해 기존 리드-뮬러·길쌈·리드-솔로몬 계열보다 섀넌 한계에 훨씬 가까운 심우주 채널 부호화를 표준화했다(2025년 4월 개정 `131.0-B-5` 유지). | [CCSDS, *TM Synchronization and Channel Coding* (131.0-B-5)](https://ccsds.org/Pubs/131x0b5.pdf) | 2차 출처 |
-| 2016 | 쿠데카르(Kudekar)·쿠마르·몬델리·피스터·샤쇼을루·우르반케가 1954년 제안된 리드-뮬러 부호가 이중 추이 대칭성(doubly transitive symmetry)을 통해 이진 소거 채널(BEC)에서 최대 사후 확률(MAP) 복호로 섀넌 용량에 도달함을 증명했다(2017년 *IEEE Trans. Info. Theory* 게재). | [Kudekar et al., *Reed-Muller Codes Achieve Capacity on Erasure Channels* (arXiv:1601.04689)](https://arxiv.org/abs/1601.04689) | 초록 확인 |
-| 2021–2023 | 리브스(Reeves)와 피스터(Pfister)가 모든 이진 무기억 대칭(BMS) 채널에서 리드-뮬러 부호가 용량 미만의 모든 전송률에 대해 비트 오류 확률이 0으로 수렴함을 증명했다(2023년 *IEEE Trans. Info. Theory* 채택). | [Reeves & Pfister, *Reed-Muller Codes on BMS Channels Achieve Vanishing Bit-Error Probability for All Rates Below Capacity* (arXiv:2110.14631)](https://arxiv.org/abs/2110.14631) | 초록 확인 |
-| 2023 | 아베(Abbe)와 샌던(Sandon)이 재귀적 부스팅과 불 푸리에 해석을 이용해 리드-뮬러 부호가 모든 대칭 채널에서 블록 오류 확률까지 0으로 수렴하며 섀넌 용량에 도달한다는 70년 묵은 추측을 완전히 증명했다. | [Abbe & Sandon, *A proof that Reed-Muller codes achieve Shannon capacity on symmetric channels* (arXiv:2304.02509)](https://arxiv.org/abs/2304.02509) | 초록 확인 |
-| 2023–2025 | NASA 프시케(Psyche) 탐사선의 심우주 광통신 실험(DSOC)이 2023년 12월 1,900만 마일 이상 거리에서 최고 267 Mbps로 초고화질 영상을 전송하고, 2024년 12월 3억 700만 마일 거리 다운링크를 달성한 뒤 2025년 9월 총 65회 교신(누적 13.6 테라비트)으로 임무를 마쳤다. 원서가 든 마리너의 16,000 bps보다 16,000배 이상 높은 속도다. | [NASA JPL, *NASA's Deep Space Communications Demo Exceeds Project Expectations* (2025-09-18)](https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/deep-space-optical-communications-dsoc/nasas-deep-space-communications-demo-exceeds-project-expectations/) | 원문 확인 |
+| 1999–2011 | 우주 데이터 통신 표준을 정하는 CCSDS가 심우주 통신에 터보 부호를 넣었고, 2011년 8월에는 LDPC(저밀도 패리티 검사) 부호 9종을 더했다. 둘 다 이전 부호보다 섀넌 한계에 가깝다. 2004년에 발사된 수성 탐사선 메신저가 터보 부호를 주 통신에 쓴 첫 임무다. | [심우주 통신 부호의 역사 (Entropy, 2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11353454/), [CCSDS 131.0-B-5 (2023-09)](https://ccsds.org/Pubs/131x0b5.pdf) | 원문 확인 |
+| 2005 | 하라가니(Kharaghani)와 타이페레자이(Tayfeh-Rezaie)가 428차 아다마르 행렬을 만들었다. 이때부터 행렬이 있는지 모르는 가장 작은 차수는 668이 되었다. 원서의 두 배 키우기로는 2의 거듭제곱 차수만 나온다. 4의 배수마다 하나씩 있다는 것이 아다마르 추측이다. | [Egan 등, *Recent progress in the construction of Hadamard matrices* (arXiv:2610.27175)](https://arxiv.org/abs/2610.27175) | 2차 출처 |
+| 2016 | 쿠데카르(Kudekar) 등이 리드-멀러 부호가 이진 소거 채널(비트가 뒤바뀌지 않고 지워지기만 하는 통신로)에서 섀넌 용량에 도달함을 증명했다. 부호의 대칭성만으로 증명했으며, 가능성이 가장 큰 부호어를 고르는 최적 복호를 쓸 때의 결과다. | [Kudekar et al., *Reed-Muller Codes Achieve Capacity on Erasure Channels* (arXiv:1601.04689)](https://arxiv.org/abs/1601.04689) | 초록 확인 |
+| 2021–2023 | 리브스(Reeves)와 피스터(Pfister)가 비트가 뒤바뀌는 채널까지 결과를 넓혔다. 이진 무기억 대칭 채널(BMS)에서 전송률이 용량보다 낮기만 하면 비트 오류 확률이 0에 가까워진다. | [Reeves & Pfister, *Reed-Muller Codes on BMS Channels* (arXiv:2110.14631)](https://arxiv.org/abs/2110.14631) | 초록 확인 |
+| 2023 | 아베(Abbe)와 샌던(Sandon)이 비트뿐 아니라 부호어 전체의 오류 확률도 0에 가까워진다는 증명을 냈다. 리드-멀러 부호가 대칭 채널에서 섀넌 용량에 도달한다는 오랜 추측의 증명을 마무리한 논문이다. | [Abbe & Sandon, *A proof that Reed-Muller codes achieve Shannon capacity on symmetric channels* (arXiv:2304.02509)](https://arxiv.org/abs/2304.02509) | 초록 확인 |
+| 2023–2025 | NASA 프시케(Psyche) 탐사선이 레이저 통신을 시험했다. 2023년 12월에는 1,900만 마일 넘는 거리에서 최고 267 Mbps로 영상을 보냈다. 원서가 적은 매리너의 16,000 bps보다 16,000배 넘게 빠르다. 2024년 12월에는 3억 700만 마일 거리에서도 자료를 받았고, 2025년 9월에 65번째 교신으로 시험을 마쳤다고 발표했다(모두 13.6테라비트). | [NASA, *Deep Space Communications Demo Exceeds Project Expectations* (2025-09-18)](https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/deep-space-optical-communications-dsoc/nasas-deep-space-communications-demo-exceeds-project-expectations/) | 원문 확인 |
+| 2026 | 8월 12일 알푀게(Alpöge) 등 세 명이 668차를 포함해 2000 아래에서 비어 있던 12개 차수의 아다마르 행렬을 모두 공개했다. Epoch AI는 사람과 AI(Claude)가 함께 푼 문제로 분류했다. 다른 수학자들이 행렬을 직접 곱해 맞는지 확인했다. | [Egan 등 (arXiv:2610.27175)](https://arxiv.org/abs/2610.27175), [Epoch AI](https://epoch.ai/frontiermath/open-problems/hadamard) | 원문 확인 |
 
 ## 2026년 12월 현재
 
-원서가 해밍 거리와 아다마르 행렬의 대표 사례로 든 리드-뮬러 부호는 단순한 초창기 우주 탐사 부호에 머물지 않고, 2016년 소거 채널 돌파와 2023년 일반 대칭 채널 증명을 거쳐 섀넌 용량에 도달하는 결정적 대수 부호임이 이론적으로 확정되었다. 다만 아베-샌던 등의 증명은 최대 사후 확률 복호 기준이므로, 모든 전송률에서 섀넌 용량에 도달하는 실용적 다항 시간 복호 알고리즘의 설계는 후속 연구 과제로 남아 있다.
+리드-멀러 부호는 옛 우주 탐사용 부호로 끝나지 않았다. 2016년 소거 채널, 2023년 대칭 채널에서 섀넌 용량에 도달한다는 증명이 나왔다. 하지만 용량 가까이에서도 빠르게 푸는 복호법은 아직 없다. 아베와 샌던도 이를 남은 문제 가운데 가장 큰 것으로 꼽는다.
 
-심우주 통신 실무에서는 원서 시대의 `(32, 5)` 리드-뮬러 부호와 16,000 bps 전파 원격 측정에서 벗어나, CCSDS 표준 터보·LDPC 부호와 2023–2025년 프시케 DSOC로 검증된 수백 Mbps급 심우주 광통신으로 무게중심이 옮겨갔다.
+아다마르 행렬이 있는지 모르는 가장 작은 차수는 [12월 13일 판 조사 논문](https://arxiv.org/abs/2610.27175v3) 기준으로 3452다. 10,000까지는 61개가 남았고 아다마르 추측은 미해결이다.
+
+[2024년에 나온 역사 논문](https://pmc.ncbi.nlm.nih.gov/articles/PMC11353454/)은 매리너 6, 7, 9호가 64단계 회색과 `(32, 6)` 부호를 썼다고 적는다. 원서의 `(32, 5)`와 다르다.

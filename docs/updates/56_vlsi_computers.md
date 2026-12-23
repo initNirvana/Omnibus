@@ -1,31 +1,32 @@
 # 56장. VLSI 컴퓨터 (VLSI Computers)
 
 - 원서: 56장, 368–373쪽 (1993년판)
-- 상태: `기록 경신, 전제 바뀜`
-- 한 줄 요약: 원서가 묘사한 3층 평면 실리콘·알루미늄·수천 소자 칩은 구리 다층 배선, High-k 금속 게이트, 3차원 GAA 트랜지스터, EUV 노광, 칩렛 패키징을 거쳐 단일 패키지 수천억~수조 트랜지스터 시대로 바뀌었다.
+- 상태: `전제 바뀜, 기록 경신`
+- 한 줄 요약: 원서가 설명한 알루미늄 배선, 폴리실리콘 게이트, 평면 트랜지스터는 첨단 칩에서 모두 다른 것으로 바뀌었다.
 
 ## 원서의 말
 
-원서는 VLSI 칩의 물리 구조를 알루미늄 금속층(최상단), 폴리실리콘 게이트층(중간), 도핑된 단결정 실리콘 확산층(하단)의 3층 평면 기판과 그 사이의 이산화규소($\text{SiO}_2$) 절연막으로 설명한다(368–369쪽). 폴리실리콘 경로가 확산 경로를 가로지르면 평면 MOSFET 트랜지스터가 형성되며, 이를 조합해 인버터와 NAND 게이트를 구현한다(369–371쪽).
+원서는 VLSI 칩을 세 층으로 설명한다. 맨 위는 알루미늄 같은 금속, 가운데는 폴리실리콘, 맨 아래는 불순물을 넣은 단결정 실리콘(확산층)이다. 층 사이에는 이산화규소($\text{SiO}_2$) 절연막이 있다(368쪽). 폴리실리콘 길이 확산층의 길을 가로지르면 트랜지스터가 되고, 이것을 모아 인버터와 NAND 게이트를 만든다(369–371쪽).
 
-제조 공정과 규모에 대해 원서는 지름이 몇 센티미터이고 두께가 몇 밀리미터인 웨이퍼 위에 사진 마스크와 노광·식각으로 회로를 수백 개 복제하며, "각 회로는 폭이 몇 밀리미터에 불과하지만 **수천 개의 논리 소자(several thousand logic components)**를 담을 수 있다"고 기술한다(372쪽). 완성된 웨이퍼를 개별 칩으로 절단한 뒤 플라스틱 패키지에 접착하고 미세 전선(와이어 본딩)으로 외부 핀에 연결하는 것으로 공정을 마무리한다(373쪽).
+웨이퍼(칩을 찍어 내는 얇은 실리콘 판)는 폭이 몇 센티미터, 두께가 몇 밀리미터다. 여기에 사진 마스크로 빛을 쬐어 같은 회로 수백 개를 새긴다. 회로 하나는 폭이 몇 밀리미터에 불과해도 논리 부품 수천 개를 담을 수 있다(372쪽). 다 만든 웨이퍼는 회로별로 잘라 플라스틱 패키지에 붙이고 가는 전선으로 핀에 잇는다(373쪽).
 
 ## 연도별 변화 (1993–2026)
 
 | 연도 | 내용 | 출처 | 확인 |
 | --- | --- | --- | --- |
-| 1997 | IBM이 원서(368, 373쪽)의 알루미늄 금속 배선을 대체하는 구리(Copper) 인터커넥트 공정(CMOS 7S)을 발표·상용화했다. 이후 첨단 로직 칩은 단일 금속층이 아닌 15층 이상의 다층 구리·코발트·루테늄 배선 스택으로 확장되었다. | [Wikipedia, Copper interconnects](https://en.wikipedia.org/wiki/Copper_interconnect) | 2차 출처 |
-| 2000년대 초 | 웨이퍼 직경이 원서의 "몇 센티미터"(372쪽) 및 1990년대 200mm에서 **300mm(12인치)** 표준으로 전환되어 대량 양산 기반이 정착되었다. | [Wikipedia, Extreme ultraviolet lithography](https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography) | 2차 출처 |
-| 2007 | Intel이 45nm 공정에 하프늄 기반 **High-k 절연막과 금속 게이트(HKMG)**를 도입하면서, 원서(368–370쪽)의 핵심 재료였던 이산화규소($\text{SiO}_2$) 게이트 절연막과 폴리실리콘 게이트 조합이 누설 전류 한계로 교체되었다. | [Wikipedia, High-κ dielectric](https://en.wikipedia.org/wiki/High-%CE%BA_dielectric) | 2차 출처 |
-| 2011 | Intel이 22nm 공정에 3차원 **Tri-Gate(FinFET)** 트랜지스터를 양산 적용하면서, 원서(369–370쪽)가 그린 평면(planar) 채널 구조가 3차원 핀(fin) 구조로 전환되었다. | [Wikipedia, FinFET](https://en.wikipedia.org/wiki/FinFET) | 2차 출처 |
-| 2019 | TSMC(N7+)와 삼성전자가 13.5nm 파장의 **극자외선(EUV) 리소그래피**를 7nm급 양산에 최초 도입하며 미세 회로의 광학 노광 한계를 돌파했다. | [Wikipedia, Extreme ultraviolet lithography](https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography) | 2차 출처 |
-| 2022 | 삼성전자가 2022년 6월 30일 3nm 공정에서 채널 사면을 게이트로 감싸는 **GAA(Gate-All-Around) 나노시트(MBCFET)** 트랜지스터 양산을 세계 최초로 개시했다. | [Samsung Newsroom, 3nm GAA 생산 개시 (2022-06-30)](https://news.samsung.com/global/samsung-begins-chip-production-using-3nm-process-technology-with-gaa-architecture) | 원문 확인 |
-| 2024 | 단일 칩·와이어 본딩(373쪽)의 한계를 넘는 초대규모 집적이 본격화되었다. NVIDIA는 듀얼 다이·2.5D 첨단 패키징으로 **2,080억 트랜지스터**를 집적한 Blackwell GPU(TSMC 4NP)를 발표했고, Cerebras는 300mm 웨이퍼 전체를 하나의 프로세서로 쓰는 5nm **4조 트랜지스터** WSE-3(90만 코어, 44GB 온칩 SRAM)를 공개했다. 같은 시기 ASML의 0.55 NA **High-NA EUV(TWINSCAN EXE:5000)** 장비가 초기 도입되었다. | [NVIDIA Newsroom, Blackwell 발표 (2024-03-18)](https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing), [Cerebras, WSE-3 발표 (2024)](https://www.cerebras.ai/press-release/cerebras-announces-third-generation-wafer-scale-engine), [ASML, TWINSCAN EXE:5000](https://www.asml.com/en/products/euv-lithography-systems/twinscan-exe-5000) | 원문 확인 |
-| 2025 | Intel 18A(RibbonFET GAA + 후면 전력 공급 PowerVia)와 TSMC N2(2nm급 GAA 나노시트)가 양산 국면에 진입하며, 전력 배선을 웨이퍼 후면으로 분리하는 구조 변화가 시작되었다. | [Wikipedia, 2 nm process](https://en.wikipedia.org/wiki/2_nm_process) | 2차 출처 |
-| 2026 | NVIDIA의 차세대 Vera Rubin 플랫폼이 공개·양산에 돌입했으며, Rubin GPU는 TSMC 3nm급 공정 기반 듀얼 컴퓨트 다이에 약 **3,360억 트랜지스터**를 집적했다. | [Wikipedia, Rubin (microarchitecture)](https://en.wikipedia.org/wiki/Rubin_(microarchitecture)) | 2차 출처 |
+| 1997 | IBM이 알루미늄(368, 373쪽) 대신 구리로 배선한 칩을 양산하겠다고 발표했다. 구리는 알루미늄보다 저항이 약 40% 낮다. 이후 구리 배선은 업계 표준이 되었다. | [IBM, Copper interconnects](https://www.ibm.com/history/copper-interconnects) | 원문 확인 |
+| 2002 | Intel이 지름 300mm 웨이퍼로 만든 프로세서를 출하했다고 발표했다. 200mm 웨이퍼를 쓸 때보다 프로세서 하나의 생산비가 30% 적다고 했다. 웨이퍼 폭이 원서의 "몇 센티미터"(372쪽)에서 30센티미터로 커졌다. | [Intel 발표 (2002-02-25)](https://intel.com/pressroom/archive/releases/2002/20020225manf.htm) | 원문 확인 |
+| 2007 | Intel이 45nm 공정에서 게이트 절연막을 이산화규소에서 하프늄 계열 재료로, 게이트를 폴리실리콘에서 금속으로 바꾼다고 발표했다(368–370쪽의 두 재료). 절연막이 너무 얇아져 전류가 새는 문제를 줄이기 위해서였다. | [Intel 발표 (2007-01)](https://www.intc.com/news-events/press-releases/detail/1065/intels-transistor-technology-breakthrough-represents) | 원문 확인 |
+| 2011 | Intel이 22nm 공정에 3차원 트랜지스터(Tri-Gate, FinFET의 한 가지)를 쓴다고 발표했다. 전류가 흐르는 길을 지느러미처럼 세우고 게이트가 세 면을 감싼다. 원서의 트랜지스터는 두 길이 납작하게 겹친 구조다(369–370쪽). | [Intel 발표문 전재 (EE Journal, 2011-05)](https://eejournal.com/industry_news/20110509-01) | 원문 확인 |
+| 2018–2019 | 삼성전자(2018년 10월 생산 시작)와 TSMC(2019년 10월 대량 출하 발표)가 극자외선(EUV)으로 무늬를 새기는 7nm급 공정을 내놓았다. 마스크를 써서 빛으로 무늬를 옮기는 원리(372쪽)는 같지만 빛의 파장이 훨씬 짧아졌다. | [Samsung Newsroom (2018-10-18)](https://news.samsung.com/global/samsung-electronics-starts-production-of-euv-based-7nm-lpp-process), [TSMC 발표 (2019-10-07)](https://pr.tsmc.com/english/news/2010) | 원문 확인 |
+| 2022 | 삼성전자가 GAA 트랜지스터를 적용한 3nm 공정으로 초기 생산을 시작했다. 이 트랜지스터는 게이트가 채널의 네 면을 모두 감싼다. | [Samsung Newsroom (2022-06-30)](https://news.samsung.com/global/samsung-begins-chip-production-using-3nm-process-technology-with-gaa-architecture) | 원문 확인 |
+| 2024 | Cerebras가 웨이퍼 한 장 크기의 칩 WSE-3를 발표했다. 트랜지스터는 4조 개다. 웨이퍼를 작은 회로로 자르는 단계(373쪽)를 건너뛴 칩이며, 첫 제품은 2019년에 나왔다. 같은 달 NVIDIA는 큰 칩 두 개를 이어 트랜지스터가 2,080억 개인 Blackwell GPU를 발표했다. | [Cerebras, WSE-3 (2024-03)](https://www.cerebras.ai/press-release/cerebras-announces-third-generation-wafer-scale-engine), [첫 WSE (2019-08)](https://www.cerebras.ai/press-release/cerebras-systems-unveils-the-industrys-first-trillion-transistor-chip), [NVIDIA, Blackwell (2024-03)](https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing) | 원문 확인 |
+| 2024 | ASML의 EXE:5000이 도입되기 시작했다. 렌즈의 개구수(빛을 모으는 능력)를 0.55로 높인 첫 EUV 장비로, 8nm 크기의 무늬까지 구분해 새긴다. | [ASML, TWINSCAN EXE:5000](https://www.asml.com/en/products/euv-lithography-systems/twinscan-exe-5000) | 원문 확인 (성능) |
+| 2025 | Intel이 18A 공정으로 만든 첫 개인용 컴퓨터 칩을 공개했다. 전력을 칩의 뒷면에서 공급한다. 원서에서는 금속 배선이 맨 위층에만 있다(368쪽). TSMC도 4분기에 GAA 구조의 2nm급 공정 N2로 양산을 시작했다. | [Intel 발표 (2025-10-09)](https://www.intc.com/news-events/press-releases/detail/1752/intel-unveils-panther-lake-architecture-first-ai-pc), [Tom's Hardware, TSMC N2](https://tomshardware.com/tech-industry/semiconductors/tsmc-begins-quietly-volume-production-of-2nm-class-chips-first-gaa-transistor-for-tsmc-claims-up-to-15-percent-improvement-at-iso-power) | 원문 확인 (Intel), 2차 출처 (TSMC) |
+| 2026 | NVIDIA가 Rubin GPU의 구조를 공개했다. 계산용 칩 두 개를 이은 제품으로 트랜지스터가 3,360억 개다. 원서의 "논리 부품 수천 개"(372쪽)와 견주어 볼 숫자다. | [NVIDIA 기술 블로그 (2026-01-05)](https://developer.nvidia.com/blog/inside-the-nvidia-rubin-platform-six-new-chips-one-ai-supercomputer/) | 원문 확인 |
 
 ## 2026년 12월 현재
 
-원서 56장이 설명한 "실리콘 위에 리소그래피로 트랜지스터 스위치를 새겨 논리 게이트를 구현한다"는 기본 원리는 변하지 않았다. 그러나 물리 구조·재료·집적도·패키징에 관한 원서의 전제는 사실상 전부 교체되었다. 알루미늄 배선은 다층 구리 배선으로, 이산화규소와 폴리실리콘은 High-k 절연막과 금속 게이트로, 평면 MOSFET은 FinFET을 거쳐 3차원 GAA 나노시트와 후면 전력 공급(BSPDN)으로 바뀌었다.
+실리콘 위에 빛으로 무늬를 새겨 트랜지스터 스위치를 만들고, 그것으로 논리 게이트를 짠다는 원리는 그대로다. 바뀐 것은 재료와 모양이다. 첨단 칩에서 배선은 구리로, 게이트는 금속으로, 납작한 트랜지스터는 게이트가 여러 면을 감싸는 입체 구조로 바뀌었다.
 
-집적도 역시 원서가 경탄한 "수천 개 논리 소자"(372쪽)에서 2026년 현재 상용 AI GPU 단일 패키지 기준 3,360억 트랜지스터(Rubin), 웨이퍼 스케일 단일 엔진 기준 4조 트랜지스터(WSE-3)로 수억 배 이상 경신되었다. 또한 단일 모놀리식 다이를 플라스틱 패키지에 와이어 본딩하던 방식(373쪽) 대신, 여러 기능별 칩렛(chiplet)과 고대역폭 메모리(HBM)를 실리콘 인터포저와 하이브리드 본딩으로 결합하는 2.5D/3D 첨단 패키징이 미세공정 축소 둔화를 보완하는 핵심 축이 되었다.
+회로 하나에 담는 부품은 수천 개(372쪽)에서 수천억 개로 늘었다. 원서는 논리 부품을, 요즘 발표는 트랜지스터를 세므로 배수를 정확히 따질 수는 없다. 웨이퍼를 잘라 하나씩 포장하는 방식(373쪽)도 여전히 쓰이지만, 칩 여러 개를 이어 하나처럼 쓰거나 웨이퍼 한 장을 통째로 칩 하나로 쓰는 제품도 나왔다.

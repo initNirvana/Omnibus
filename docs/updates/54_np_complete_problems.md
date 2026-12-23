@@ -2,32 +2,33 @@
 
 - 원서: 54장, 357–362쪽 (1993년판)
 - 상태: `기록 경신, 검증 중`
-- 한 줄 요약: 원서가 다룬 정점 덮개(VC)·TSP·그래프 매칭(GM) 모두 근사비·근사 불가능성·시간 복잡도 기록이 크게 경신되었고, 2026년 9월에는 VC 2-근사 불가능성과 일반 그래프 근선형 매칭 프리프린트가 공개되어 검증 중이다.
+- 한 줄 요약: NP-완전 문제의 다항시간 해법은 여전히 없지만, 정점 덮개와 외판원 문제를 얼마나 가깝게 근사할 수 있는지는 훨씬 정밀하게 밝혀졌다.
 
 ## 원서의 말
 
-원서는 **"현재 2,000개 이상의 문제가 NP-완전으로 알려져 있으며 목록은 계속 늘어나고 있다"**고 전하고, SAT에서 정점 덮개(Vertex Cover, VC)로의 다항시간 환원을 대표 사례로 증명하며 외판원 문제(TSP) 등을 함께 거론한다(`357–360쪽`).
+원서는 NP-완전으로 알려진 문제가 2,000개를 넘고 목록이 계속 늘고 있다고 전한다. SAT를 정점 덮개(Vertex Cover, VC)로 바꾸는 과정을 대표 사례로 증명하고 외판원 문제(TSP) 등을 함께 거론한다(`357–360쪽`).
 
-이어 **"아무도 어떤 NP-완전 문제에 대해서도 다항시간 알고리즘을 찾지 못했다"**고 못 박으면서, **"NP-난해 문제를 다항 시간에 풀 필요에 직면하여, 컴퓨터 과학자들은 다항 시간에 실행되는 근사 알고리즘 탐색으로 점점 더 눈을 돌리고 있다(computer scientists have been driven increasingly to searching for approximate algorithms that run in polynomial time)"**고 당시 연구 방향을 짚는다(`361쪽`). 또한 연습문제 3에서는 NP-완전 문제(VC)와 대비되는 다항시간 가해 문제로 **그래프 매칭(GM)**을 들며, 당시 **$O(n^{2.5})$** 시간 알고리즘이 알려져 있다고 기술한다(`361–362쪽`).
+이어 어떤 NP-완전 문제에서도 다항시간 알고리즘을 찾은 사람은 없다고 말한다. 그래서 "컴퓨터 과학자들은 다항 시간에 실행되는 근사 알고리즘 탐색으로 점점 더 눈을 돌리고 있다(computer scientists have been driven increasingly to searching for approximate algorithms that run in polynomial time)"라고 적는다(`361쪽`). 연습문제 3에서는 VC와 달리 다항시간에 풀리는 문제로 그래프 매칭(GM)을 들고, $O(n^{2.5})$ 시간 알고리즘이 알려져 있다고 적는다(`361–362쪽`).
 
 ## 연도별 변화 (1993–2026)
 
 | 연도 | 내용 | 출처 | 확인 |
 | --- | --- | --- | --- |
-| 1996 | Sanjeev Arora가 유클리드 평면 **TSP**에 대한 다항시간 근사 스키마(PTAS)를 발견했다(FOCS 1996 / JACM 1998; Joseph Mitchell과 함께 2010년 괴델상). | [Arora, JACM 1998](https://doi.org/10.1145/290179.290180) | 2차 출처 |
-| 2001–2003 | Johan Håstad가 PCP 정리를 이용해 최적 근사 불가능성(Max-3SAT $7/8+\varepsilon$ 등)을 확립했고(STOC 1997 / JACM 2001), Subhash Khot이 **유일 게임 추측(UGC)**을 제안했다(STOC 2002). 이어 Khot과 Regev는 UGC 하에서 **정점 덮개(VC)**는 고전적 2-근사보다 나은 $2-\varepsilon$ 근사가 불가능함을 증명했다(CCC 2003 / JCSS 2008). | [Håstad, JACM 2001](https://doi.org/10.1145/502090.502098), [Khot, STOC 2002](https://doi.org/10.1145/509907.510017), [Khot & Regev, JCSS 2008](https://doi.org/10.1016/j.jcss.2007.06.019) | 2차 출처 |
-| 2004 | Marcin Mucha와 Piotr Sankowski가 일반 그래프 **최대 매칭(GM)**을 행렬 곱셈 시간 $O(n^\omega)$에 구하는 무작위 알고리즘을 발표해(FOCS 2004), 밀집 그래프에서 원서 362쪽의 $O(n^{2.5})$ 기록을 돌파했다. | [Mucha & Sankowski, FOCS 2004](https://doi.org/10.1109/FOCS.2004.40) | 2차 출처 |
-| 2005 | Irit Dinur와 Samuel Safra가 UGC 가정 없이 `P ≠ NP`만으로 **정점 덮개(VC)**의 $1.3606$ 미만 근사 불가능성을 증명했다. | [Dinur & Safra, Annals of Mathematics 2005](https://annals.math.princeton.edu/2005/162-1/p08) | 초록 확인 |
-| 2006 | Applegate, Bixby, Chvátal, Cook이 **Concorde** 솔버로 벨 연구소 VLSI 기반 **85,900도시 TSP** 인스턴스(`pla85900`)의 정밀 최적해(최단 경로 길이 142,382,641)를 증명했다. | [Waterloo TSP, pla85900](https://www.math.uwaterloo.ca/tsp/pla85900/) | 원문 확인 |
-| 2015 | László Babai가 NP-완전 문제 나무 바깥 경계에서 NP-중간 후보로 꼽히던 **그래프 동형(GI)** 문제를 준다항시간($\exp((\log n)^{O(1)})$)에 푸는 알고리즘을 발표했다(STOC 2016). | [Babai, arXiv:1512.03547](https://arxiv.org/abs/1512.03547) | 초록 확인 |
-| 2017–2018 | Khot, Minzer, Safra가 2-to-2 Games 정리를 증명해 `P ≠ NP` 하 **정점 덮개(VC)** 근사 불가능성 하한을 $\sqrt{2}-\varepsilon \approx 1.4142$로 끌어올렸다(STOC 2017 / FOCS 2018). | [Khot, Minzer & Safra, STOC 2017](https://doi.org/10.1145/3055399.3055432) | 2차 출처 |
-| 2018–2019 | Svensson, Tarnawski, Végh가 비대칭 TSP(ATSP) 최초 상수비 근사 알고리즘을 발표했고(STOC 2018), Traub과 Vygen이 근사비를 $22+\varepsilon$으로 개선했다(STOC 2020). | [Svensson et al., arXiv:1708.04215](https://arxiv.org/abs/1708.04215), [Traub & Vygen, arXiv:1912.00670](https://arxiv.org/abs/1912.00670) | 초록 확인 |
-| 2020 | Karlin, Klein, Oveis Gharan이 대칭 메트릭 **TSP**에서 1976년 Christofides의 $3/2$ 근사비 장벽을 44년 만에 돌파하는 무작위 $3/2 - \varepsilon$ ($\varepsilon > 10^{-36}$) 알고리즘을 발표했다(STOC 2021). | [Karlin, Klein & Oveis Gharan, arXiv:2007.01409](https://arxiv.org/abs/2007.01409) | 초록 확인 |
-| 2022 | Chen·Kyng·Liu·Peng·Probst Gutenberg·Sachdeva가 최대 유량과 이분 그래프 매칭을 근선형 시간 $O(m^{1+o(1)})$에 해결했다(FOCS 2022). 같은 해 Harris와 Narayanaswamy는 매개변수 **정점 덮개(VC)** 정밀 알고리즘(FPT)을 $O^*(1.25284^k)$로 개선했다(SODA 2024). | [Chen et al., arXiv:2203.00671](https://arxiv.org/abs/2203.00671), [Harris & Narayanaswamy, arXiv:2205.08022](https://arxiv.org/abs/2205.08022) | 초록 확인 |
-| 2026 | OpenAI가 UGC 없이 `P ≠ NP`만으로 **정점 덮개(VC)**의 $2-\varepsilon$ 근사 불가능성을 주장하는 프리프린트(및 `The Unique Games Theorem`, 9월 23일)와, 일반 그래프 **최대 매칭(GM)**을 근선형 시간 $(n+m)^{1+o(1)}$에 구하는 무작위 알고리즘 프리프린트(9월 24일)를 공개했다. 동료심사와 학계 검증이 진행 중이다. | [OpenAI, Factor-Two Hardness for Vertex Cover (2026)](https://github.com/openai/math/tree/main/preprints/The-Factor-Two-Hardness-Threshold-for-Vertex-Cover-September-23-2026), [OpenAI, Almost-Linear-Time Maximum-Cardinality Matching (2026)](https://github.com/openai/math/tree/main/preprints/Almost-Linear-Time-Maximum-Cardinality-Matching-in-Sparse-General-Graphs-September-24-2026) | 초록 확인 |
+| 1996 | Arora가 평면 위의 거리를 쓰는 TSP에서는 최적값에 원하는 만큼 가까운 답을 다항 시간에 구할 수 있음을 보였다(정식판 1998년). | [Arora, JACM 1998](https://doi.org/10.1145/290179.290180) | 초록 확인 |
+| 1997 | Håstad가 여러 문제에서 근사의 한계를 정확히 찾았다(정식판 2001년). 절마다 변수가 3개인 식에서 되도록 많은 절을 만족시키는 문제는 최적값의 $7/8$보다 나은 비율을 보장하기가 NP-난해(NP의 모든 문제만큼 어려움)다. | [Håstad, JACM 2001](https://doi.org/10.1145/502090.502098) | 2차 출처 |
+| 2002–2003 | Khot이 근사의 한계를 설명하는 유일 게임 추측(UGC)을 내놓았다. Khot과 Regev는 이 추측이 참이면 VC를 2보다 작은 고정된 배수로 근사하는 일은 그 배수가 무엇이든 NP-난해임을 보였다(정식판 2008년). 2배 이내의 근사는 쉽게 얻을 수 있다. | [Khot, STOC 2002](https://doi.org/10.1145/509907.510017), [Khot & Regev, JCSS 2008](https://cs.nyu.edu/~khot/papers/vc_hard.pdf) | 2차 출처 |
+| 2002 | Dinur와 Safra가 UGC를 가정하지 않고도 VC를 $1.3606$배 이내로 근사하는 것이 NP-난해임을 증명했다(2005년 게재). | [Dinur & Safra, Annals of Mathematics 2005](https://annals.math.princeton.edu/2005/162-1/p08) | 초록 확인 |
+| 2004 | Mucha와 Sankowski가 일반 그래프의 최대 매칭을 행렬 곱셈 시간 $O(n^\omega)$에 구하는 무작위 알고리즘을 발표했다. $\omega < 2.38$이므로 원서 362쪽의 $O(n^{2.5})$보다 빠르다. | [Mucha & Sankowski, FOCS 2004](https://web.eecs.umich.edu/~pettie/matching/Mucha-Sankowski-maximum-matching-matrix-multiplication.pdf) | 초록 확인 |
+| 2006 | Applegate 등이 Concorde 프로그램으로 85,900개 지점 TSP의 최적해(길이 142,382,641)를 확정했다. 벨 연구소의 칩 설계에서 나온 문제다. | [Waterloo TSP, pla85900](https://www.math.uwaterloo.ca/tsp/pla85900/) | 원문 확인 |
+| 2015 | Babai가 두 그래프가 같은 모양인지 판별하는 그래프 동형 문제를 다항 시간보다 조금 긴 준다항시간 $\exp((\log n)^{O(1)})$에 푸는 알고리즘을 발표했다. 2017년 1월에 오류가 발견되어 며칠 뒤 고쳤다. 이 문제는 다항 시간에 풀리는지도, NP-완전인지도 알려지지 않았다. | [Babai, arXiv:1512.03547](https://arxiv.org/abs/1512.03547), [2017년 수정 안내](https://people.cs.uchicago.edu/~laci/update.html) | 초록 확인 |
+| 2017–2019 | 가는 길과 오는 길의 거리가 다를 수 있는 TSP에서 Svensson 등이 처음으로 상수 배 근사를 얻었다. Traub과 Vygen은 이를 $22+\varepsilon$배로 줄였다. | [Svensson et al., arXiv:1708.04215](https://arxiv.org/abs/1708.04215), [Traub & Vygen, arXiv:1912.00670](https://arxiv.org/abs/1912.00670) | 초록 확인 |
+| 2018 | Khot, Minzer, Safra가 여러 해에 걸친 공동 연구 끝에 UGC보다 약한 2-to-2 게임 추측의 증명을 마쳤다. 그 결과 NP-난해로 증명된 VC 근사 배수가 $\sqrt{2}$(약 1.414)까지 올라갔다. | [Khot, Minzer & Safra, Annals of Mathematics 2023](https://annals.math.princeton.edu/2023/198-1/p01), [2017년 논문의 정식판](https://theoryofcomputing.org/articles/v021a010) | 초록 확인 |
+| 2020 | Karlin, Klein, Oveis Gharan이 두 방향의 거리가 같고 삼각 부등식을 지키는 TSP에서 $3/2-\varepsilon$배 근사를 얻었다($\varepsilon > 10^{-36}$). 1976년 Christofides의 $3/2$배를 처음으로 개선했다. | [Karlin, Klein & Oveis Gharan, arXiv:2007.01409](https://arxiv.org/abs/2007.01409) | 초록 확인 |
+| 2022 | Chen 등이 최대 유량 문제를 간선 수에 거의 비례하는 $m^{1+o(1)}$ 시간에 풀었다. 이분 그래프의 매칭은 최대 유량 문제로 바꿀 수 있어 같은 시간에 풀린다. 같은 해 Harris와 Narayanaswamy는 크기 $k$인 VC를 찾는 시간을 $O^*(1.25284^k)$로 줄였다(STACS 2024). | [Chen et al., arXiv:2203.00671](https://arxiv.org/abs/2203.00671), [Harris & Narayanaswamy, arXiv:2205.08022](https://arxiv.org/abs/2205.08022) | 초록 확인 |
+| 2026 | 10월에 OpenAI가 유일 게임 추측을 증명했다고 발표했다(논문 날짜는 9월 23일). 관련 논문은 VC를 2보다 작은 고정된 배수로 근사하는 것이 추측 없이도 NP-난해라고 주장한다. 일반 그래프의 최대 매칭을 $(n+m)^{1+o(1)}$ 시간에 구하는 무작위 알고리즘도 함께 공개했다. 모두 동료심사 전이며 검증 중이다. | [OpenAI, Vertex Cover](https://github.com/openai/math/tree/main/preprints/The-Factor-Two-Hardness-Threshold-for-Vertex-Cover-September-23-2026), [유일 게임의 Lean 범위](https://github.com/openai/math/blob/main/lean/docs/102.md), [OpenAI, Matching](https://github.com/openai/math/tree/main/preprints/Almost-Linear-Time-Maximum-Cardinality-Matching-in-Sparse-General-Graphs-September-24-2026) | 초록 확인 |
 
 ## 2026년 12월 현재
 
-원서 357쪽이 언급한 "2,000개 이상"의 NP-완전 문제 목록은 단백질 접기, 퍼즐·비디오 게임, 조합 최적화 전반을 포괄하며 계속 확장되었고, 어떤 NP-완전 문제에도 다항시간 해법이 없다는 사실은 변하지 않았다. 동시에 NP-완전 나무의 바깥 경계에서는 소수 판별(2002년 AKS, `P` 확정)과 그래프 동형(2015년 Babai, 준다항시간)의 지위가 크게 이동했다.
+어떤 NP-완전 문제에도 다항시간 해법은 알려져 있지 않다. 그런 해법이 있는지는 [41장](41_np_completeness.md)의 `P =? NP`와 같은 문제다. 소수 판별은 2002년에 다항시간 문제로 밝혀졌다([50장](50_detecting_primes.md) 참조).
 
-원서 361쪽이 주목한 근사 알고리즘 분야는 PCP 정리와 근사 불가능성 이론의 발전으로 양쪽 한계가 정밀하게 좁혀졌다. 본문의 주인공인 정점 덮개(VC)는 `P ≠ NP` 하 근사 불가능성이 $1.3606 \to \sqrt{2}-\varepsilon$로 올라갔고 2026년 9월에는 $2-\varepsilon$ 최적 하한 프리프린트가 검증 중이며, TSP는 유클리드 PTAS·비대칭 상수비 근사·메트릭 $3/2-\varepsilon$ 돌파와 85,900도시 정밀 해법이 달성되었다. 원서 362쪽의 그래프 매칭(GM) $O(n^{2.5})$ 기록도 $O(n^\omega)$를 거쳐 이분 그래프 근선형 시간(2022년) 및 일반 그래프 근선형 시간 프리프린트(2026년 검증 중)로 크게 단축되었다.
+원서 361쪽이 주목한 근사 쪽에서는 많은 것이 밝혀졌다. VC는 2배 이내로 근사할 수 있고, $\sqrt{2}$보다 가까운 근사는 NP-난해다. 2026년 OpenAI의 주장이 맞으면 2배보다 나은 고정된 배수도 얻기 어렵다. 유일 게임 추측과 VC 결과에는 Lean 증명이 있고, 추측을 내놓은 Khot을 비롯해 Håstad, Minzer, Moshkovitz가 유일 게임 증명을 [자세히 살펴보았다](https://scottaaronson.blog/?p=10232). 매칭 결과에서는 공개된 Lean 증명을 찾지 못했다.

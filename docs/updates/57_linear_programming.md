@@ -2,28 +2,31 @@
 
 - 원서: 57장, 374–381쪽 (1993년판)
 - 상태: `진전, 검증 중`
-- 한 줄 요약: 심플렉스의 실용적 고속성은 평활 분석으로 해명되었고 내부점법은 행렬 곱셈 시간까지 내려왔으며, 2026년 11월에는 다항 허쉬 추측 반증과 강다항시간 LP 해법(스메일 9번째 문제) 프리프린트가 공개되어 검증 중이다.
+- 한 줄 요약: 심플렉스 방법은 최악의 경우 지수적으로 느리지만 실제로는 빠르다. 그 까닭을 2001년에 나온 평활 분석이 이론으로 설명했다.
 
 ## 원서의 말
 
-원서는 George B. Dantzig(원서는 "Danzig"으로 오기, 1947년 발견·1951년 출판)의 심플렉스 방법이 가장 잘 알려진 선형 계획법(LP) 알고리즘이라고 소개한다(`374, 378쪽`). 이어 심플렉스 방법의 최악 성능에 대해, **"매우 일어나기 어렵지만 실제로는 매우 나쁠 수 있다: 어떤 경우 필요한 피벗 횟수가 변수 수에 대해 지수적이다(its worst-case performance, though very unlikely, can be very bad indeed: In some cases the number of pivots needed is exponential in the number of variables!)"**라고 적는다(`380쪽`).
+원서는 George B. Dantzig의 심플렉스 방법을 가장 잘 알려진 선형 계획법(LP) 알고리즘으로 소개한다(`374쪽`). 원서 `378쪽`은 이름을 "Danzig"으로 적고 발견한 해를 1951년이라고 했지만, 실제로는 [1947년에 고안했다](https://gauss.dartmouth.edu/~m16s07/dantzig.pdf). 최악의 성능에 대해서는 "매우 일어나기 어렵지만 실제로는 매우 나쁠 수 있다. 어떤 경우 필요한 피벗 횟수가 변수 수에 대해 지수적이다(its worst-case performance, though very unlikely, can be very bad indeed: In some cases the number of pivots needed is exponential in the number of variables!)"라고 적는다(`380쪽`).
 
-또한 선형 계획법이 계산 불가능한지 의심하던 시기에 아르메니아 수학자 L. G. Khachiyan(원서 표기 "Kachian", 1979)이 항상 다항 단계에 실행되는 타원체법(ellipsoid algorithm)을 발견했다고 설명한다(`380쪽`). 1984년 Karmarkar의 내부점법(interior-point method)은 1993년판 원서에도 언급되지 않았다.
+또 선형 계획법이 현실적인 시간에 풀 수 없는 문제가 아닌지 의심하던 1979년에 아르메니아 수학자 L. G. Khachiyan(원서 표기 "Kachian")이 언제나 다항 단계 안에 끝나는 타원체법(ellipsoid algorithm)을 발견했다고 설명한다(`380쪽`). 1984년에 나온 [Karmarkar의 내부점법](https://link.springer.com/article/10.1007/BF02579150)은 다루지 않는다. 다면체의 모서리가 아니라 안쪽을 지나가는 다항 시간 방법이다.
 
 ## 연도별 변화 (1993–2026)
 
 | 연도 | 내용 | 출처 | 확인 |
 | --- | --- | --- | --- |
-| 1998 | Stephen Smale이 21세기 18대 수학 난제 중 **스메일의 9번째 문제**로, 입력 수치의 비트 길이에 의존하지 않고 변수 수와 제약 수만의 다항 단계로 LP를 푸는 **강다항시간(strongly polynomial-time)** 알고리즘 존재 여부를 제기했다. | [Smale, Mathematical Intelligencer 1998](https://doi.org/10.1007/BF03025291) | 2차 출처 |
-| 2001 | Daniel Spielman과 Shang-Hua Teng이 **평활 분석(Smoothed Analysis)**을 도입해(STOC 2001 / JACM 2004, 2008년 괴델상), 최악 입력에 미세한 무작위 섭동을 가하면 심플렉스 방법(shadow-vertex 규칙)이 다항 시간에 종료함을 증명했다. 원서 380쪽의 "최악은 지수적이나 실제로는 극히 드물다"에 대한 이론적 해명이다. | [Spielman & Teng, arXiv:cs/0111050](https://arxiv.org/abs/cs/0111050) | 초록 확인 |
-| 2010 | Francisco Santos가 1957년 이래 심플렉스 최단 경로 길이의 선형 상한으로 여겨진 **허쉬 추측(Hirsch Conjecture)**을 43차원 86개 면 다면체 반례로 반증했다(2012년 *Annals of Mathematics* 게재). | [Santos, arXiv:1006.2814](https://arxiv.org/abs/1006.2814), [Annals of Mathematics 2012](https://annals.math.princeton.edu/2012/176-1/p07) | 초록 확인 |
-| 2017 | Allamigeon, Benchimol, Gaubert, Joswig가 열대 기하학을 이용해 표준 원시-쌍대 로그-배리어 **내부점법**이 최악 $\Omega(2^r)$회 반복을 요구해 강다항시간이 될 수 없음을 증명했다(2018년 SIAGA). 같은 해 Dadush와 Huiberts는 심플렉스 평활 분석을 대폭 단순화·개선했다(STOC 2018 / JACM 2020). | [Allamigeon et al., arXiv:1708.01544](https://arxiv.org/abs/1708.01544), [Dadush & Huiberts, arXiv:1711.05667](https://arxiv.org/abs/1711.05667) | 초록 확인 |
-| 2018–2019 | Cohen, Lee, Song이 확률적 중심 경로 내부점법으로 $n$변수 일반 LP를 현재 **행렬 곱셈 시간** $O^*((n^\omega + n^{2.5-\alpha/2} + n^{2+1/6})\log(n/\delta))$에 푸는 알고리즘을 발표했고(STOC 2019 / JACM 2021), Jan van den Brand가 이를 결정적 알고리즘으로 개선했다(SODA 2020). | [Cohen, Lee & Song, arXiv:1810.07896](https://arxiv.org/abs/1810.07896), [van den Brand, arXiv:1910.11957](https://arxiv.org/abs/1910.11957) | 초록 확인 |
-| 2021 | Applegate 등(Google Research)이 행렬 분해 없이 행렬-벡터 곱만 사용하는 1차 방법 **PDLP**(Primal-Dual Hybrid Gradient)를 발표했다(NeurIPS 2021). 이후 GPU 구현과 결합해 기존 심플렉스·내부점법의 메모리 한계를 넘는 초대규모 LP 실용 풀이로 확산되었다. | [Applegate et al., arXiv:2106.04756](https://arxiv.org/abs/2106.04756) | 초록 확인 |
-| 2026 | 11월 24일 OpenAI가 Lean 형식화를 동반한 두 편의 프리프린트를 공개했다. 하나는 단순 유리수 다면체의 그래프 지름이 면 수 $n$의 임의 다항식보다 빠르게 증가함을 보여 **다항 허쉬 추측 반증**(어떤 심플렉스 피벗 규칙도 최악 다항 단계를 보장할 수 없음)을 주장했고, 다른 하나는 실수 계수 LP를 결정적 **강다항시간**에 풀어 **스메일의 9번째 문제 해결**(유리수 RAM 모델 부분 Lean 형식화 포함)을 주장했다. 동료심사와 학계 검증이 진행 중이다. | [OpenAI, Strongly polynomial linear programming (2026)](https://github.com/openai/math/tree/main/preprints/Strongly-polynomial-linear-programming-November-24-2026), [OpenAI, Superpolynomial graph diameter of simple polytopes (2026)](https://github.com/openai/math/tree/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026) | 초록 확인 |
+| 1998 | Smale이 다음 세기의 수학 문제 18개를 꼽았다. 그 가운데 아홉째 문제에서 강한 다항 시간(strongly polynomial) LP 알고리즘이 있는지를 물었다. 계산 횟수가 변수와 제약의 수로만 정해지고 입력 숫자의 길이와는 무관한 알고리즘을 말한다. | [Smale, Mathematical Intelligencer 1998](https://doi.org/10.1007/BF03025291) | 2차 출처 |
+| 2001 | Spielman과 Teng이 평활 분석(smoothed analysis)을 내놓았다. 최악의 입력도 아주 조금 무작위로 흔들면 심플렉스 방법이 평균 다항 시간에 끝난다는 결과다. 원서 380쪽의 "최악은 나쁘지만 매우 드물다"를 이론으로 설명했다. | [Spielman & Teng, arXiv:cs/0111050](https://arxiv.org/abs/cs/0111050) | 초록 확인 |
+| 2010 | Santos가 1957년에 나온 허쉬 추측(Hirsch conjecture)의 반례를 찾았다(2012년 게재). 면이 $n$개인 $d$차원 다면체에서 두 꼭짓점은 모서리 $n-d$개 이내로 이어진다는 추측이다. 반례는 43차원이고 면이 86개다. | [Santos, arXiv:1006.2814](https://arxiv.org/abs/1006.2814), [Annals of Mathematics 2012](https://annals.math.princeton.edu/2012/176-1/p07) | 초록 확인 |
+| 2017 | Allamigeon 등이 내부점법의 한 갈래인 로그 장벽 방법에 최악의 경우 $\Omega(2^r)$번의 반복이 필요한 문제를 만들었다(변수 $2r$개, 부등식 $3r+1$개). 이 방법은 강한 다항 시간이 아니라는 뜻이다. | [Allamigeon et al., arXiv:1708.01544](https://arxiv.org/abs/1708.01544) | 초록 확인 |
+| 2017 | Dadush와 Huiberts가 심플렉스 방법의 평활 분석을 더 단순하게 고치고 단계 수의 한계도 낮췄다. | [Dadush & Huiberts, arXiv:1711.05667](https://arxiv.org/abs/1711.05667) | 초록 확인 |
+| 2018–2019 | Cohen, Lee, Song이 LP를 현재의 행렬 곱셈과 거의 같은 시간 $O^*(n^\omega \log(n/\delta))$에 푸는 무작위 알고리즘을 발표했다. $\delta$는 허용 오차다. van den Brand가 이듬해 무작위성을 없앴다. | [Cohen, Lee & Song, arXiv:1810.07896](https://arxiv.org/abs/1810.07896), [van den Brand, arXiv:1910.11957](https://arxiv.org/abs/1910.11957) | 초록 확인 |
+| 2021 | Applegate 등이 큰 LP를 풀기 위한 PDLP를 발표했다(NeurIPS 2021). 심플렉스 방법이나 내부점법과 달리 행렬을 분해하지 않고 행렬과 벡터의 곱만 되풀이한다. | [Applegate et al., arXiv:2106.04756](https://arxiv.org/abs/2106.04756) | 초록 확인 |
+| 2025 | Bach와 Huiberts가 평활 분석의 한계를 다시 줄였다. 흔드는 크기에 따라 단계 수가 변하는 정도는 이제 더 줄일 여지가 거의 없다. 이어 동료들과 함께, 무작위로 흔드는 대신 실제 프로그램이 쓰는 허용 오차 같은 조건을 넣어도 심플렉스 방법이 다항 시간에 끝남을 보였다. | [Bach & Huiberts, arXiv:2504.04197](https://arxiv.org/abs/2504.04197), [Bach et al., arXiv:2510.21613](https://arxiv.org/abs/2510.21613) | 초록 확인 |
+| 2026 | 11월 24일 OpenAI가 강한 다항 시간 LP 알고리즘을 공개했다. 맞다면 Smale의 아홉째 문제가 풀린다. 논문은 실수 계수를 다루지만 Lean 증명은 입력이 유리수인 경우만 확인했다. 동료심사 전이며 검증 중이다. | [OpenAI, Strongly polynomial linear programming](https://github.com/openai/math/tree/main/preprints/Strongly-polynomial-linear-programming-November-24-2026), [Lean 범위](https://github.com/openai/math/blob/main/lean/docs/380.md) | 초록 확인 |
+| 2026 | 같은 날 OpenAI가 다항 허쉬 추측도 거짓이라는 증명을 공개했다. 두 꼭짓점 사이의 가장 짧은 경로가 면 수의 어떤 다항식보다도 길어지는 다면체들이 있다는 것이다. 맞다면 모서리를 따라가는 심플렉스 방법은 어떤 피벗 규칙을 써도 다항 단계를 보장할 수 없다. Lean 증명이 있으나 동료심사 전이며 검증 중이다. | [OpenAI, Superpolynomial graph diameter](https://github.com/openai/math/tree/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026), [Kalai의 해설](https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/) | 초록 확인 |
 
 ## 2026년 12월 현재
 
-원서가 심플렉스의 최악 지수성과 하치얀 타원체법의 다항시간성만 다루던 1993년과 달리, 지난 30여 년간 선형 계획법의 이론과 실무는 크게 발전했다. 평활 분석은 심플렉스 방법이 실전에서 빠른 이유를 이론적으로 설명했고, 내부점법의 이론 시간 복잡도는 현재 행렬 곱셈 시간 수준까지 내려왔다. 실용 현장에서도 수정 심플렉스·내부점법에 더해 1차 방법(PDLP)이 초대규모 문제를 담당하고 있다.
+심플렉스 방법이 최악의 경우 지수적으로 느릴 수 있다는 원서의 말은 그대로 사실이다. 그래도 실제로 빠른 까닭은 이제 이론으로 설명할 수 있다. 1979년의 타원체법 뒤로 내부점법이 발전해, 이론상의 시간은 행렬 곱셈과 비슷한 수준까지 내려왔다.
 
-한편 선형 계획법 이론의 양대 난제였던 다항 허쉬 추측(심플렉스 피벗 규칙의 다항 시간 존재 여부)과 스메일의 9번째 문제(강다항시간 LP 알고리즘 존재 여부)는 2026년 11월 말 OpenAI가 각각 반증과 해법 프리프린트(및 부분 Lean 형식화)를 공개하면서 중대한 분기점을 맞았다. 2026년 12월 현재 최적화 학계의 독립 검증과 동료심사가 진행 중이다.
+2026년 11월의 두 결과는 검증이 남아 있다. 다면체 이론의 전문가 Kalai는 블로그에서 둘을 새 정리로 소개했다. 최적화 회사 MOSEK도 [해설](https://docs.mosek.com/whitepapers/strong_poly_explain.pdf)을 냈지만, 강한 다항 시간 증명을 독립적으로 검증한 것은 아니라고 밝혔다. 정식 심사가 끝났다는 자료는 찾지 못했다.

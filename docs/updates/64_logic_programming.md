@@ -2,26 +2,28 @@
 
 - 원서: 64장, 420–426쪽 (1993년판)
 - 상태: `전제 바뀜`
-- 한 줄 요약: Prolog를 제5세대 병렬 컴퓨터의 기본 언어이자 전문가 시스템의 주력으로 보던 원서의 전망은 통계적·신경망 AI와 범용 컴퓨터에 의해 대체되었고, 논리 프로그래밍은 ISO Prolog와 ASP·Datalog 같은 특화 분야로 재편되었다.
+- 한 줄 요약: Prolog를 기본 언어로 삼으려던 제5세대 컴퓨터는 상품이 되지 못했고, 논리 프로그래밍은 특정 분야의 도구로 남았다.
 
 ## 원서의 말
 
-원서는 계산 경로 대신 해가 만족해야 할 논리적 성질을 선언하는 새 세대 패러다임으로 논리 프로그래밍을 소개하며, 대표 언어인 **Prolog**가 **"제5세대(fifth generation)라 불리는 완전히 새로운 병렬 컴퓨터 세대의 기본 언어로 제안되었다"**고 서술한다(420쪽; 원서는 마르세유 개발 연도를 1976년으로 적었으나 실제 최초 구현은 1972년이다).
+원서는 논리 프로그래밍을 새 세대의 언어로 소개한다. 푸는 순서가 아니라 답이 갖춰야 할 성질을 적는 언어다. 가장 잘 알려진 언어 **Prolog**는 1976년 프랑스 마르세유에서 만들어졌고, 제5세대라 불리는 새로운 병렬 컴퓨터의 기본 언어로 제안되었다고 쓴다(420쪽).
 
-이어 가계도 추론을 통해 단일화와 백트래킹의 동작을 설명하고, 질병 진단·광물 탐사·기계 수리·법률 판단 등에 쓰이는 **전문가 시스템(expert systems)**을 논리 프로그래밍의 대표 응용으로 제시한다(421–425쪽). 체스 프로그램 등에 논리 프로그래밍이 잘 쓰이지 않는 주된 이유에 대해서는 **"아직 다수인 순차 컴퓨터에서는 논리 프로그램이 다소 느리게 실행되기 때문이며, 본래 무대는 수많은 탐색 가지를 동시에 시험할 수 있는 병렬 컴퓨터(Their natural milieu is the parallel computer)"**라고 전망한다(425쪽).
+이어 가계도로 단일화와 되짚기(backtracking)를 설명하고(421–424쪽), **전문가 시스템**에서 Prolog가 맡는 일을 보인다. 감염 진단, 광물 탐사, 기계 수리, 법률 판단에 이미 그런 시스템이 있다고 한다(424쪽). 체스 프로그램에 논리 프로그래밍을 잘 쓰지 않는 까닭은 아직 다수인 순차 컴퓨터에서 꽤 느리기 때문이라고 본다. 논리 프로그램에는 많은 가지를 한꺼번에 시험할 수 있는 병렬 컴퓨터가 맞는다고 말한다(425쪽).
 
 ## 연도별 변화 (1993–2026)
 
 | 연도 | 내용 | 출처 | 확인 |
 | --- | --- | --- | --- |
-| 1992–1995 | 원서 420쪽이 언급한 일본 ICOT의 **제5세대 컴퓨터 시스템(FGCS)** 프로젝트가 1992년 본 연구를 마치고(1993–1995년 보급·후속 기간) 종료되었다. 병렬 추론 머신(PIM)과 병렬 논리 언어 KL1을 개발했으나, 범용 워크스테이션·PC의 빠른 가격 대비 성능 향상으로 논리 프로그래밍 전용 병렬 컴퓨터라는 비전은 상용 주류가 되지 못했다. | [Wikipedia, Fifth Generation Computer Systems](https://en.wikipedia.org/wiki/Fifth_Generation_Computer_Systems) | 2차 출처 |
-| 1995 | Prolog의 핵심 문법과 의미를 통일한 국제 표준 **ISO/IEC 13211-1**(Prolog Part 1: General Core)이 제정되었다. 이후 SWI-Prolog 등 구현체와 제약 논리 프로그래밍(CLP), 탭링(tabling) 확장으로 이어졌다. | [Wikipedia, Prolog](https://en.wikipedia.org/wiki/Prolog) | 2차 출처 |
-| 1999 | Victor Marek과 Mirosław Truszczyński(1998년 프리프린트, 1999년 출간), Ilkka Niemelä 등이 안정 모델 의미론(stable model semantics)에 기반한 **응답 집합 프로그래밍(Answer Set Programming, ASP)** 패러다임을 정립했다. Prolog의 절차적 백트래킹·절 순서 의존성(424쪽)을 벗어나 순수 선언적으로 NP-난해 조합 탐색 문제를 기술할 수 있게 되었다. | [Marek & Truszczyński, arXiv:cs/9809032](https://arxiv.org/abs/cs/9809032), [Wikipedia, Answer set programming](https://en.wikipedia.org/wiki/Answer_set_programming) | 초록 확인 |
-| 2000년대–2026 | 포츠담 대학교의 **Potassco / clingo**가 현대 SAT 솔버의 갈등 기반 절 학습(CDCL) 기법을 ASP에 결합해 조합 최적화·스케줄링·소프트웨어 패키지 의존성 해결(예: HPC 패키지 관리자 Spack) 등 실용 영역에서 널리 쓰이게 되었다. | [Potassco (Potsdam Answer Set Solving Collection)](https://potassco.org/) | 원문 확인 |
-| 2016–2026 | Prolog에서 함수 기호를 제한해 종료와 다항 시간 평가를 보장하는 **Datalog**가 대규모 정적 프로그램 분석과 보안 영역에서 강력하게 부활했다. **Soufflé**(CAV 2016)는 Datalog 명세를 병렬 C++ 분석기로 합성했고, GitHub의 **CodeQL**은 Datalog 기반 선언적 질의로 대규모 코드베이스의 보안 취약점을 탐색하는 산업 표준 도구가 되었다. | [Jordan, Scholz & Subotić, CAV 2016 (Springer)](https://link.springer.com/chapter/10.1007/978-3-319-41540-6_23), [Soufflé 공식 사이트](https://souffle-lang.github.io/), [GitHub CodeQL](https://codeql.github.com/) | 원문 확인 |
+| 1993 | Prolog를 만든 Colmerauer와 Roussel이 언어의 역사를 정리했다. 1971년 말에 첫 판이 나왔고, 이름은 1972년에 지었다. 1972년 말에는 더 완성된 판이 나왔다. 원서의 1976년(420쪽)과 다르다. | [Colmerauer & Roussel, The birth of Prolog](http://alain.colmerauer.free.fr/alcol/ArchivesPublications/PrologHistory/19november92.pdf) | 원문 확인 |
+| 1993–1995 | 일본의 제5세대 컴퓨터 사업(420쪽)이 본 사업 11년과 후속 사업 2년을 끝으로 마무리되었다. 평가 위원회는 학문적으로 높이 평가하면서도 시장의 요구와는 거리가 너무 멀어 몇 년 안에 상품이 되기는 어렵다고 보았다. 후속 사업은 전용 기계 대신 유닉스 컴퓨터에서 도는 언어 환경 KLIC을 만들었다. | [Uchida, FGCS'94 보고 (ICOT)](https://www.airc.aist.go.jp/aitec-icot/ICOT/Museum/FGCS94/uchida-proc.html) | 원문 확인 |
+| 1995 | Prolog의 문법과 뜻을 정한 국제 표준 ISO/IEC 13211-1이 나왔다. | [IEC, ISO/IEC 13211-1:1995](https://webstore.iec.ch/publication/9731) | 원문 확인 (발행) |
+| 1998–1999 | Marek과 Truszczyński가 규칙을 조건으로 읽고 답을 "안정 모델"로 구하는 방식을 제안했다(1999년 출간). 뒤에 응답 집합 프로그래밍(ASP)이라 불린 분야다. 절의 순서가 계산 속도를 바꾸는 Prolog(424쪽)와 달리 답의 조건만 적는다. | [Marek & Truszczyński, arXiv:cs/9809032](https://arxiv.org/abs/cs/9809032) | 초록 확인 |
+| 2000년대–2026 | 포츠담 대학교의 ASP 시스템 clingo가 충족 가능성(SAT) 솔버의 기술을 받아들였고, 조합 문제를 푸는 데 널리 쓰인다. 슈퍼컴퓨터용 패키지 관리자 Spack은 프로그램 사이의 의존 관계를 clingo로 푼다. | [Potassco](https://potassco.org/), [Gamblin et al., arXiv:2210.08404](https://arxiv.org/abs/2210.08404) | 원문 확인 |
+| 2011 | 퀴즈 쇼에서 우승한 IBM의 왓슨은 질문을 분석하는 규칙을 Prolog로 썼다. 전문가 시스템(424쪽)의 본체가 아니라 큰 시스템의 부품으로 쓰인 예다. | [Lally & Fodor (2011)](https://logicprogramming.org/2011/03/natural-language-processing-with-prolog-in-the-ibm-watson-system) | 원문 확인 |
+| 2016–2026 | Jordan 등이 Soufflé를 발표했다(2016). Prolog의 간단한 친척인 Datalog로 규칙을 쓰면 프로그램 분석기를 병렬 C++ 코드로 만들어 준다. 보안 취약점을 찾는 GitHub의 CodeQL도 Datalog를 바탕으로 언어의 뜻을 정한다. | [Jordan, Scholz & Subotić, CAV 2016 (Springer)](https://link.springer.com/chapter/10.1007/978-3-319-41540-6_23), [Soufflé](https://souffle-lang.github.io/), [CodeQL 문서](https://codeql.github.com/docs/ql-language-reference/about-the-ql-language/) | 초록 확인 (Soufflé), 원문 확인 (CodeQL) |
 
 ## 2026년 12월 현재
 
-원서가 전망한 두 기둥—① Prolog를 기본 언어로 삼는 제5세대 병렬 컴퓨터(420, 425쪽)와 ② 논리 규칙 기반 전문가 시스템이 의료·법률·게임 AI를 주도하는 미래(424–425쪽)—는 실현되지 않았다. 규칙 수작업 구축의 병목(지식 획득 병목)과 예외 상황에서의 취약성 때문에 주류 AI는 통계적 기계학습과 딥러닝·대규모 언어모델로 이동했고, 체스(1997 Deep Blue)와 바둑(2016 AlphaGo) 역시 병렬 Prolog가 아니라 탐색과 신경망이 정복했다.
+Prolog를 기본 언어로 하는 병렬 컴퓨터(420, 425쪽)는 자리 잡지 못했다. 병렬 컴퓨터는 흔해졌지만 논리 프로그래밍이 아니라 그래픽과 신경망 계산에 주로 쓰인다. 체스 프로그램도 논리 프로그래밍 없이 사람을 넘어섰다.
 
-그러나 "풀이 절차 대신 해의 조건을 논리 규칙으로 선언한다"는 논리 프로그래밍의 핵심 철학(420쪽)은 다른 형태로 살아남아 오히려 산업적 정밀도를 얻었다. 범용 AI 언어가 아니라, SAT/CDCL 솔버와 결합한 **ASP(clingo)**가 조합 제약 해결에, 고성능 병렬 컴파일 엔진과 결합한 **Datalog(Soufflé, CodeQL)**와 정책 엔진이 정적 분석·보안·접근 제어에 깊숙이 자리 잡았다. 또한 2020년대 들어 신경망과 기호 논리 추론을 결합하는 신경-기호(neuro-symbolic) AI 연구에서도 논리 프로그래밍 기법이 재조명되고 있다.
+그래도 푸는 순서 대신 답의 조건을 적는다는 생각(420쪽)은 남았다. ASP는 조건이 얽힌 조합 문제를 풀고, Datalog는 프로그램 분석에 쓰인다. Prolog도 국제 표준을 갖춘 언어로 [여러 구현이 계속 개발되고 있다](https://arxiv.org/abs/2201.10816).

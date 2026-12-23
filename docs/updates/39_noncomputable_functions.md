@@ -2,32 +2,38 @@
 
 - 원서: 39장, 265–268쪽 (1993년판)
 - 상태: `풀림, 미해결`
-- 한 줄 요약: 5상태 바쁜 비버($\Sigma(5)=4,098$, $S(5)=47,176,870$)와 페르마의 마지막 정리는 증명되었으나, 6상태 바쁜 비버와 골드바흐 추측은 미해결로 남아 있다.
+- 한 줄 요약: 원서가 4098 이상이라고만 적은 5상태 바쁜 비버의 값은 2024년에 정확히 4,098로 증명되었다. 6상태는 아직 풀리지 않았다.
 
 ## 원서의 말
 
-원서는 티보르 라도(Tibor Radó, 1962)가 제안한 바쁜 비버(busy beaver) 문제를 소개한다(265–266쪽). 빈 테이프에서 시작해 정지하는 $n$상태 2기호 튜링 기계가 남길 수 있는 `1`의 최댓값을 $\Sigma(n)$이라 할 때, 당시 알려진 값으로 $\Sigma(1)=1$, $\Sigma(2)=4$, $\Sigma(3)=6$, $\Sigma(4)=13$, $\Sigma(5) \ge 4098$을 표로 제시한다(266쪽).
+원서는 티보르 라도(Tibor Radó)가 1962년에 낸 바쁜 비버(busy beaver) 문제를 소개한다(265–266쪽). $n$상태 2기호 튜링 기계가 빈 테이프에서 시작해 멈출 때까지 남기는 `1`의 최댓값을 $\Sigma(n)$이라 한다. 266쪽의 표는 $\Sigma(1)=1$, $\Sigma(2)=4$, $\Sigma(3)=6$, $\Sigma(4)=13$, $\Sigma(5) \ge 4098$이다.
 
-원서는 1989년 위르겐 분트로크(Jürgen Buntrock)와 하이너 마르크센(Heiner Marxen)이 찾은 5상태 기계의 전이표를 싣고, $n=5$에서조차 하한을 높이는 일이 쉽지 않다고 적는다(267–268쪽). 이어 작은 튜링 기계가 "페르마의 마지막 '정리'"(Fermat's last "theorem")나 "골드바흐 추측"(모든 짝수는 두 소수의 합) 같은 미증명 수학 추측을 부호화할 수 있기 때문에 바쁜 비버 문제가 극도로 어렵다고 설명하며, "일부 이론가들은 $\Sigma(6)$조차 영영 계산하지 못할 것이라 의심한다"("Some theorists doubt that we shall ever compute even $\Sigma(6)$")고 덧붙인다(268쪽).
+원서는 위르겐 분트로크(Jürgen Buntrock)와 하이너 마르크센(Heiner Marxen)이 1989년에 찾은 5상태 기계의 전이표를 싣고(267쪽), $n=5$에서도 하한을 높이기가 쉽지 않다고 적는다(268쪽). 작은 튜링 기계에도 페르마의 마지막 "정리"나 골드바흐 추측(모든 짝수는 두 소수의 합)처럼 아직 증명되지 않은 추측을 담을 수 있어서 이 문제가 몹시 어렵다고 설명한다. $\Sigma(6)$조차 영영 계산하지 못하리라고 보는 이론가도 있다고 덧붙인다(268쪽).
 
 ## 연도별 변화 (1993–2026)
 
+$S(n)$은 $n$상태 기계가 빈 테이프에서 시작해 멈출 때까지 걷는 걸음 수의 최댓값이다. $10\uparrow\uparrow k$는 10을 $k$층으로 쌓은 거듭제곱이다.
+
 | 연도 | 내용 | 출처 | 확인 |
 | --- | --- | --- | --- |
-| 1995 | 앤드루 와일스(Andrew Wiles)가 페르마의 마지막 정리를 증명한 논문을 발표하여, 268쪽의 미증명 추측 예시 중 하나가 해결되었다. | [Andrew Wiles, *Annals of Mathematics* 141(3)](https://annals.math.princeton.edu/1995/141-3/p01) | 초록 확인 |
-| 2000–2001 | 마르크센과 분트로크가 6상태 기계 하한을 1990년의 $\Sigma(6) \ge 9.55 \times 10^7$에서 $\Sigma(6) > 1.29 \times 10^{865}$, $S(6) > 3.00 \times 10^{1730}$까지 끌어올렸다. | [BusyBeaverWiki, BB(6)](https://wiki.bbchallenge.org/wiki/BB(6)) | 원문 확인 |
-| 2007–2010 | 테리·숀 리고키(2007)가 $\Sigma(6) > 4.64 \times 10^{1439}$를, 파벨 크로피츠(Pavel Kropitz, 2010)가 $\Sigma(6) > 3.51 \times 10^{18267}$($S(6) > 7.41 \times 10^{36534}$)를 달성했다. | [BusyBeaverWiki, BB(6)](https://wiki.bbchallenge.org/wiki/BB(6)) | 원문 확인 |
-| 2013 | 하랄드 헬프고트(Harald Helfgott)가 약한 골드바흐 추측(7 이상의 홀수는 세 소수의 합)을 증명했다. 다만 268쪽이 언급한 짝수에 대한 강한 골드바흐 추측은 여전히 미해결이다. | [H. A. Helfgott, arXiv:1305.2897](https://arxiv.org/abs/1305.2897) | 초록 확인 |
-| 2016 | 애덤 예디디아(Adam Yedidia)와 스콧 아론슨(Scott Aaronson)이 ZFC 집합론과 독립인 7,910상태 튜링 기계와 골드바흐·리만 가설 검증 기계를 구성했고, 같은 해 스테판 오리어(Stefan O'Rear)가 ZF 독립 상한을 748상태로 줄였다. | [Yedidia & Aaronson, arXiv:1605.04343](https://arxiv.org/abs/1605.04343) / [BusyBeaverWiki, Logical independence](https://wiki.bbchallenge.org/wiki/Logical_independence) | 초록 확인 |
-| 2022 | 파벨 크로피츠가 6상태 하한을 $S(6) > 10\uparrow\uparrow 15.60$으로 경신했다. 같은 해 `bbchallenge.org`가 공개되어 5상태 바쁜 비버 증명을 위한 온라인 협업이 시작되었다. | [BusyBeaverWiki, BB(6)](https://wiki.bbchallenge.org/wiki/BB(6)) / [BB(5)](https://wiki.bbchallenge.org/wiki/BB(5)) | 원문 확인 |
-| 2024 | 6월 `mxdys`와 `Racheline`이 콜라츠 추측과 유사한 미해결 문제와 동치인 6상태 기계 **안티히드라(Antihydra)**를 발견해 $BB(6)$ 결정의 본질적 난이도를 드러냈다. | [BusyBeaverWiki, Antihydra](https://wiki.bbchallenge.org/wiki/Antihydra) | 원문 확인 |
-| 2024 | 7월 `bbchallenge` 협업(`mxdys` 등)이 Coq(현 Rocq) 증명 보조기로 $S(5) = 47,176,870$과 $\Sigma(5) = 4,098$을 정형 증명했다(2025년 9월 논문 공개, 2026년 3월 개정). 267쪽에 실린 마르크센-분트로크 기계는 $\Sigma(5)=4,098$을 달성하는 두 최종 우승 기계 중 하나로 확정되었다. | [The bbchallenge Collaboration, arXiv:2509.12337](https://arxiv.org/abs/2509.12337) / [Coq-BB5](https://github.com/ccz181078/Coq-BB5) | 원문 확인 |
-| 2024 | 10월 골드바흐 추측의 반례가 있을 때만 정지하는 **25상태** 2기호 튜링 기계가 Lean 4로 정형 검증되어, 268쪽의 서술이 구체적 상태 수로 확인되었다. | [lengyijun/goldbach_tm (GitHub)](https://github.com/lengyijun/goldbach_tm) | 원문 확인 |
-| 2025 | 6월 `mxdys`가 새 6상태 정지 기계를 찾아 하한을 $S(6) > \Sigma(6) > 10\uparrow\uparrow 10\uparrow\uparrow 10\uparrow\uparrow 8.10$까지 끌어올렸다. | [BusyBeaverWiki, BB(6)](https://wiki.bbchallenge.org/wiki/BB(6)) | 원문 확인 |
-| 2026 | 10–12월 AI 지원 구성과 Lean/Rocq 정형화가 결합되며 ZF 집합론으로 결정 불가능한 튜링 기계의 상태 수 상한이 155상태(12월 12일, Lean 검증)를 거쳐 145상태(12월 21일, 논문 증명)까지 낮아졌다($6 \le N_{\text{ZF}} \le 145$). | [BusyBeaverWiki, Logical independence](https://wiki.bbchallenge.org/wiki/Logical_independence) | 원문 확인 |
+| 1994 | 앤드루 와일스(Andrew Wiles)가 페르마의 마지막 정리의 증명을 완성했다. 논문은 1995년에 나왔다. 268쪽이 예로 든 추측 하나가 풀렸다. | [Wiles, *Annals of Mathematics* 141(3)](https://annals.math.princeton.edu/1995/141-3/p01) / [BusyBeaverWiki, Cryptids](https://wiki.bbchallenge.org/wiki/Cryptids) | 2차 출처 |
+| 2000–2001 | 6상태 하한이 1990년의 $\Sigma(6) \ge 95,524,079$에서 $\Sigma(6) > 1.29 \times 10^{865}$, $S(6) > 3.00 \times 10^{1730}$까지 올랐다. 266쪽 표에는 없는 $n=6$의 기록이다. | [BusyBeaverWiki, BB(6)](https://wiki.bbchallenge.org/wiki/BB%286%29) | 원문 확인 |
+| 2007–2010 | 2007년에 테리 리고키(Terry Ligocki)와 숀 리고키(Shawn Ligocki)가, 2010년에 파벨 크로피츠(Pavel Kropitz)가 기록을 이어받았다. 2010년 6월의 하한은 $\Sigma(6) > 3.51 \times 10^{18267}$, $S(6) > 7.41 \times 10^{36534}$다. | [BusyBeaverWiki, BB(6)](https://wiki.bbchallenge.org/wiki/BB%286%29) | 원문 확인 |
+| 2013 | 하랄드 헬프고트(Harald Helfgott)가 약한 골드바흐 추측(5보다 큰 홀수는 세 소수의 합)의 증명을 공개했다. 이 결과로 268쪽이 말한 짝수 쪽 추측까지 증명되지는 않는다. | [Helfgott, arXiv:1312.7748](https://arxiv.org/abs/1312.7748) | 초록 확인 |
+| 2016 | 애덤 예디디아(Adam Yedidia)와 스콧 애런슨(Scott Aaronson)이 추측에 반례가 있을 때만 멈추는 기계를 실제로 만들었다. 골드바흐 추측은 4,888상태, 리만 가설은 5,372상태였다. 두 사람은 ZFC 공리계로 답을 증명할 수 없는 7,910상태 기계도 만들었고, 스테판 오리어(Stefan O'Rear)가 같은 해에 748상태로 줄였다. | [Yedidia & Aaronson, arXiv:1605.04343](https://arxiv.org/abs/1605.04343) / [BusyBeaverWiki, Logical independence](https://wiki.bbchallenge.org/wiki/Logical_independence) | 원문 확인 |
+| 2022 | 5월에 숀 리고키와 크로피츠가 기록을 주고받으며 6상태 하한을 $10^{78913}$에서 $10\uparrow\uparrow 15$로 올렸다. 같은 해에 5상태 문제를 함께 증명하려는 온라인 협업 `bbchallenge`가 시작되었다. | [Ligocki의 기록표](https://www.sligocki.com/2022/06/21/bb-6-2-t15.html) / [bbchallenge 발표 글](https://discuss.bbchallenge.org/t/july-2nd-2024-we-have-proved-bb-5-47-176-870/237) | 원문 확인 |
+| 2024 | 6월에 `mxdys`와 `Racheline`이 6상태 기계 안티히드라(Antihydra)의 움직임을 밝혔다. 이 기계가 멈추는지 알려면 콜라츠 추측과 비슷한 문제를 풀어야 한다. 멈추지 않을 것으로 보이지만 증명은 없다. | [BusyBeaverWiki, Antihydra](https://wiki.bbchallenge.org/wiki/Antihydra) | 원문 확인 |
+| 2024 | 7월에 `bbchallenge`가 5상태 문제를 풀었다고 발표했다. $S(5) = 47,176,870$은 증명 보조기 Coq(지금의 Rocq)로 증명했다. $\Sigma(5) = 4,098$은 그 증명에서 뽑은 기계 목록으로 계산했고 세 번 따로 재현했다. 논문은 2025년 9월에 공개했다. | [The bbchallenge Collaboration, arXiv:2509.12337](https://arxiv.org/abs/2509.12337) / [Coq-BB5](https://github.com/ccz181078/Coq-BB5) | 원문 확인 |
+| 2024 | 10월에 시작한 공개 저장소가 골드바흐 추측에 반례가 있을 때만 멈추는 25상태 기계를 Lean 4로 검증했다. 268쪽의 말이 구체적인 상태 수로 확인되었다. | [lengyijun/goldbach_tm](https://github.com/lengyijun/goldbach_tm) | 원문 확인 |
+| 2025 | 6월에 `mxdys`가 $S(6)$과 $\Sigma(6)$의 하한을 $10\uparrow\uparrow 10\uparrow\uparrow 10\uparrow\uparrow 8$까지 올렸다. 2026년 12월에도 이 기록이 최고다. | [BusyBeaverWiki, BB(6)](https://wiki.bbchallenge.org/wiki/BB%286%29) / [2025년 정리](https://wiki.bbchallenge.org/wiki/TYBR:_2025) | 원문 확인 |
+| 2026 | 멈추는지 모르는 6상태 기계가 11월 29일 목록에서 515개로 줄었다. 2023년 5월에는 1,458,704개였다. 같은 동작을 하는 기계는 하나로 묶어 셌다. 목록을 따로 검증한 것은 아니다. | [BusyBeaverWiki, Holdouts lists](https://wiki.bbchallenge.org/wiki/Holdouts_lists) | 원문 확인 |
+| 2026 | 12월 3일에 골드바흐 추측을 담은 기계가 19상태까지 작아졌다. AI의 도움을 받았고 Lean 증명이 붙어 있다. 기계를 줄인 것이지 추측을 푼 것은 아니다. | [google-deepmind/cryptids, 19상태 기계](https://github.com/google-deepmind/cryptids/pull/47) | 원문 확인 |
+| 2026 | ZF 공리계로 답을 증명할 수 없는 기계가 155상태(12월 12일, Lean 확인)를 거쳐 145상태(12월 21일)까지 작아졌다. 145상태는 글로 쓴 증명만 있어 검증 중이다. 대부분 AI의 도움을 받은 결과다. | [BusyBeaverWiki, Logical independence](https://wiki.bbchallenge.org/wiki/Logical_independence) | 원문 확인 |
 
 ## 2026년 12월 현재
 
-원서 266–267쪽이 미확정 하한($\Sigma(5) \ge 4098$)으로 남겼던 5상태 바쁜 비버 문제는 2024년 `bbchallenge` 협업의 Coq 정형 증명으로 완전히 풀렸다. 1억 8,138만여 개의 5상태 기계를 전수 분류한 결과 $\Sigma(5)=4,098$과 최대 스텝 수 $S(5)=47,176,870$이 확정되었으며, 원서 267쪽의 1989년 마르크센-분트로크 기계도 실제로 $\Sigma(5)$의 최댓값을 달성하는 우승 기계 중 하나임이 밝혀졌다. 268쪽이 미증명 추측으로 꼽은 페르마의 마지막 정리 역시 1995년 와일스의 증명으로 해결되었다.
+266쪽이 하한으로 남긴 $\Sigma(5)$는 4,098로 확정되었다. 5상태 기계 181,385,789개를 모두 판정한 결과다. 1을 4,098개 남기는 우승 기계는 둘이고, 267쪽에 실린 기계가 그중 하나다. 이 기계를 직접 돌려 보면 11,798,826걸음 만에 멈춘다. 47,176,870걸음을 도는 $S(5)$의 우승 기계는 다른 쪽이다.
 
-반면 원서 268쪽의 나머지 전망은 여전히 유효하거나 오히려 더 날카로워졌다. 짝수에 대한 골드바흐 추측은 아직 풀리지 않았으며, 이를 부호화하는 25상태 튜링 기계가 Lean 4로 검증되었다. $\Sigma(6)$ 역시 하한만 $10\uparrow\uparrow 10\uparrow\uparrow 10\uparrow\uparrow 8.10$ 이상으로 치솟았을 뿐, 2024년 발견된 안티히드라 등 콜라츠형 미결정 기계들 때문에 정확한 값을 구하는 일은 요원하다. 나아가 2026년 말 기준 ZF 공리계와 독립인 튜링 기계가 145상태까지 작아지면서, 작은 상태 수에서 이미 표준 수학의 증명 한계에 부딪힌다는 사실이 구체적으로 확인되고 있다.
+$\Sigma(6)$은 하한만 알려져 있다. 6상태에는 안티히드라처럼 콜라츠 추측을 닮은 기계가 있어 268쪽의 비관은 아직 깨지지 않았다. 골드바흐 추측도 미해결이다.
+
+원서에 나오지는 않지만 268쪽과 같은 방식으로 기계에 담은 리만 가설은 사정이 달라졌다. 2026년 11월 20일에 레벤트 알푀게(Levent Alpöge)가 AI 모델 Claude와 함께 찾은 증명을 Lean 코드로 공개했다. 다음 날 Lean FRO와 Mathlib Initiative는 명제와 증명이 모두 맞다고 [확인했다](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/). MIT의 앤드루 서덜랜드(Andrew Sutherland)도 [여러 검사기로 다시 확인했다](https://math.mit.edu/~drew/grh/). 여기까지가 기계로 검사한 범위다. 학술지 심사를 마쳤다는 자료는 찾지 못했으므로 이 문서에서는 `검증 중`으로 둔다. 증명이 맞다면 리만 가설의 반례를 찾는 기계는 영원히 멈추지 않는다. 이런 기계는 2026년 12월에 [80상태까지 줄었다](https://github.com/google-deepmind/cryptids).
