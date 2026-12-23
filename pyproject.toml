@@ -30,6 +30,7 @@ dev-mode-dirs = [
     "08_random_numbers",
     "09_mathematical_research",
     "12_error_correcting_codes",
+    "16_genetic_algorithms",
     "31_turing_machines",
     "36_neural_networks_that_learn",
     "39_noncomputable_functions",
