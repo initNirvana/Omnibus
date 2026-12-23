@@ -16,6 +16,7 @@
 | --- | --- | --- | --- |
 | 2005 | 조엘 햄킨스(Joel David Hamkins)와 알렉세이 먀스니코프(Alexei Miasnikov)가 거의 모든 튜링 기계의 정지 여부를 다항 시간에 판정하는 방법을 보였다. 상태 수가 늘어날수록 풀리는 기계의 비율이 1에 가까워진다. 391쪽처럼 한쪽으로만 무한한 테이프를 쓰고, 머리가 테이프 끝에서 떨어지면 계산이 끝난다고 보는 모형에서 나온 결과다. | [Hamkins & Miasnikov, arXiv:math/0504351](https://arxiv.org/abs/math/0504351) | 원문 확인 |
 | 2016 | 애덤 예디디아(Adam Yedidia)와 스콧 애런슨(Scott Aaronson)이 7,910상태 기계를 만들었다. 수학의 표준 공리계 ZFC에 모순이 없다면, 이 기계가 영원히 돈다는 것을 ZFC 안에서는 증명할 수 없다. | [Yedidia & Aaronson, arXiv:1605.04343](https://arxiv.org/abs/1605.04343) | 초록 확인 |
+| 2020 | 지정펑(Zhengfeng Ji) 등 다섯 명이 정지 문제를 두 사람이 함께 하는 게임의 문제로 빠르게 바꾸는 방법을 발표했다. 두 사람은 서로 말할 수 없고 양자 얽힘(떨어진 입자들의 상태가 하나로 묶이는 현상)만 이용한다. 기계가 멈추면 이길 확률을 1까지 끌어올릴 수 있고, 멈추지 않으면 절반을 넘지 못한다. 그래서 둘 중 어느 쪽인지 가려내는 알고리즘도 없다. 이 결과를 MIP\*=RE라고 부른다. 2026년 10월에 학술지 *Annals of Mathematics* 게재가 확정되었다고 저자들이 알렸고, Lean 검증도 끝났다. | [Ji et al., arXiv:2001.04383](https://arxiv.org/abs/2001.04383) / [Lean 증명 코드](https://github.com/vidick/MIPRE-formalization) | 초록 확인 |
 | 2024 | `bbchallenge` 협업이 빈 테이프에서 시작하는 5상태 2기호 기계 181,385,789개를 모두 판정했다. 394쪽에서 불가능하다고 한 것은 모든 기계를 한꺼번에 다룰 때의 이야기다. 기계의 크기를 정해 두면 풀리는 경우가 있다(39장 참조). | [The bbchallenge Collaboration, arXiv:2509.12337](https://arxiv.org/abs/2509.12337) | 원문 확인 |
 | 2026 | ZF 공리계로는 멈추는지 아닌지 증명할 수 없는 기계가 12월 21일에 145상태까지 작아졌다. Lean으로 확인된 것은 12월 12일의 155상태까지다. 145상태는 글로 쓴 증명만 있어 검증 중이다. | [BusyBeaverWiki, Logical independence](https://wiki.bbchallenge.org/wiki/Logical_independence) | 원문 확인 |
 

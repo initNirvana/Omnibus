@@ -117,3 +117,5 @@ False
 - 상자의 상태가 6개라는 것을 알면 추측을 확인할 수 있다. 원서는 `001`을 0번부터 5번까지 넣은 여섯 단어를 받아들이면 `01(001)*01` 전체를 받아들인다고 한다. 테스트는 상태가 6개이고 도착 상태가 하나인 기계를 뒤져 이 말을 확인한다. 이 조건에서는 앞의 네 단어로도 충분하고 세 단어로는 모자란다.
 
 [전체 코드](https://github.com/initNirvana/Omnibus/blob/master/02_finite_automata/finite_automata.py)
+
+[이 장의 뒷이야기](../updates/02_finite_automata.md)

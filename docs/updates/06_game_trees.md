@@ -23,11 +23,12 @@ Samuel의 승리 이야기는 자료마다 다르다. [2007년 Science 논문](h
 | 2016 | DeepMind의 AlphaGo가 이세돌 9단을 4–1로 이겼다. 신경망으로 둘 만한 수와 형세를 평가하고 MCTS로 탐색했다. | [DeepMind](https://deepmind.google/research/alphago/) · [Silver et al., Nature 2016](https://www.nature.com/articles/nature16961) | 원문 확인 |
 | 2017 | DeepMind의 AlphaZero가 체스·쇼기·바둑에서 당시의 최강급 프로그램을 이겼다. 사람의 기보나 손으로 만든 평가 함수 없이 혼자 두며 배웠다. 알파-베타 대신 MCTS를 썼다. 논문은 2018년 *Science*에 실렸다. | [Silver et al., arXiv:1712.01815](https://arxiv.org/abs/1712.01815) · [Science 2018](https://doi.org/10.1126/science.aar6404) | 원문 확인 |
 | 2020 | 체스 프로그램 Stockfish 12에 신경망 평가 함수 NNUE가 들어갔다. 이 함수가 매긴 값은 여전히 알파-베타 탐색에 쓴다. 원서의 구조로 보면 위치 평가기만 바뀌었다. | [Stockfish 12 공식 발표](https://stockfishchess.org/blog/2020/stockfish-12/) | 원문 확인 |
-| 2023 | Hiroki Takizawa가 8×8 오델로를 풀었고 완벽하게 두면 비긴다고 발표했다. 다른 사람이 재현했거나 정식으로 출판되었다는 기록을 찾지 못해 검증 중으로 둔다. | [Takizawa, arXiv:2310.19387](https://arxiv.org/abs/2310.19387) · [소개 글](https://blog.computationalcomplexity.org/2023/11/othello-solved.html) | 원문 확인 |
+| 2022 | Tony T. Wang 등이 바둑 프로그램 KataGo를 속이는 프로그램을 학습시켜 97% 넘게 이겼다. KataGo는 사람을 뛰어넘는 수준으로 설정했다. 바둑을 더 잘 둔 것이 아니라 KataGo가 큰 실수를 하게 만들었다. 2024년 후속 연구가 시험한 방어법 세 가지도 새로 학습한 공격을 막지 못했다. | [Wang et al., arXiv:2211.00241](https://arxiv.org/abs/2211.00241) · [Tseng et al., arXiv:2406.12843](https://arxiv.org/abs/2406.12843) | 초록 확인 |
+| 2023 | Hiroki Takizawa가 8×8 오델로를 풀었고 완벽하게 두면 비긴다고 발표했다. 다른 사람이 재현했거나 정식으로 출판되었다는 기록을 찾지 못해 검증 중으로 둔다. 2026년 11월에는 이 결과를 증명 검사 프로그램 Lean으로 옮긴 풀이가 공개되었다. 처음 10수만 검사했고, 그 뒤의 값을 적은 Takizawa의 표는 맞다고 가정했다. | [Takizawa, arXiv:2310.19387](https://arxiv.org/abs/2310.19387) · [Lean 풀이](https://github.com/iasakura/tppmark2026/pull/1) · [소개 글](https://blog.computationalcomplexity.org/2023/11/othello-solved.html) | 원문 확인 |
 | 2024 | DeepMind의 Anian Ruoss 등이 Stockfish 16의 평가값으로 트랜스포머(신경망의 한 종류)를 학습시켰다. 트리를 탐색하지 않고도 온라인 체스 사이트 Lichess의 블리츠 점수 2895를 얻었다. 논문은 이를 그랜드마스터 수준이라고 한다. | [Ruoss et al., arXiv:2402.04494](https://arxiv.org/abs/2402.04494) | 초록 확인 |
 
 ## 2026년 12월 현재
 
-원서(38쪽)에 나오는 세 게임 가운데 풀린 것은 체커뿐이다. 체스(1997)와 바둑(2016)에서는 프로그램이 최고 수준의 사람을 이겼지만 그렇다고 게임이 풀린 것은 아니다. 두 게임 모두 양쪽이 최선으로 두면 누가 이기는지 아직 [증명되지 않았다](https://en.wikipedia.org/wiki/Solving_chess).
+원서(38쪽)에 나오는 세 게임 가운데 풀린 것은 체커뿐이다. 체스(1997)와 바둑(2016)에서는 프로그램이 최고 수준의 사람을 이겼지만 그렇다고 게임이 풀린 것은 아니다. 두 게임 모두 양쪽이 최선으로 두면 누가 이기는지 아직 [증명되지 않았다](https://en.wikipedia.org/wiki/Solving_chess). 체스는 킹을 포함해 말이 7개 이하로 남은 끝내기까지 답이 모두 알려져 있다.
 
 원서의 방법은 게임에 따라 다르게 남았다. 바둑에서는 미니맥스와 알파-베타 대신 MCTS와 신경망을 함께 쓰는 방식이 자리 잡았다. 체스의 Stockfish는 지금도 알파-베타로 탐색하지만 프로그래머가 손으로 만들던 위치 평가기를 신경망으로 바꿨다. 2024년에는 트리 탐색 없이 체스를 잘 두는 신경망도 나왔다.

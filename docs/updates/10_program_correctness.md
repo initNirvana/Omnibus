@@ -25,10 +25,11 @@
 | 2024 | Andrea Lattuada 등이 Rust 프로그램을 검증하는 도구 Verus를 SOSP 2024에 발표했다. SMT 솔버를 쓴다. 첫 논문은 2023년에 공개했다. | [Lattuada et al., arXiv:2303.05491](https://arxiv.org/abs/2303.05491) · [SOSP 2024](https://doi.org/10.1145/3694715.3695952) | 초록 확인 |
 | 2024 | 아마존 웹 서비스(AWS)가 접근 권한을 정하는 언어 Cedar의 모형을 Lean으로 만들고, 구성 요소들이 안전성과 보안 성질을 지킨다는 것을 증명했다고 알렸다. | [AWS](https://aws.amazon.com/blogs/opensource/lean-into-verified-software-development/) | 원문 확인 |
 | 2025 | CompCert를 검증한 Coq가 The Rocq Prover로 이름을 바꾸고 첫 판인 9.0을 냈다. | [Rocq 변경 기록](https://rocq-prover.org/changelog) · [이름을 바꾼 이유](https://rocq-prover.org/about) | 원문 확인 |
-| 2026 | Anthropic은 AI가 공개 라이브러리 123개의 시험용 진입점 239개를 대상으로, 정해진 조건에서 프로그램이 죽지 않는다는 증명을 썼다고 발표했다. 아마존도 양자내성암호 라이브러리 두 개를 빌드한 바이너리(기계어 파일) 11개가 명세대로 계산함을 AI로 증명했다고 했다. 증명 검사는 기계가 했다. 둘 다 회사의 자체 발표다. | [Anthropic](https://www.anthropic.com/research/formal-verification) · [Amazon Science](https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level) | 원문 확인 |
+| 2026 | Anthropic은 AI가 공개 라이브러리 123개의 시험용 진입점 239개를 대상으로, 정해진 조건에서 프로그램이 죽지 않는다는 증명을 썼다고 발표했다. 아마존도 양자내성암호 라이브러리 두 개를 빌드한 바이너리(기계어 파일) 11개가 명세대로 계산한다는 것을 AI로 증명했다고 했다. 증명 검사는 기계가 했다. 둘 다 회사의 자체 발표다. 12월에는 Google DeepMind 등이 메신저 Signal의 암호 라이브러리를 컴파일한 기계어에서 주요 보안 성질을 AI로 증명했다는 논문을 공개했다. 심사 전이고, 단체 대화와 실행 시간으로 비밀이 새는 문제는 다루지 않았다. | [Anthropic](https://www.anthropic.com/research/formal-verification) · [Amazon Science](https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level) · [Chaudhuri et al., arXiv:2612.26424](https://arxiv.org/abs/2612.26424) | 원문 확인 |
+| 2026 | 증명을 검사하는 프로그램에서도 버그가 잇달아 나왔다. 7월에는 콜라츠 추측이 틀렸다는 가짜 증명이 Lean의 검사를 통과했다. OpenAI의 AI 등이 찾은 다른 버그까지 8월에 고쳤다. Rocq에서도 비슷한 버그를 여럿 찾아 고쳤다. | [Lean 사후 분석, 8월 1일](https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/) · [8월 24일](https://leodemoura.github.io/blog/2026-8-24-postmortem-for-the-kernel-soundness-bug-hunt/) · [Rocq 버그 목록](https://github.com/rocq-prover/rocq/blob/master/dev/doc/critical-bugs.md) | 원문 확인 |
 
 ## 2026년 12월 현재
 
 원서(63–68쪽)의 `EUCLID` 증명은 몇 줄짜리 프로그램을 손으로 다뤘다. 지금은 Rocq(2025년에 Coq에서 바꾼 이름)와 Isabelle/HOL 같은 증명 보조기로 컴파일러와 운영체제 커널, 암호 라이브러리를 검증한다.
 
-원서의 "증명이 올바르다면"이라는 단서는 지금도 모양을 바꿔 남아 있다. 증명 과정의 실수는 기계가 잡아 준다. 그러나 명세가 원하는 뜻을 다 담았는지, 증명하지 않은 부분에 버그가 없는지는 여전히 따로 확인해야 한다. 2006년과 2011년에 나온 버그가 그런 예다. 2026년의 AI 증명도 대부분 "죽지 않는다"는 증명이거나 특정 라이브러리만 다룬 것이다.
+원서의 "증명이 올바르다면"이라는 단서는 지금도 모양을 바꿔 남아 있다. 증명 과정의 실수는 대부분 기계가 잡아 준다. 다만 2026년에는 그 기계에도 버그가 있어 틀린 증명을 통과시킨 일이 드러났다. 그래서 따로 만든 검사 프로그램으로 한 번 더 확인하기도 한다. 또 명세가 원하는 뜻을 다 담았는지, 증명하지 않은 부분에 버그가 없는지는 여전히 따로 확인해야 한다. 2006년과 2011년에 나온 버그가 그런 예다. 2026년의 AI 증명도 대부분 "죽지 않는다"는 증명이거나 특정 라이브러리만 다룬 것이다.

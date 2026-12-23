@@ -22,6 +22,7 @@
 | 2016 | Muła가 글자 16~64개를 한꺼번에 비교하는 SIMD 명령으로 문자열을 찾는 방법을 정리했다. 지금의 CPU에서는 표를 보고 건너뛰는 것보다 여러 글자를 한꺼번에 비교하는 쪽이 빠를 수 있다고 설명한다. | [Muła, *SIMD-friendly algorithms for substring searching* (2016)](http://0x80.pl/notesen/2016-11-28-simd-strfind.html) | 원문 확인 |
 | 2018–2020 | Gagie, Navarro, Prezza가 비슷한 내용이 되풀이되는 텍스트용 색인을 발표했다. 색인 크기가 텍스트 길이가 아니라 되풀이 정도를 나타내는 값 $r$에 비례하고, 패턴이 나온 위치도 빠르게 찾는다. 유전체 자료나 여러 판이 쌓인 문서에 알맞다. | [Gagie, Navarro & Prezza, arXiv:1809.02792 (2018)](https://arxiv.org/abs/1809.02792) | 초록 확인 |
 | 2021 | Python 3.10이 긴 문자열을 찾을 때 Two-Way 알고리즘을 쓰기 시작했다. 그전에는 Boyer–Moore 계열을 섞은 방법이라 최악의 경우 시간이 두 길이의 곱에 비례할 수 있었다. | [Python 3.10 변경 사항](https://docs.python.org/3/whatsnew/3.10.html) | 원문 확인 |
+| 2025–2026 | Becker 등이 되풀이가 많은 텍스트용 색인을 새로 냈다(2026년 ICALP 학회 발표). 2018년의 색인은 작지만 메모리를 이곳저곳 읽느라 실제로는 느렸다. 새 색인은 메모리를 읽는 횟수를 줄였다. 비슷한 유전체를 모은 자료에서 2018년의 색인보다 작으면서, 패턴의 위치를 찾는 속도는 자릿수가 달라질 만큼 빨랐다고 한다. | [Becker et al., *Compressing Suffix Trees by Path Decompositions* (ICALP 2026)](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ICALP.2026.24) | 원문 확인 |
 
 ## 2026년 12월 현재
 

@@ -15,11 +15,12 @@
 | 연도 | 내용 | 출처 | 확인 |
 | --- | --- | --- | --- |
 | 1998–1999 | 여러 줄의 검출기로 나선을 그리며 찍는 다중 슬라이스 CT가 제품으로 나왔고, 그 스캔과 재구성 이론이 정리되었다. 원서의 장치는 한 줄짜리 검출기로 한 단면을 찍는다(192쪽). | [Hu, *Medical Physics* 26(1), 5–18 (1999)](https://doi.org/10.1118/1.598470) | 초록 확인 |
+| 2002 | Katsevich가 나선 CT 자료에서 단면을 이론상 정확하게 되살리는 공식을 냈다. 2차원 검출기로 나선을 그리며 찍을 때 쓰며, 필터를 건 뒤 역투영하는 순서로 계산한다. 197쪽이 한 단면을 놓고 말한 완벽한 재구성을 나선 촬영에서 다룬 셈이다. | [Katsevich, *SIAM J. Appl. Math.* 62(6), 2012–2026 (2002)](https://stars.library.ucf.edu/facultybib2000/3280/) | 초록 확인 |
 | 2004 | Candès, Romberg, Tao가 압축 센싱의 출발점이 된 논문을 공개했다(2006년 출간). 신호에 0이 아닌 값이 적으면 일부 주파수만 재고도 높은 확률로 정확히 재구성할 수 있다. 투영 수가 유한해서 어렵다던 197쪽의 문제에 조건부로 답한 셈이다. | [Candès, Romberg & Tao, arXiv:math/0409186](https://arxiv.org/abs/math/0409186) | 초록 확인 |
 | 2011 | GE의 재구성 제품 Veo가 미국 FDA의 510(k) 허가를 받았다. X선 장치와 잡음의 모형을 세우고 영상을 거듭 고쳐 가는 모델 기반 반복 재구성(MBIR) 방식이다. | [FDA 510(k) K103489 (openFDA API)](https://api.fda.gov/device/510k.json?search=k_number:K103489) | 원문 확인 (허가 사실) |
 | 2019 | GE의 Deep Learning Image Reconstruction(4월)과 Canon의 AiCE(6월과 7월, 두 기종)가 FDA 허가를 받았다. 사람이 설계한 필터(198쪽) 대신 학습한 신경망을 재구성에 쓴다. | [K183202](https://api.fda.gov/device/510k.json?search=k_number:K183202), [K183046](https://api.fda.gov/device/510k.json?search=k_number:K183046), [K182901](https://api.fda.gov/device/510k.json?search=k_number:K182901) (openFDA API) | 원문 확인 (허가 사실) |
 | 2021 | Siemens의 NAEOTOM Alpha가 FDA 허가를 받았다. FDA는 거의 10년 만에 나온 큰 CT 기술 개선이라고 했다. 기존 검출기(193쪽)는 X선의 총에너지를 재지만, 이 제품의 광자계수 검출기는 통과한 광자를 하나씩 잰다. | [FDA 발표문 (2021-09-30)](https://content.govdelivery.com/accounts/USFDA/bulletins/2f55574), [FDA 510(k) K211591 (openFDA API)](https://api.fda.gov/device/510k.json?search=k_number:K211591) | 원문 확인 |
-| 2026 | GE HealthCare의 Photonova Spectra가 3월에 FDA 허가를 받았다. 실리콘 검출기를 쓰는 광자계수 CT다. 2022년에 허가를 받은 삼성 뉴로로지카의 OmniTom Elite까지 더하면 이 방식의 CT로 허가받은 회사는 적어도 세 곳이다. | [FDA 510(k) K253520 (openFDA API)](https://api.fda.gov/device/510k.json?search=k_number:K253520), [삼성전자 발표 (2022-03)](https://news.samsung.com/global/neurologica-announces-fda-510k-clearance-for-photon-counting-computed-tomography-using-omnitom-elite) | 원문 확인 (허가 사실) |
+| 2026 | 3월에 광자계수 CT 두 가지가 FDA 허가를 받았다. GE HealthCare의 Photonova Spectra는 실리콘 검출기를 쓰고, MARS Bioimaging의 제품은 팔만 찍는다. 2022년에 허가를 받은 삼성 뉴로로지카의 OmniTom Elite까지 더하면 이 방식의 CT로 허가받은 회사는 적어도 네 곳이다. | [FDA 510(k) K253520 (openFDA API)](https://api.fda.gov/device/510k.json?search=k_number:K253520), [FDA 510(k) K252249](https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252249.pdf), [삼성전자 발표 (2022-03)](https://news.samsung.com/global/neurologica-announces-fda-510k-clearance-for-photon-counting-computed-tomography-using-omnitom-elite) | 원문 확인 (허가 사실) |
 
 ## 2026년 12월 현재
 

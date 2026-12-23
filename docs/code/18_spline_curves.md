@@ -105,3 +105,5 @@ return a[i] + u * (b[i] + u * (c[i] + u * d[i]))
 - 만나는 점에서 맞추는 것은 위치와 기울기까지다. 휘는 정도(2차 미분)는 갑자기 바뀌기도 한다. 2차 미분까지 맞추는 다른 스플라인과는 결과가 다르다.
 
 [전체 코드](https://github.com/initNirvana/Omnibus/blob/master/18_spline_curves/splines.py)
+
+[이 장의 뒷이야기](../updates/18_spline_curves.md)

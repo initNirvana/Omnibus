@@ -21,7 +21,9 @@
 | 2010 | 5월에 앤드루 웨이드(Andrew J. Wade)가 비스듬히 움직이는 첫 우주선 제미니(Gemini)를 공개했다. 글라이더로 된 명령 테이프를 읽어 새 몸체를 짓고 옛 몸체를 지우면서 움직인다. 자기를 다시 짓지만 수가 늘지는 않는다. | [LifeWiki 사본, Gemini](https://conwaylife.njohnston.ca/wiki/Gemini) | 2차 출처 |
 | 2013 | 데이브 그린(Dave Greene)이 명령 테이프까지 통째로 복제하는 패턴을 라이프 게임에서 처음 만들었다. | [Wikipedia, Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life) | 2차 출처 |
 | 2018 | 애덤 가우처(Adam P. Goucher)가 사방으로 자기 사본을 만드는 패턴(0E0P 메타셀)을 공개했다. 사본 수에 한계가 없는 복제 패턴으로는 라이프 게임에서 처음이라고 설명한다. | [Goucher의 글](https://cp4space.hatsya.com/2018/11/12/fully-self-directed-replication/) | 원문 확인 |
+| 2022 | 빌레 살로(Ville Salo)와 일카 퇴르메(Ilkka Törmä)가 라이프 게임을 거꾸로 되짚는 오랜 문제를 풀었다. 몇 세대를 정하든, 딱 그만큼만 과거로 거슬러 올라갈 수 있는 배치가 있다. 콘웨이가 1972년에 상금 50달러를 건 물음을 넓힌 것이다. 원래 물음은 2016년에 풀렸다. | [Salo & Törmä, ICALP 2022](https://doi.org/10.4230/LIPIcs.ICALP.2022.131) · [arXiv:2202.07346](https://arxiv.org/abs/2202.07346) | 원문 확인 |
 | 2023 | 라이프 게임에 모든 주기의 진동자가 있음이 증명되었다. 진동자는 정해진 세대마다 처음 모양으로 돌아오는 패턴이다. 마지막까지 남은 주기 19와 41이 7월까지 발견되었고 논문은 12월에 나왔다. | [Brown et al., arXiv:2312.02799](https://arxiv.org/abs/2312.02799) | 원문 확인 |
+| 2026 | 간쯔웨(Ziyue Gan) 등 세 사람이 살로와 퇴르메가 남긴 질문에 답했다고 발표했다. 아무리 오랜 세대 뒤에도 저마다 나타날 수 있지만, 한 배치 안에 함께 나타날 수는 없는 두 무늬가 있다는 것이다. 증명의 두 단계는 컴퓨터로 확인했다. 심사 전이라 검증 중이다. | [Gan et al., arXiv:2609.34122](https://arxiv.org/abs/2609.34122) | 초록 확인 |
 
 ## 2026년 12월 현재
 

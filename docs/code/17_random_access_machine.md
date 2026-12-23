@@ -136,3 +136,5 @@ Result(memory={1: 5, 2: 7, 3: 12}, line=4, steps=3)
 - 0번지에 1을 두는 방법은 원서에 없다. 3번지부터 전부 테이프라서 상수를 둘 곳이 0번지밖에 없었다.
 
 [전체 코드](https://github.com/initNirvana/Omnibus/blob/master/17_random_access_machine/ram.py)
+
+[이 장의 뒷이야기](../updates/17_random_access_machine.md)

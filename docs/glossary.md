@@ -18,6 +18,12 @@ SAT에서 절마다 변수를 3개까지만 쓰도록 제한하면 3-SAT이고, 
 
 나오는 곳: [25장](updates/25_fast_multiplication.md), [34장](updates/34_satisfiability.md)
 
+### 가역 튜링 기계 (reversible Turing machine)
+
+계산을 거꾸로 되짚을 수 있는 튜링 기계다. 어떤 순간을 보아도 바로 앞 단계가 많아야 하나뿐이다. 보통의 튜링 기계보다 조건이 까다로워서 작게 만들기가 더 어렵다.
+
+나오는 곳: [51장](updates/51_universal_turing_machines.md)
+
 ### 강한 다항 시간 (strongly polynomial time)
 
 계산 횟수가 숫자의 개수로만 정해지고 숫자가 몇 자리인지와는 상관없는 다항 시간이다. 표에 적힌 값이 5에서 5,000,000으로 커져도 덧셈과 곱셈의 횟수에 대한 보장이 그대로다.
@@ -59,6 +65,12 @@ SAT에서 절마다 변수를 3개까지만 쓰도록 제한하면 3-SAT이고, 
 "그리고", "또는", "아님"을 계산하는 소자를 이어 만든 계산 모형이다. 불 회로라고도 한다. 소자의 개수를 크기, 입력에서 출력까지 거치는 소자의 최대 개수를 깊이라고 한다. 상수 차수 회로는 소자 하나에 들어오는 선의 수를 정해 둔 것이고, 임계 회로는 합이 기준값을 넘는지 따지는 소자를 쓴다.
 
 나오는 곳: [25장](updates/25_fast_multiplication.md), [27장](updates/27_perceptrons.md), [41장](updates/41_np_completeness.md), [56장](updates/56_vlsi_computers.md)
+
+### 다항 계층과 Σ₂ᵖ-완전 (polynomial hierarchy, Σ₂ᵖ-complete)
+
+NP보다 어려워 보이는 문제들을 층층이 나눈 것이다. NP의 바로 위층이 $\Sigma_2^p$이고, 그 층에서 가장 어려운 문제를 $\Sigma_2^p$-완전이라고 한다. "이 식과 같은 뜻인 더 짧은 식이 있는가"가 그런 문제다. 짧은 식을 받아도 뜻이 같은지 확인하는 일부터 어렵다.
+
+나오는 곳: [20장](updates/20_karnaugh_maps.md)
 
 ### 다항 시간 (Polynomial Time)
 
@@ -390,9 +402,9 @@ P와 NP가 다르다는 것을 흔한 방식으로는 증명할 수 없는 까�
 
 나오는 곳: [25장](updates/25_fast_multiplication.md), [30장](updates/30_partition_problem.md), [34장](updates/34_satisfiability.md)
 
-### L, NL, SL, RL, BPL (Logspace Classes)
+### L, NL, UL, SL, RL, BPL (Logspace Classes)
 
-모두 로그공간으로 푸는 문제의 모임이고, 기계가 다음 할 일을 고르는 방식만 다르다. L은 결정적, NL은 비결정적이며 SL은 갔던 길을 거꾸로도 갈 수 있는 대칭적인 비결정적 기계다. RL과 BPL은 난수를 쓰며, 틀릴 확률이 RL은 답이 "예"일 때만 있고 BPL은 양쪽에 다 있다. $L = SL$은 증명되었고 $L = NL$인지는 모른다.
+모두 로그공간으로 푸는 문제의 모임이고, 기계가 다음 할 일을 고르는 방식만 다르다. L은 결정적, NL은 비결정적이며 SL은 갔던 길을 거꾸로도 갈 수 있는 대칭적인 비결정적 기계다. RL과 BPL은 난수를 쓰며, 틀릴 확률이 RL은 답이 "예"일 때만 있고 BPL은 양쪽에 다 있다. UL은 비결정적이지만 답으로 가는 갈래가 많아야 하나다. $L = SL$은 증명되었고 $L = NL$인지는 모른다.
 
 나오는 곳: [7장](updates/07_chomsky_hierarchy.md), [26장](updates/26_nondeterminism.md), [62장](updates/62_parallel_computing.md)
 
@@ -401,6 +413,12 @@ P와 NP가 다르다는 것을 흔한 방식으로는 증명할 수 없는 까�
 로그공간 기계에 입력 길이마다 미리 만든 도움말을 하나씩 주었을 때 풀리는 문제의 모임이다. 길이가 같은 입력은 모두 같은 도움말을 쓴다. 도움말의 길이는 입력 길이의 다항식을 넘지 않아야 한다.
 
 나오는 곳: [26장](updates/26_nondeterminism.md)
+
+### MIP*=RE
+
+양자 얽힘을 나눠 가진 두 사람에게 따로 질문해 확인할 수 있는 문제의 범위를 밝힌 정리다. 그 범위에는 정지 문제까지 들어간다. 이런 게임에서 이길 확률이 얼마나 되는지 어림하는 알고리즘도 없다는 뜻이 된다.
+
+나오는 곳: [59장](updates/59_halting_problem.md)
 
 ### NC (Nick's Class)
 
@@ -682,9 +700,9 @@ Prolog를 간단하게 줄인 언어다. 적은 사실과 규칙에서 끌어낼
 
 ### Lean (Lean Theorem Prover)
 
-요즘 수학 증명을 검사할 때 널리 쓰는 증명 보조기이자 프로그래밍 언어다. Mathlib은 여러 사람이 Lean으로 쌓아 온 큰 수학 자료집이다. "Lean 증명이 있다"는 말은 Lean에 적은 명제까지는 기계가 확인했다는 뜻이다. 논문의 주장 전체가 확인되었다는 뜻은 아닐 수 있다.
+요즘 수학 증명을 검사할 때 널리 쓰는 증명 보조기이자 프로그래밍 언어다. Mathlib은 여러 사람이 Lean으로 쌓아 온 큰 수학 자료집이다. "Lean 증명이 있다"는 말은 Lean에 적은 명제까지는 기계가 확인했다는 뜻이다. 논문의 주장 전체가 확인되었다는 뜻은 아닐 수 있다. 2026년에는 Lean의 검사 프로그램에서도 버그가 나와 고쳤다. 그래서 중요한 증명은 따로 만든 검사기로 한 번 더 확인하기도 한다. cslib-frontier는 컴퓨터 과학의 증명을 Lean으로 모으는 공개 라이브러리다.
 
-나오는 곳: [5장](updates/05_godels_theorem.md), [25장](updates/25_fast_multiplication.md), [32장](updates/32_fast_fourier_transform.md), [39장](updates/39_noncomputable_functions.md), [58장](updates/58_predicate_calculus.md)
+나오는 곳: [5장](updates/05_godels_theorem.md), [10장](updates/10_program_correctness.md), [22장](updates/22_minimum_spanning_trees.md), [25장](updates/25_fast_multiplication.md), [32장](updates/32_fast_fourier_transform.md), [39장](updates/39_noncomputable_functions.md), [57장](updates/57_linear_programming.md), [58장](updates/58_predicate_calculus.md)
 
 ### SMT 솔버 (SMT Solver)
 
@@ -724,6 +742,12 @@ Prolog를 간단하게 줄인 언어다. 적은 사실과 규칙에서 끌어낼
 
 나오는 곳: [8장](updates/08_random_numbers.md), [22장](updates/22_minimum_spanning_trees.md), [35장](updates/35_sequential_sorting.md), [41장](updates/41_np_completeness.md), [61장](updates/61_searching_strings.md)
 
+### 동형암호 (homomorphic encryption)
+
+자료를 암호화한 채로 계산하는 기술이다. 암호를 풀면 원래 자료로 계산한 것과 같은 결과가 나온다. 자료를 보여 주지 않고 남의 컴퓨터에 계산을 맡길 수 있지만 보통 계산보다 훨씬 느리다.
+
+나오는 곳: [42장](updates/42_number_systems.md)
+
 ### 리만 가설 (Riemann Hypothesis)
 
 소수가 얼마나 고르게 퍼져 있는지를 말해 주는 1859년의 가설이다. 리만 제타 함수의 값이 0이 되는 곳은 이미 아는 단순한 자리(음의 짝수)를 빼면 모두 한 직선 위에 있다는 내용이다. 참이면 어떤 수까지 소수가 몇 개인지 어림한 값의 오차가 아주 작다는 결론이 나온다. 2026년 11월에 Lean 증명이 공개되었고 사람의 검토가 진행 중이다.
@@ -741,6 +765,12 @@ Prolog를 간단하게 줄인 언어다. 적은 사실과 규칙에서 끌어낼
 2를 여러 번 곱하고 1을 뺀 꼴의 소수다. $2^3-1=7$이 그 예다. 이런 꼴은 빨리 시험하는 방법이 따로 있어 아주 큰 소수의 기록은 대개 여기서 나온다.
 
 나오는 곳: [50장](updates/50_detecting_primes.md)
+
+### 버치-스위너턴다이어 추측 (Birch and Swinnerton-Dyer conjecture)
+
+타원곡선에 유리수 점이 얼마나 많은지를 그 곡선에서 만든 함수 하나로 알 수 있다는 추측이다. 리만 가설, P와 NP 문제와 함께 상금이 걸린 밀레니엄 문제다.
+
+나오는 곳: [58장](updates/58_predicate_calculus.md)
 
 ### 벨 부등식 (Bell Inequality)
 
@@ -1104,6 +1134,12 @@ $n \times n$ 행렬 두 개를 곱할 때 $n$이 커지면 연산이 얼마나 �
 
 나오는 곳: [41장](updates/41_np_completeness.md), [54장](updates/54_np_complete_problems.md)
 
+### 지수 분포 (exponential distribution)
+
+언제 일어날지 모르는 일을 기다리는 시간을 나타낼 때 쓰는 확률 분포다. 짧은 시간이 흔하고 길어질수록 드물다. 지금까지 얼마나 기다렸는지는 앞으로 기다릴 시간에 영향을 주지 않는다.
+
+나오는 곳: [4장](updates/04_simulation.md)
+
 ### 체이닝과 오픈 어드레싱 (chaining, open addressing)
 
 해시 테이블에서 충돌을 처리하는 두 방법이다. 체이닝은 같은 칸에 온 키를 목록으로 이어 둔다. 오픈 어드레싱은 정해진 순서로 다른 칸을 살펴 빈칸에 넣는다.
@@ -1163,6 +1199,12 @@ $n \times n$ 행렬 두 개를 곱할 때 $n$이 커지면 연산이 얼마나 �
 여러 변경을 모두 하거나 하나도 하지 않게 묶은 것이다. 계좌 이체에서 한쪽 돈만 빠지고 끝나면 안 되므로 출금과 입금을 한 묶음으로 처리한다.
 
 나오는 곳: [65장](updates/65_relational_databases.md)
+
+### 편집 거리 (edit distance)
+
+한 문자열을 다른 문자열로 바꾸려면 글자를 적어도 몇 번 넣거나 빼거나 바꾸어야 하는지 센 값이다. "고양이"와 "고등어"의 편집 거리는 2다. 맞춤법 검사와 유전자 비교에 쓴다.
+
+나오는 곳: [15장](updates/15_time_and_space_complexity.md)
 
 ### 푸리에 변환 (Fourier Transform)
 
@@ -1238,6 +1280,12 @@ SAT 문제를 자동으로 푸는 프로그램이다. 최악의 경우에는 오
 
 ## 부호와 정보
 
+### 네트워크 코딩 추측 (network coding conjecture)
+
+네트워크의 중간 지점에서 자료를 섞어 보내도, 나눠서 전달하기만 할 때보다 더 빨라지지 않는다는 추측이다. 방향이 없는 연결망에서 여러 쌍이 저마다 자료를 주고받는 경우를 말한다. 2026년에 반례를 찾았다는 논문이 나왔다.
+
+나오는 곳: [25장](updates/25_fast_multiplication.md)
+
 ### 데시벨 (decibel, dB)
 
 두 세기의 비율을 로그로 나타낸 단위다. 3 dB는 약 2배, 10 dB는 10배다. 부호가 섀넌 한계에서 0.7 dB 떨어졌다면 필요한 신호 세기가 한계보다 약 17% 많다는 뜻이다.
@@ -1249,6 +1297,12 @@ SAT 문제를 자동으로 푸는 프로그램이다. 최악의 경우에는 오
 1954년에 나온 오래된 오류 정정 부호다. 매리너 화성 탐사선이 사진을 보낼 때 썼다. 부호어를 규칙적으로 만들어 구조가 단순하고 대칭이 많다. 섀넌 한계에 도달한다는 사실은 2023년에야 증명이 마무리되었다.
 
 나오는 곳: [12장](updates/12_error_correcting_codes.md), [49장](updates/49_shannons_theory.md)
+
+### 리드-솔로몬 부호와 목록 복호 (Reed-Solomon code, list decoding)
+
+리드-솔로몬 부호는 QR 코드와 CD에도 쓰인 오류 정정 부호다. 자료를 다항식으로 보고 여러 점에서 잰 값을 보낸다. 목록 복호는 답을 하나로 정하지 않고 가능한 답을 짧은 목록으로 내놓는 방법이다. 오류가 더 많아도 답을 찾을 수 있다.
+
+나오는 곳: [12장](updates/12_error_correcting_codes.md)
 
 ### 부호어와 복호 (Codeword, Decoding)
 
@@ -1336,7 +1390,7 @@ SAT 문제를 자동으로 푸는 프로그램이다. 최악의 경우에는 오
 
 ### LZ77
 
-앞에 나온 내용이 또 나오면 "몇 글자 앞에서 몇 글자를 베껴라"로 바꾸는 압축 방법이다. 되풀이가 많은 글일수록 많이 준다. ZIP과 PNG에도 이 방법이 들어 있다.
+앞에 나온 내용이 또 나오면 "몇 글자 앞에서 몇 글자를 베껴라"로 바꾸는 압축 방법이다. 되풀이가 많은 글일수록 많이 준다. ZIP과 PNG에도 이 방법이 들어 있다. 여기에 허프만 부호화를 더한 형식이 DEFLATE다.
 
 나오는 곳: [52장](updates/52_text_compression.md)
 
@@ -1530,6 +1584,12 @@ X선을 이루는 빛 알갱이(광자)를 하나씩 세는 검출기다. 기존
 
 나오는 곳: [33장](updates/33_analog_computation.md), [66장](updates/66_churchs_thesis.md)
 
+### 양자 얽힘 (quantum entanglement)
+
+떨어져 있는 입자들의 상태가 하나로 묶여, 따로따로는 설명할 수 없는 현상이다. 양쪽을 잰 결과가 보통의 물리로는 설명할 수 없을 만큼 서로 맞아떨어진다. 그래도 이것만으로 말을 전할 수는 없다.
+
+나오는 곳: [59장](updates/59_halting_problem.md)
+
 ### 양자 오류 정정과 부호 거리 (quantum error correction, code distance)
 
 오류가 잦은 큐비트 여러 개를 묶어 믿을 만한 큐비트 하나처럼 쓰는 방법이다. 이렇게 묶은 것을 논리 큐비트라 하고, 그 오류 비율을 논리 오류율이라고 한다. 부호 거리는 들키지 않고 내용을 바꾸려면 적어도 몇 군데가 틀려야 하는지 나타낸다.
@@ -1565,6 +1625,12 @@ X선을 이루는 빛 알갱이(광자)를 하나씩 세는 검출기다. 기존
 정해진 전압을 넘으면 전류가 거꾸로 흐르도록 만든 전자 부품이다. 본디 전압을 일정하게 지키는 데 쓴다. 거꾸로 흐를 때 전류가 불규칙하게 떨리는데, 이 잡음을 읽어 난수를 만들기도 한다.
 
 나오는 곳: [8장](updates/08_random_numbers.md)
+
+### 캐시 (cache)
+
+곧 다시 쓸 만한 값을 담아 두는 작고 빠른 메모리다. 찾는 값이 캐시에 있으면 바로 쓰고, 없으면 훨씬 느린 주기억장치까지 가야 한다. 가까이 있는 자료를 차례로 읽는 프로그램이 빠른 까닭이다.
+
+나오는 곳: [17장](updates/17_random_access_machine.md)
 
 ### 커널 (Kernel)
 

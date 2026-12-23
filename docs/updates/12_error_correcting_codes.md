@@ -20,11 +20,13 @@
 | 2021–2023 | 리브스(Reeves)와 피스터(Pfister)가 비트가 뒤바뀌는 채널까지 결과를 넓혔다. 이진 무기억 대칭 채널(BMS)에서 전송률이 용량보다 낮기만 하면 비트 오류 확률이 0에 가까워진다. | [Reeves & Pfister, *Reed-Muller Codes on BMS Channels* (arXiv:2110.14631)](https://arxiv.org/abs/2110.14631) | 초록 확인 |
 | 2023 | 아베(Abbe)와 샌던(Sandon)이 비트뿐 아니라 부호어 전체의 오류 확률도 0에 가까워진다는 증명을 냈다. 리드-멀러 부호가 대칭 채널에서 섀넌 용량에 도달한다는 오랜 추측의 증명을 마무리한 논문이다. | [Abbe & Sandon, *A proof that Reed-Muller codes achieve Shannon capacity on symmetric channels* (arXiv:2304.02509)](https://arxiv.org/abs/2304.02509) | 초록 확인 |
 | 2023–2025 | NASA 프시케(Psyche) 탐사선이 레이저 통신을 시험했다. 2023년 12월에는 1,900만 마일 넘는 거리에서 최고 267 Mbps로 영상을 보냈다. 원서가 적은 매리너의 16,000 bps보다 16,000배 넘게 빠르다. 2024년 12월에는 3억 700만 마일 거리에서도 자료를 받았다. 2025년 9월에는 65번째 교신으로 시험을 마쳤다고 발표했다(모두 13.6테라비트). | [NASA, *Deep Space Communications Demo Exceeds Project Expectations* (2025-09-18)](https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/deep-space-optical-communications-dsoc/nasas-deep-space-communications-demo-exceeds-project-expectations/) | 원문 확인 |
+| 2026 | 1월에 아베, 샌던, 스프뤼몽(Sprumont)이 리드-멀러 부호의 변수를 몇 묶음으로 나눈 변형 부호를 냈다. 전송률이 용량보다 낮기만 하면 길이 $n$에 거의 비례하는 시간에 풀 수 있음을 증명했다고 발표했다. 아직 arXiv 논문이고 심사 통과는 확인하지 못했다. | [Abbe, Sandon & Sprumont, *Tensor Reed-Muller Codes* (arXiv:2601.16164)](https://arxiv.org/abs/2601.16164) | 원문 확인 |
 | 2026 | 8월 12일 알푀게(Alpöge) 등 세 명이 668차를 포함해 2000 아래에서 비어 있던 12개 차수의 아다마르 행렬을 모두 공개했다. Epoch AI는 사람과 AI(Claude)가 함께 푼 문제로 분류했다. 다른 수학자들이 행렬을 직접 곱해 맞는지 확인했다. | [Egan 등 (arXiv:2610.27175)](https://arxiv.org/abs/2610.27175), [Epoch AI](https://epoch.ai/frontiermath/open-problems/hadamard) | 원문 확인 |
+| 2026 | 9월에 브라켄시크(Brakensiek) 등 다섯 명이 리드-솔로몬 부호(자료 저장과 무선 통신에 쓰는 부호)를 이론상 한계 바로 아래까지 풀 수 있음을 증명했다고 발표했다. 원서의 한계 $\lfloor(d-1)/2\rfloor$는 답을 하나로 정할 때의 값이다. 답이 될 만한 부호어를 짧은 목록으로 내놓기로 하면 오류를 더 많이 견딘다. 자료가 4분의 1인 부호라면 견디는 오류가 37.5%에서 1990년대 방법으로 50%, 이번 방법으로 75% 바로 아래까지 늘어난다(논문의 식으로 계산). 부호에 쓰는 기호의 가짓수가 2, 3, 5 같은 소수일 때의 결과다. 심사 전이지만, 10월에 다른 연구자 세 명이 증명을 다시 정리한 해설 논문을 냈다. | [Brakensiek 등 (arXiv:2609.08005)](https://arxiv.org/abs/2609.08005), [Harsha, Kumar & Saptharishi의 해설 (arXiv:2610.08610)](https://arxiv.org/abs/2610.08610) | 원문 확인 |
 
 ## 2026년 12월 현재
 
-리드-멀러 부호는 옛 우주 탐사용 부호로 끝나지 않았다. 2016년 소거 채널, 2023년 대칭 채널에서 섀넌 용량에 도달한다는 증명이 나왔다. 하지만 용량 가까이에서도 빠르게 푸는 복호법은 아직 없다. 아베와 샌던도 이를 남은 문제 가운데 가장 큰 것으로 꼽는다.
+리드-멀러 부호는 옛 우주 탐사용 부호로 끝나지 않았다. 2016년 소거 채널, 2023년 대칭 채널에서 섀넌 용량에 도달한다는 증명이 나왔다. 하지만 용량 가까이에서도 빠르게 푸는 복호법은 아직 없다. 아베와 샌던도 이를 남은 문제 가운데 가장 큰 것으로 꼽는다. 2026년 1월에 나온 빠른 복호법은 원래 부호가 아니라 변형한 부호에 쓰는 것이다.
 
 아다마르 행렬이 있는지 모르는 가장 작은 차수는 [12월 13일 판 조사 논문](https://arxiv.org/abs/2610.27175v3) 기준으로 3452다. 10,000까지는 그런 차수가 61개 남았고 아다마르 추측은 미해결이다.
 

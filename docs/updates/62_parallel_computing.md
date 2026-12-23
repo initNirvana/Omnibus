@@ -21,7 +21,7 @@
 | 2017 | Svensson과 Tarnawski가 일반 그래프의 완전 매칭(모든 점을 둘씩 짝짓기)이 준-NC(Quasi-NC)에 든다는 것을 증명했다. 프로세서 수가 $n^{O(\log^2 n)}$으로 다항식보다 조금 많다. 이분 그래프의 경우는 2016년에 Fenner, Gurjar, Thierauf가 먼저 증명했다. | [Svensson & Tarnawski, arXiv:1704.01929](https://arxiv.org/abs/1704.01929), [Fenner et al., arXiv:1601.06319](https://arxiv.org/abs/1601.06319) | 초록 확인 |
 | 2022 | 미국의 Frontier가 1.102 EFLOP/s로 TOP500에서 처음 엑사스케일(초당 $10^{18}$번 계산)에 이르렀다. 코어는 8,730,112개다. | [TOP500, June 2022](https://www.top500.org/lists/top500/2022/06/) | 원문 확인 |
 | 2024 | 11월 TOP500에서 미국의 El Capitan이 1.742 EFLOP/s로 1위에 올랐다. 코어는 11,039,616개다. | [TOP500, November 2024](https://www.top500.org/lists/top500/2024/11/) | 원문 확인 |
-| 2026 | `검증 중` 6월에 Chatterjee 등이 이분 그래프의 매칭이 NC에 든다는 증명을 공개했다. 7월에는 다른 연구자들이 이 결과를 받아들여 판정 방법을 다듬은 논문을 냈다. 학술지 심사를 마쳤는지는 확인하지 못했다. | [Kopparty & Saraf, arXiv:2607.15554](https://arxiv.org/abs/2607.15554), [Aaronson의 소개 (2026-06-22)](https://scottaaronson.blog/?p=9851) | 초록 확인 (후속 논문) |
+| 2026 | `검증 중` 6월에 Chatterjee 등이 이분 그래프의 매칭이 NC에 든다는 증명을 공개했다. 7월에는 다른 연구자들이 이 결과를 받아들여 판정 방법을 다듬은 논문을 냈다. 저자들은 11월에 원고를 고쳤고, 저자 라지(Raj)의 누리집에는 아직 심사 중이라고 나온다. | [Chatterjee et al. (2026-11-13 원고)](https://image.informatik.htw-aalen.de/~thierauf/Papers/BPM_NC.pdf), [저자 누리집](https://sites.google.com/view/roshan-raj), [Kopparty & Saraf, arXiv:2607.15554](https://arxiv.org/abs/2607.15554), [Aaronson의 소개 (2026-06-22)](https://scottaaronson.blog/?p=9851) | 초록 확인 |
 | 2026 | 11월 TOP500에서 중국 선전의 LineShine이 2.1984 EFLOP/s로 1위를 지켰다. 6월 순위에 처음 올라 곧바로 1위가 된 컴퓨터다. 코어는 13,789,440개이고, 1993년 6월 1위보다 약 3,680만 배 빠르다. | [TOP500, November 2026](https://www.top500.org/lists/top500/2026/11/), [June 2026](https://www.top500.org/lists/top500/2026/06/) | 원문 확인 |
 
 ## 2026년 12월 현재

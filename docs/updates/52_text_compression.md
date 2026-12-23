@@ -15,12 +15,14 @@
 | 연도 | 내용 | 출처 | 확인 |
 | --- | --- | --- | --- |
 | 1994 | 버로스(Burrows)와 휠러(Wheeler)가 글자 순서를 바꿔 비슷한 문맥의 글자를 한데 모으는 변환(BWT)을 발표했다. 바꾼 순서는 되돌릴 수 있다. 글자 하나하나의 빈도만 보는 허프만 부호화보다 더 줄일 수 있다. `bzip2`가 이 방법을 쓴다. | [Burrows & Wheeler, *A Block-sorting Lossless Data Compression Algorithm* (SRC Research Report 124)](https://www.cl.cam.ac.uk/teaching/0304/DSAlgs/SRC-124.pdf) | 원문 확인 |
+| 1996 | `gzip`과 PNG 그림이 쓰는 압축 형식 DEFLATE의 규격이 공개되었다. 같은 내용이 또 나오면 앞의 것을 가리키는 LZ77 방식에 허프만 부호화를 더했다. 허프만 부호표는 자료에 맞춰 새로 만들어도 되고, 규격이 미리 정해 둔 표를 써도 된다. 뒤의 방법은 원서 349쪽의 생각과 같다. | [IETF, *RFC 1951: DEFLATE* (1996-05)](https://www.rfc-editor.org/rfc/rfc1951), [W3C, PNG 규격](https://www.w3.org/TR/png-3/) | 원문 확인 |
 | 2013–2014 | 야레크 두다(Jarek Duda)가 비대칭 수 체계(ANS)를 정리했다. 허프만 부호는 기호마다 비트를 정수 개로만 줄 수 있어 낭비가 생긴다. ANS는 산술 부호화만큼 줄이면서도 허프만처럼 빨리 푼다. 원서의 일곱 글자 예에서 이론 한계는 약 2.64비트다(확률로 직접 계산). | [Duda, *Asymmetric numeral systems* (arXiv:1311.2540)](https://arxiv.org/abs/1311.2540) | 초록 확인 |
 | 2015 | HTTP/2의 헤더 압축 HPACK이 인터넷 표준 문서로 나왔다. 많은 헤더 표본의 통계로 만든 허프만 부호표 하나를 모두가 같이 쓴다. 트리를 한 번만 만들어 두자는 원서 349쪽의 생각과 같다. | [IETF, *RFC 7541: HPACK* (2015-05)](https://www.rfc-editor.org/rfc/rfc7541) | 원문 확인 |
 | 2016 | 구글이 만든 압축 형식 브로틀리(Brotli)의 규격이 공개되었다. 같은 내용이 또 나오면 앞의 것을 가리키는 LZ77과 허프만 부호화에, 자주 쓰는 말을 미리 담은 고정 사전을 더했다. | [IETF, *RFC 7932: Brotli Compressed Data Format* (2016-07)](https://datatracker.ietf.org/doc/html/rfc7932) | 원문 확인 |
 | 2018–2021 | ANS 계열의 부호화(FSE)와 허프만 부호화를 함께 쓰는 Zstandard의 규격이 `RFC 8478`(2018년 10월)로 나왔다가 `RFC 8878`(2021년 2월)로 바뀌었다. 페이스북이 2016년에 공개한 형식이다. | [IETF, *RFC 8878: Zstandard Compression* (2021-02)](https://datatracker.ietf.org/doc/html/rfc8878), [Facebook (2016-08-31)](https://engineering.fb.com/2016/08/31/core-data/smaller-and-faster-data-compression-with-zstandard/) | 원문 확인 |
 | 2023–2024 | 딜레탕(Delétang) 등이 큰 언어모델을 압축기로 쓰는 실험을 했다. 모델이 다음에 올 내용을 잘 맞힐수록 짧게 줄어든다. 주로 글로 학습한 Chinchilla 70B가 이미지(원래 크기의 43.4%, PNG는 58.5%)와 음성(16.4%, FLAC은 30.3%)에서도 전용 압축기를 앞섰다. | [Delétang et al., *Language Modeling Is Compression* (arXiv:2309.10668)](https://arxiv.org/abs/2309.10668) | 초록 확인 |
 | 2026 | 영어 위키백과 글 1 GB(`enwik9`)를 줄이는 허터 상(Hutter Prize) 기록이 6월과 7월에 세 번 바뀌었다. 7월 24일 블라디미르 이바노프(Vladimir Ivanov)의 `fx2-cmix-T`가 압축 해제기를 포함해 100,424,672바이트(약 10분의 1)를 기록했다. | [Hutter Prize](http://prize.hutter1.net/) | 원문 확인 |
+| 2026 | 11월에 찬드란(Chandran)과 가잘라(Gajjala)가 허프만 부호화를 조금 바꾼 문제가 NP-완전임을 증명했다고 발표했다. 0과 1을 보내는 비용이 서로 다를 때 총비용이 가장 적은 부호를 찾는 문제다. 비용이 같으면 원서의 방법으로 금방 풀린다. 비용까지 입력으로 줄 때 얼마나 어려운지는 1961년 카프(Karp)의 연구 뒤로 답이 없었다. 저자들은 증명에 AI(Codex)를 썼다고 밝혔다. 심사 전이고 다른 연구자의 검증은 찾지 못했다(검증 중). | [Chandran & Gajjala (arXiv:2611.04444)](https://arxiv.org/abs/2611.04444) | 원문 확인 |
 | 2026 | 시간과 메모리 제한이 없는 다른 순위표에서는 기록이 12월에 87,959,096바이트까지 내려갔다. 상위권 프로그램은 모두 트랜스포머(언어모델에 쓰는 신경망)를 쓴다. 같은 표에서 `gzip`은 322,630,796바이트다. 운영자는 남이 낸 결과를 직접 확인하지 않았다고 밝힌다. | [Large Text Compression Benchmark (2026-12-22)](https://www.mattmahoney.net/dc/text.html) | 원문 확인 |
 
 ## 2026년 12월 현재

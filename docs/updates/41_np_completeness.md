@@ -20,7 +20,7 @@
 | 2011 | Williams가 `NEXP ⊈ ACC0`를 증명했다(정식판 2014년). 비결정적 지수 시간에 푸는 문제 가운데 특정한 종류의 작은 회로로는 계산할 수 없는 것이 있다는 뜻이다. 충족 가능성을 조금 빨리 푸는 알고리즘에서 회로의 한계를 끌어냈다. | [Williams, JACM 2014](https://doi.org/10.1145/2559903) | 초록 확인 |
 | 2019 | Gasarch의 세 번째 설문에서 응답자 124명 중 88%가 `P ≠ NP`를 예상했다. 2002년에는 61%, 2012년에는 83%였다. 이 문제를 깊이 생각해 온 전문가만 보면 99%였다. | [Gasarch, SIGACT News 50:1](https://www.cs.umd.edu/users/gasarch/papers/poll3.pdf) | 원문 확인 |
 | 2020 | Liu와 Pass가 두 물음이 같은 문제임을 증명했다(FOCS 2020). 하나는 암호학의 일방향 함수가 존재하느냐는 것이고, 다른 하나는 시간을 제한한 콜모고로프 복잡도를 구하는 일이 평균적으로 어려우냐는 것이다. 일방향 함수가 있다면 `P ≠ NP`다. | [Liu & Pass, IACR ePrint 2020/423](https://eprint.iacr.org/2020/423) | 초록 확인 |
-| 2025 | Williams가 시간 $t$의 계산을 $O(\sqrt{t \log t})$ 공간으로 흉내 낼 수 있음을 증명했다(STOC 2025). `P vs NP`와 나란한 문제인 `P vs PSPACE` 쪽에서 50년 만에 나온 개선이다. | [Williams, arXiv:2502.17779](https://arxiv.org/abs/2502.17779) | 초록 확인 |
+| 2025 | Williams가 시간 $t$의 계산을 $O(\sqrt{t \log t})$ 공간으로 흉내 낼 수 있음을 증명했다(STOC 2025, 2026년 JACM 게재). `P vs NP`와 나란한 문제인 `P vs PSPACE` 쪽에서 50년 만에 나온 개선이다. | [Williams, arXiv:2502.17779](https://arxiv.org/abs/2502.17779), [JACM 2026](https://doi.org/10.1145/3798104) | 초록 확인 |
 | 2026 | 11월 23일 Anthropic이, 몇 시간 뒤 OpenAI가 `VP ≠ VNP`를 증명했다고 발표했다. 덧셈과 곱셈으로 식을 계산하는 회로에서 `P vs NP`에 해당하는 문제로, Valiant가 1979년에 내놓은 추측이다. 두 증명 모두 Lean으로 확인했으나 검증 중이다. `P vs NP`의 답은 아니다. | [Anthropic, VP vs VNP](https://github.com/anthropics/formal-math/tree/main/vp-vnp), [OpenAI, VP and VNP are different](https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026) | 초록 확인 |
 
 ## 2026년 12월 현재
@@ -29,5 +29,5 @@
 
 `VP ≠ VNP` 주장은 다음 범위까지 확인되었다.
 
-- **기계 확인**: 두 회사의 Lean 증명에는 VP와 VNP가 다르다는 명제가 들어 있다. OpenAI 논문의 더 자세한 하한 일부는 [Lean 증명에서 빠져 있다](https://github.com/openai/math/blob/main/lean/docs/379.md).
-- **사람의 확인**: Anthropic은 공개할 때 증명을 확인한 수학자가 없다고 밝혔다. 12월 18일 [기사](https://phys.org/news/2026-12-ai-proof-valiant-year-conjecture.html)도 아직 검증 중이라고 전한다. 복잡도 이론가 Fortnow는 이를 [올해의 결과](https://blog.computationalcomplexity.org/2026/12/2026-complexity-year-in-review.html)로 꼽으면서도 `P vs NP`를 푸는 데는 도움이 되지 않는다고 적었다.
+- **기계 확인**: 두 회사의 Lean 증명에는 VP와 VNP가 다르다는 명제가 들어 있다. OpenAI는 다음 날 [더 강한 결과를 담은 논문](https://github.com/openai/math/tree/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026)을 냈다. VP보다 작은 두 부류까지 모두 서로 다르다는 내용이며 이것도 Lean 증명이 있다. OpenAI 논문의 더 자세한 하한 일부는 [Lean 증명에서 빠져 있다](https://github.com/openai/math/blob/main/lean/docs/379.md).
+- **사람의 확인**: Anthropic은 공개할 때 증명을 확인한 수학자가 없다고 밝혔고, [저장소의 이 문구](https://github.com/anthropics/formal-math/tree/main/vp-vnp)는 12월 24일에도 그대로다. 12월 18일 [기사](https://phys.org/news/2026-12-ai-proof-valiant-year-conjecture.html)도 아직 검증 중이라고 전한다. 복잡도 이론가 Fortnow는 이를 [올해의 결과](https://blog.computationalcomplexity.org/2026/12/2026-complexity-year-in-review.html)로 꼽으면서도 `P vs NP`를 푸는 데는 도움이 되지 않는다고 적었다.
