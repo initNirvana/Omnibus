@@ -13,7 +13,7 @@
 Result(state='q11', tapes=('111111111111',), steps=344)
 """
 
-from omnibus.turing import run
+from turing import run
 
 LISTING = """
 q0,1,q1,1,L   q1,#,q2,*,R

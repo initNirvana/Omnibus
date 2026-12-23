@@ -1,6 +1,6 @@
 import pytest
 
-from omnibus.turing import run
+from turing import run
 
 
 def test_tape_grows_to_the_left():

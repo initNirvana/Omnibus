@@ -1,6 +1,6 @@
 import pytest
 
-from omnibus.goedel import decode, encode
+from goedel import decode, encode
 
 
 def test_encode_multiplies_prime_powers():

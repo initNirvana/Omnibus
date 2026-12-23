@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from omnibus.neural_network import back_propagate, convert, train
+from neural_network import back_propagate, convert, train
 
 INPUTS = np.array([0.8, 2.0, 1.0])
 TARGET = np.array([0.8 * np.cos(2.0), 0.8 * np.sin(2.0)])

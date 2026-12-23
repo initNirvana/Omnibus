@@ -1,4 +1,4 @@
-from omnibus.mandelbrot import escape_counts
+from mandelbrot import escape_counts
 
 
 def test_escape_counts():

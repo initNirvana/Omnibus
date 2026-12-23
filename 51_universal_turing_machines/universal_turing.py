@@ -26,7 +26,7 @@ turing.run이 실행하는 명령 목록으로 옮긴 것이다. T의 기호는 
 
 from collections.abc import Sequence
 
-from omnibus.turing import BLANK, Result, run
+from turing import BLANK, Result, run
 
 # 상태의 방향. 상태도에 없는 전이는 읽은 것을 그대로 쓰고 이 방향으로 움직인다.
 DIRECTIONS = {

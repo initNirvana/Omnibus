@@ -3,7 +3,7 @@ from itertools import combinations
 import numpy as np
 import pytest
 
-from omnibus.hadamard import hadamard
+from hadamard import hadamard
 
 
 @pytest.mark.parametrize("n", [1, 2, 3, 4, 5])

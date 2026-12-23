@@ -1,6 +1,6 @@
 import pytest
 
-from omnibus.primes import is_prime, is_witness
+from primes import is_prime, is_witness
 
 
 def test_small_numbers():

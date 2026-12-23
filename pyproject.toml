@@ -17,12 +17,29 @@ dev = [
 ]
 
 [build-system]
-requires = ["uv_build>=0.14.0,<0.15"]
-build-backend = "uv_build"
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# 숫자로 시작하는 폴더는 패키지로 import할 수 없어 장 폴더를 하나씩 import 경로에 넣는다.
+# 장을 추가하면 여기에도 적고 uv sync를 실행한다.
+[tool.hatch.build]
+dev-mode-dirs = [
+    "05_godels_theorem",
+    "08_random_numbers",
+    "09_mathematical_research",
+    "12_error_correcting_codes",
+    "31_turing_machines",
+    "36_neural_networks_that_learn",
+    "39_noncomputable_functions",
+    "50_detecting_primes",
+    "51_universal_turing_machines",
+]
 
 [tool.pytest.ini_options]
 addopts = "--doctest-modules --nbmake"
-testpaths = ["src", "tests", "notebooks"]
+
+[tool.ruff]
+src = ["[0-9]*"]
 
 [tool.ruff.lint]
 extend-select = ["I"]

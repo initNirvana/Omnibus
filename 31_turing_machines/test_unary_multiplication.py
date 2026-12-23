@@ -1,7 +1,7 @@
 import pytest
 
-from omnibus.turing import run
-from omnibus.unary_multiplication import PROGRAM, multiply
+from turing import run
+from unary_multiplication import PROGRAM, multiply
 
 MISPRINTS = {
     ("q3", "X", "q9", "X", "L"): ("q3", "X", "q4", "X", "L"),

@@ -6,7 +6,7 @@
 원서 266쪽 표의 Σ(5) ≥ 4098은 2024년에 등호로 증명되었다. 5상태 기계의 최대 단계
 수는 47,176,870이다(The bbchallenge Collaboration, arXiv:2509.12337).
 
->>> from omnibus.turing import run
+>>> from turing import run
 >>> ones, program = busiest(2)
 >>> ones
 4
@@ -16,7 +16,7 @@ Result(state='H', tapes=('1111',), steps=6)
 
 from itertools import product
 
-from omnibus.turing import MOVES
+from turing import MOVES
 
 type Rule = tuple[str, str, str, str, str]
 

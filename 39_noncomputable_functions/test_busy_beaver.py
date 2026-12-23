@@ -2,8 +2,8 @@ from itertools import product
 
 import pytest
 
-from omnibus.busy_beaver import BUNTROCK_MARXEN, busiest
-from omnibus.turing import run
+from busy_beaver import BUNTROCK_MARXEN, busiest
+from turing import run
 
 
 # 원서 266쪽의 표. 4상태의 13도 busiest(4)로 나오지만 9초쯤 걸려 뺐다.

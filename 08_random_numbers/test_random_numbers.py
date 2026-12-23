@@ -2,7 +2,7 @@ from itertools import islice
 
 import pytest
 
-from omnibus.random_numbers import lcg, logistic_map
+from random_numbers import lcg, logistic_map
 
 
 # 수열은 원서와 같은 매개변수에서 시작하지만 주기는 직접 계산한 값이다

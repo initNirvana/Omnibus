@@ -3,8 +3,8 @@ from random import Random
 
 import pytest
 
-from omnibus.turing import run
-from omnibus.universal_turing import UNIVERSAL, encode, simulate
+from turing import run
+from universal_turing import UNIVERSAL, encode, simulate
 
 FLIP_ONES = [("q", "1", "q", "0", "R")]  # 상태가 하나라 상태 번호가 0비트다
 BEAVER2 = [
