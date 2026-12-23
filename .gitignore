@@ -99,3 +99,7 @@ ENV/
 
 # Rope project settings
 .ropeproject
+
+# 문서 사이트
+/site/
+/.cache/

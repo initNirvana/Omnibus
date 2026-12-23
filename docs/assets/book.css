@@ -1,0 +1,14 @@
+/* 휴대폰에서는 표의 한 행을 카드 하나로 보여 준다. */
+@media (max-width: 44.9em) {
+  .md-typeset__scrollwrap { margin: 0; }
+  .md-typeset__table { display: block; padding: 0; }
+  .md-typeset table:not([class]) { display: block; border: 0; font-size: inherit; }
+  .md-typeset table:not([class]) thead { display: none; }
+  .md-typeset table:not([class]) :is(tbody, tr, td) { display: block; }
+  .md-typeset table:not([class]) tr { padding: .8em 0; border-top: 1px solid var(--md-default-fg-color--lightest); }
+  .md-typeset table:not([class]) td { min-width: 0; padding: .1em 0; border: 0; overflow-wrap: anywhere; }
+  .md-typeset table:not([class]) td:first-child { font-weight: 700; }
+  /* 출처와 확인 칸은 작게, 목차의 요약 칸은 본문 크기로 둔다. */
+  .md-typeset table:not([class]) td:nth-child(n+3) { font-size: .85em; color: var(--md-default-fg-color--light); }
+  .md-typeset table:not([class]) td:has(> code:only-child) + td { font-size: inherit; color: inherit; }
+}

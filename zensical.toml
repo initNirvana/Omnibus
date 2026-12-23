@@ -1,0 +1,73 @@
+[project]
+site_name = "튜링 옴니버스, 그 뒤"
+site_url = "https://initnirvana.github.io/Omnibus/"
+repo_url = "https://github.com/initNirvana/Omnibus"
+extra_css = ["assets/book.css"]
+extra_javascript = ["assets/mathjax.js", "https://unpkg.com/mathjax@3.2.2/es5/tex-mml-chtml.js"]
+nav = [
+    { "처음" = "index.md" },
+    { "한눈에 보기" = "since_the_book.md" },
+    { "장별" = [
+        { "5장. 괴델의 정리" = "updates/05_godels_theorem.md" },
+        { "6장. 게임 트리" = "updates/06_game_trees.md" },
+        { "7장. 촘스키 위계" = "updates/07_chomsky_hierarchy.md" },
+        { "8장. 난수" = "updates/08_random_numbers.md" },
+        { "9장. 수학적 연구: 만델브로트 집합" = "updates/09_mathematical_research.md" },
+        { "10장. 프로그램 정당성" = "updates/10_program_correctness.md" },
+        { "12장. 오류 정정 부호" = "updates/12_error_correcting_codes.md" },
+        { "16장. 유전 알고리즘" = "updates/16_genetic_algorithms.md" },
+        { "19장. 컴퓨터 비전" = "updates/19_computer_vision.md" },
+        { "22장. 최소 신장 트리" = "updates/22_minimum_spanning_trees.md" },
+        { "25장. 빠른 곱셈" = "updates/25_fast_multiplication.md" },
+        { "26장. 비결정성" = "updates/26_nondeterminism.md" },
+        { "27장. 퍼셉트론" = "updates/27_perceptrons.md" },
+        { "29장. CT 스캐닝" = "updates/29_cat_scanning.md" },
+        { "30장. 분할 문제" = "updates/30_partition_problem.md" },
+        { "32장. 고속 푸리에 변환" = "updates/32_fast_fourier_transform.md" },
+        { "33장. 아날로그 계산" = "updates/33_analog_computation.md" },
+        { "34장. 충족 가능성" = "updates/34_satisfiability.md" },
+        { "35장. 순차 정렬" = "updates/35_sequential_sorting.md" },
+        { "36장. 학습하는 신경망" = "updates/36_neural_networks_that_learn.md" },
+        { "37장. 공개키 암호" = "updates/37_public_key_cryptography.md" },
+        { "39장. 계산 불가능한 함수" = "updates/39_noncomputable_functions.md" },
+        { "41장. NP-완전성" = "updates/41_np_completeness.md" },
+        { "43장. 해싱 저장" = "updates/43_storage_by_hashing.md" },
+        { "44장. 세포 자동자" = "updates/44_cellular_automata.md" },
+        { "46장. 자기 복제 컴퓨터" = "updates/46_self_replicating_computers.md" },
+        { "47장. 이미지 저장" = "updates/47_storing_images.md" },
+        { "49장. 섀넌의 이론" = "updates/49_shannons_theory.md" },
+        { "50장. 소수 판별" = "updates/50_detecting_primes.md" },
+        { "51장. 범용 튜링 기계" = "updates/51_universal_turing_machines.md" },
+        { "52장. 텍스트 압축" = "updates/52_text_compression.md" },
+        { "54장. NP-완전 문제들" = "updates/54_np_complete_problems.md" },
+        { "56장. VLSI 컴퓨터" = "updates/56_vlsi_computers.md" },
+        { "57장. 선형 계획법" = "updates/57_linear_programming.md" },
+        { "58장. 술어 논리" = "updates/58_predicate_calculus.md" },
+        { "59장. 정지 문제" = "updates/59_halting_problem.md" },
+        { "60장. 컴퓨터 바이러스" = "updates/60_computer_viruses.md" },
+        { "61장. 문자열 탐색" = "updates/61_searching_strings.md" },
+        { "62장. 병렬 컴퓨팅" = "updates/62_parallel_computing.md" },
+        { "63장. 단어 문제" = "updates/63_word_problem.md" },
+        { "64장. 논리 프로그래밍" = "updates/64_logic_programming.md" },
+        { "65장. 관계형 데이터베이스" = "updates/65_relational_databases.md" },
+        { "66장. 처치의 논제" = "updates/66_churchs_thesis.md" },
+    ] },
+    { "원서와 다른 점" = "errata.md" },
+]
+
+[project.theme]
+language = "ko"
+features = ["navigation.footer", "navigation.top", "navigation.instant", "search.highlight"]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+
+[project.markdown_extensions]
+tables = {}
+pymdownx.arithmatex.generic = true
+toc.permalink = false

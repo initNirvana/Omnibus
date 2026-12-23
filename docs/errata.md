@@ -22,7 +22,7 @@
 | 247 | 첫 시냅스 층의 반복이 2까지 | 3까지 |
 | 336 | 소수 판별 조건 1이 `=` | `≠` |
 | 336 | 소수 판별 조건 2가 `w^n - 1` | `w^m - 1` |
-| 341, 342 | 범용 튜링 기계의 상태도 | 그대로는 동작하지 않는다. 고친 곳은 [universal_turing.py](../51_universal_turing_machines/universal_turing.py)에 적었다 |
+| 341, 342 | 범용 튜링 기계의 상태도 | 그대로는 동작하지 않는다. 고친 곳은 [universal_turing.py](https://github.com/initNirvana/Omnibus/blob/master/51_universal_turing_machines/universal_turing.py)에 적었다 |
 | 380 | 두 번째 피벗의 가장 큰 비가 14/18이고 `s1`이 나간다 | 7/6이고 `s2`가 나간다. 그대로 하면 `s2 = -1`이 된다 |
 | 388 | 강 건너기 문제의 절 6 | 염소의 자리가 `x`가 아니라 `z`다. 그대로는 답에 닿지 못한다 |
 | 388 | `f(0) = 1`, `f(1) = 0`이 절에 없다 | 이 값도 써야 모순이 나온다 |
