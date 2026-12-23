@@ -32,6 +32,7 @@ dev-mode-dirs = [
     "12_error_correcting_codes",
     "16_genetic_algorithms",
     "17_random_access_machine",
+    "18_spline_curves",
     "31_turing_machines",
     "36_neural_networks_that_learn",
     "39_noncomputable_functions",
