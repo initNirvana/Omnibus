@@ -25,6 +25,7 @@ build-backend = "hatchling.build"
 [tool.hatch.build]
 dev-mode-dirs = [
     "02_finite_automata",
+    "03_systems_of_logic",
     "05_godels_theorem",
     "08_random_numbers",
     "09_mathematical_research",
