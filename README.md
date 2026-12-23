@@ -68,5 +68,7 @@ uv run pytest 31_turing_machines    # 한 장만
 
 - [원서와 다른 점](docs/errata.md): 직접 실행하고 계산해서 찾은 원서의 오류
 - [원서가 나온 뒤에 밝혀진 것](docs/since_the_book.md): 그 뒤에 풀린 문제와 아직 풀리지 않은 문제
+- [코드 따라 읽기](docs/code/index.md): 코드가 움직이는 과정을 장마다 작은 예로 설명
+- [용어집](docs/glossary.md): 문서에 나오는 전문 용어
 
-문서를 고쳤다면 `uvx --python 3.13 zensical@0.1.7 serve`로 미리 볼 수 있다. 장별 문서를 추가할 때는 `zensical.toml`의 `nav`에도 적는다. `master`에 push하면 사이트가 갱신된다.
+문서를 고쳤다면 `uvx --python 3.13 zensical@0.1.7 serve`로 미리 볼 수 있다. 문서를 추가할 때는 `zensical.toml`의 `nav`에도 적는다. `master`에 push하면 사이트가 갱신된다.

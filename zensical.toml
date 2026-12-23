@@ -7,7 +7,7 @@ extra_javascript = ["assets/mathjax.js", "https://unpkg.com/mathjax@3.2.2/es5/te
 nav = [
     { "처음" = "index.md" },
     { "한눈에 보기" = "since_the_book.md" },
-    { "장별" = [
+    { "장별 뒷이야기" = [
         { "5장. 괴델의 정리" = "updates/05_godels_theorem.md" },
         { "6장. 게임 트리" = "updates/06_game_trees.md" },
         { "7장. 촘스키 위계" = "updates/07_chomsky_hierarchy.md" },
@@ -52,6 +52,28 @@ nav = [
         { "65장. 관계형 데이터베이스" = "updates/65_relational_databases.md" },
         { "66장. 처치의 논제" = "updates/66_churchs_thesis.md" },
     ] },
+    { "코드 따라 읽기" = [
+        { "안내" = "code/index.md" },
+        { "2장. 유한 오토마타" = "code/02_finite_automata.md" },
+        { "3장. 논리 체계" = "code/03_systems_of_logic.md" },
+        { "5장. 괴델의 정리" = "code/05_godels_theorem.md" },
+        { "8장. 난수" = "code/08_random_numbers.md" },
+        { "9장. 수학적 연구: 만델브로트 집합" = "code/09_mathematical_research.md" },
+        { "12장. 오류 정정 부호" = "code/12_error_correcting_codes.md" },
+        { "16장. 유전 알고리즘" = "code/16_genetic_algorithms.md" },
+        { "17장. 랜덤 액세스 머신" = "code/17_random_access_machine.md" },
+        { "18장. 스플라인 곡선" = "code/18_spline_curves.md" },
+        { "23장. 생성 문법" = "code/23_generative_grammars.md" },
+        { "28장. 인코더와 멀티플렉서" = "code/28_encoders_and_multiplexers.md" },
+        { "31장. 튜링 기계" = "code/31_turing_machines.md" },
+        { "36장. 학습하는 신경망" = "code/36_neural_networks_that_learn.md" },
+        { "39장. 계산 불가능한 함수" = "code/39_noncomputable_functions.md" },
+        { "50장. 소수 판별" = "code/50_detecting_primes.md" },
+        { "51장. 범용 튜링 기계" = "code/51_universal_turing_machines.md" },
+        { "57장. 선형 계획법" = "code/57_linear_programming.md" },
+        { "58장. 술어 논리" = "code/58_predicate_calculus.md" },
+    ] },
+    { "용어집" = "glossary.md" },
     { "원서와 다른 점" = "errata.md" },
 ]
 

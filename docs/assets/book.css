@@ -1,3 +1,6 @@
+/* 코드 글꼴에는 한글이 없어 Windows에서 비트맵 글꼴로 깨져 보인다. */
+.md-typeset :is(code, kbd, pre) { font-family: "JetBrains Mono", Consolas, Menlo, "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", monospace; }
+
 /* 휴대폰에서는 네 칸 이상인 표의 한 행을 카드 하나로 보여 준다. 칸이 더 적은 표는 칸의 최소 너비를 없애고 여백을 줄인다. */
 @media (max-width: 44.9em) {
   .md-typeset table:not([class]) th { min-width: 0; padding-inline: .8em; }
@@ -10,7 +13,8 @@
   .md-typeset table:has(td:nth-child(4)) tr { padding: .8em 0; border-top: 1px solid var(--md-default-fg-color--lightest); }
   .md-typeset table:has(td:nth-child(4)) td { min-width: 0; padding: .1em 0; border: 0; overflow-wrap: anywhere; }
   .md-typeset table:has(td:nth-child(4)) td:first-child { font-weight: 700; }
-  /* 출처와 확인 칸은 작게, 목차의 요약 칸은 본문 크기로 둔다. */
+  /* 셋째와 넷째 칸(출처, 확인, 상태)은 작게 둔다. 목차의 넷째 칸은 요약이라 본문 크기로 둔다. */
   .md-typeset table:has(td:nth-child(4)) td:nth-child(n+3) { font-size: .85em; color: var(--md-default-fg-color--light); }
-  .md-typeset table:has(td:nth-child(4)) td:nth-child(3):has(> code:only-child) + td { font-size: inherit; color: inherit; }
+  .md-typeset table:has(td:nth-child(4)) td:nth-child(2):has(> a:only-child) ~ td:nth-child(4) { font-size: inherit; color: inherit; }
+  .md-typeset table:has(td:nth-child(4)) td:nth-child(3) > br { display: none; }
 }
