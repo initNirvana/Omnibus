@@ -24,6 +24,7 @@ build-backend = "hatchling.build"
 # 장을 추가하면 여기에도 적고 uv sync를 실행한다.
 [tool.hatch.build]
 dev-mode-dirs = [
+    "02_finite_automata",
     "05_godels_theorem",
     "08_random_numbers",
     "09_mathematical_research",
