@@ -40,6 +40,7 @@ dev-mode-dirs = [
     "39_noncomputable_functions",
     "50_detecting_primes",
     "51_universal_turing_machines",
+    "57_linear_programming",
 ]
 
 [tool.pytest.ini_options]
