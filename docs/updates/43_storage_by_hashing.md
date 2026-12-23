@@ -14,7 +14,7 @@
 
 | 연도 | 내용 | 출처 | 확인 |
 | --- | --- | --- | --- |
-| 1993 | Lueker와 Molodowitch가 이중 해싱(키마다 보폭이 다른 탐사)이 이상적인 균등 해싱과 점근적으로 같음을 증명했다. 적재율이 1에 가까울 때까지 성립한다(학회 초판은 1988년). 정렬 해시 테이블의 성공 탐색 횟수는 이중 해싱과 같으므로 293쪽의 추측은 이중 해싱을 쓸 때 이미 증명된 셈이다. | [Lueker & Molodowitch, *Combinatorica* (1993)](https://doi.org/10.1007/BF01202791) / [UCSD 강의 자료](https://cseweb.ucsd.edu//~kube/cls/100/Lectures/lec17.brentsordered/lec17.pdf) | 초록 확인 / 원문 확인 |
+| 1993 | Lueker와 Molodowitch가 이중 해싱(키마다 보폭이 다른 탐사)이 이상적인 균등 해싱과 점근적으로 같음을 증명했다. 적재율이 1에 가까울 때까지 성립한다(학회 초판은 1988년). 정렬 해시 테이블에서 들어 있는 키를 찾는 데 드는 탐사 횟수는 이중 해싱과 같으므로 293쪽의 추측은 이중 해싱을 쓸 때 이미 증명된 셈이다. | [Lueker & Molodowitch, *Combinatorica* (1993)](https://doi.org/10.1007/BF01202791) / [UCSD 강의 자료](https://cseweb.ucsd.edu//~kube/cls/100/Lectures/lec17.brentsordered/lec17.pdf) | 초록 확인 / 원문 확인 |
 | 2001 | Pagh와 Rodler가 뻐꾸기 해싱(cuckoo hashing)을 발표했다(학술지판은 2004년). 키마다 갈 수 있는 자리를 둘만 두고, 차 있으면 먼저 있던 키를 밀어낸다. 평균뿐 아니라 최악의 경우에도 $O(1)$에 찾는다. | [Pagh & Rodler, *J. Algorithms* (2004)](https://rasmuspagh.net/papers/cuckoo-jour.pdf) | 원문 확인 |
 | 2003 | Crosby와 Wallach가 충돌하는 키만 골라 보내 서버를 느리게 만드는 공격을 실제로 보였다. 288쪽의 평균 $O(1)$은 키가 고르게 퍼진다고 가정할 때의 이야기다. | [Crosby & Wallach, *USENIX Security* (2003)](https://www.usenix.org/conference/12th-usenix-security-symposium/denial-service-algorithmic-complexity-attacks) | 초록 확인 |
 | 2010–2012 | Pătrașcu와 Thorup이 표에서 찾은 값을 XOR하는 단순 테이블 해싱이 뻐꾸기 해싱 등에 충분히 좋은 해시 함수임을 증명했다. 290쪽에서는 좋은 해시 함수를 경험으로 골랐다. | [Pătrașcu & Thorup, arXiv:1011.5200 (2010)](https://arxiv.org/abs/1011.5200) | 초록 확인 |

@@ -1,4 +1,4 @@
-/* 휴대폰에서는 네 칸 이상인 표의 한 행을 카드 하나로 보여 준다. 더 좁은 표는 칸의 최소 너비만 없앤다. */
+/* 휴대폰에서는 네 칸 이상인 표의 한 행을 카드 하나로 보여 준다. 칸이 더 적은 표는 칸의 최소 너비를 없애고 여백을 줄인다. */
 @media (max-width: 44.9em) {
   .md-typeset table:not([class]) th { min-width: 0; padding-inline: .8em; }
   .md-typeset table:not([class]) td { padding-inline: .8em; }

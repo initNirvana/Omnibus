@@ -21,7 +21,7 @@
 | 2007 | Fürer가 $O(n \log n \cdot 2^{O(\log^* n)})$ 시간의 알고리즘을 발표해 36년 만에 기록을 깼다(학술지판은 2009년). $\log^* n$은 로그를 몇 번 거듭해야 1 이하가 되는지 센 값으로, 거의 커지지 않는다. | [Fürer, *SIAM J. Comput.* (2009)](https://doi.org/10.1137/070711761) | 초록 확인 |
 | 2019 | Afshani 등이 조건이 붙은 하한을 증명했다. 네트워크 코딩 추측이 참이면 상수 차수 불 회로로 $n$비트 정수를 곱하는 데 $\Omega(n \log n)$ 크기가 필요하다. | [Afshani 등, arXiv:1902.10935 (2019)](https://arxiv.org/abs/1902.10935) | 초록 확인 |
 | 2019 | Harvey와 van der Hoeven이 정수 곱셈의 $O(n \log n)$ 알고리즘을 공개했다(2021년 학술지 게재). 1971년에 Schönhage와 Strassen이 추측한 속도다. 원서 170쪽의 $\log\log n$이 사라졌다. | [Harvey & van der Hoeven, *Ann. Math.* (2021)](https://annals.math.princeton.edu/2021/193-2/p04) | 초록 확인 |
-| 2026 | 10월 6일 OpenAI가 $O(n(\log n)^{1-\kappa})$ 알고리즘을 공개했다(문서 날짜 9월 23일). $\kappa = 2^{-182}$로 아주 작지만, $n \log n$이 최선이라는 1971년 추측과 어긋난다. 같은 달 Cui, Liu, Woodruff가 더 단순한 방법으로 $\kappa = 2^{-46}$을 얻고 Lean 증명을 붙였다. 검증 중이다. | [OpenAI (2026)](https://github.com/openai/math/tree/main/preprints/Integer-multiplication-below-n-log-n-September-23-2026) / [Cui, Liu & Woodruff (2026)](https://github.com/lockqueue/intmul) | 초록 확인 |
+| 2026 | 10월 6일 OpenAI가 $O(n(\log n)^{1-\kappa})$ 알고리즘을 공개했다(문서 날짜 9월 23일). $\kappa = 2^{-182}$로 아주 작지만, $n \log n$이 최선이라는 1971년 추측과 어긋난다. 같은 달 Cui, Liu, Woodruff가 더 단순한 방법으로 $\kappa = 2^{-46}$을 얻고 Lean 증명을 붙였다. 검증 중이다. Lean은 증명을 기계로 검사하는 프로그램이다. | [OpenAI (2026)](https://github.com/openai/math/tree/main/preprints/Integer-multiplication-below-n-log-n-September-23-2026) / [Cui, Liu & Woodruff (2026)](https://github.com/lockqueue/intmul) | 초록 확인 |
 | 2026 | 11월 24일 OpenAI가 $n(1+\log n)^{1/2+o(1)}$ 시간의 알고리즘을 공개했다. 3-SAT이 충분히 어렵다는 가정(Weak ETH) 아래에서는 $\Omega(n\sqrt{\log n})$ 시간이 필요하다고도 주장했다. 검증 중이다. | [OpenAI (2026)](https://github.com/openai/math/tree/main/preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026) | 초록 확인 |
 
 ### 행렬 곱셈
@@ -37,7 +37,7 @@
 | 2022 | Google DeepMind의 AlphaTensor가 강화학습으로 작은 행렬의 곱셈법을 찾았다. 유한체의 $4 \times 4$ 행렬에서는 Strassen의 방법을 두 번 쓰는 것보다 곱셈이 적다. | [Fawzi 등, *Nature* (2022)](https://doi.org/10.1038/s41586-022-05172-4) | 초록 확인 |
 | 2023–2024 | Vassilevska Williams 등이 $\omega \le 2.371552$(2023)를, Alman 등이 $\omega < 2.371339$(2024)를 얻었다. | [Vassilevska Williams 등, arXiv:2307.07970](https://arxiv.org/abs/2307.07970) / [Alman 등, arXiv:2404.16349v2](https://arxiv.org/abs/2404.16349v2) | 초록 확인 |
 | 2025 | Google DeepMind의 AlphaEvolve가 $4 \times 4$ 복소 행렬을 스칼라 곱셈 48번으로 곱하는 방법을 찾았다. Strassen의 방법을 두 번 쓰면 49번이다. | [Novikov 등, arXiv:2506.13131 (2025)](https://arxiv.org/abs/2506.13131) | 초록 확인 |
-| 2026 | 8월 17일 Dupont 등이 AlphaEvolve로 최적화 계산을 개선해 $\omega < 2.371177$을, 10월 6일 Zadeh가 $\omega < 2.37115924$를 얻었다. Zadeh는 결과를 검사하는 프로그램도 공개했다. 둘 다 기존 방법을 다듬은 기록이다. | [Dupont 등, arXiv:2608.16884](https://arxiv.org/abs/2608.16884) / [Zadeh, arXiv:2610.10593](https://arxiv.org/abs/2610.10593) | 초록 확인 |
+| 2026 | 8월 17일 Dupont 등이 AlphaEvolve로 최적화 계산을 개선해 $\omega < 2.371177$을 얻었다. 10월 6일에는 Zadeh가 $\omega < 2.37115924$까지 낮췄다. Zadeh는 결과를 검사하는 프로그램도 공개했다. 둘 다 기존 방법을 다듬은 기록이다. | [Dupont 등, arXiv:2608.16884](https://arxiv.org/abs/2608.16884) / [Zadeh, arXiv:2610.10593](https://arxiv.org/abs/2610.10593) | 초록 확인 |
 | 2026 | 10월 1일 Rudich와 Rousseau가 정수 계수로 $3 \times 3$씩 나누는 재귀 방법은 Strassen의 $2 \times 2$ 방법을 이길 수 없다는 증명을 Lean과 함께 공개했다. 173쪽 문제 3에서 행렬을 물은 부분의 답이다. | [Rudich & Rousseau, arXiv:2610.01639 (2026)](https://arxiv.org/abs/2610.01639) | 초록 확인 |
 | 2026 | **상한.** 10월 6일 OpenAI가 복소수 행렬에서 $\omega \le 9/4 = 2.25$라는 증명을 공개했다(문서 날짜 10월 2일). | [OpenAI (2026)](https://github.com/openai/math/tree/main/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026) | 원문 확인 |
 | 2026 | 10–11월 다른 연구자들이 상한 9/4를 다시 증명했다. Pass는 알고리즘을 직접 만드는 증명을 썼다. Amanov 등과 Doğan 등은 복소수뿐 아니라 모든 체(사칙연산이 되는 수 체계)에서 성립함을 보였다. | [Pass, arXiv:2610.28627](https://arxiv.org/abs/2610.28627) / [Amanov 등, arXiv:2610.30054](https://arxiv.org/abs/2610.30054) / [Doğan 등, arXiv:2611.09716](https://arxiv.org/abs/2611.09716) | 초록 확인 |
@@ -45,11 +45,11 @@
 
 ## 2026년 12월 현재
 
-동료 심사를 거친 정수 곱셈의 최고 기록은 2021년의 $O(n \log n)$이다. 행렬 곱셈 지수는 2026년에 상한이 2.25로 내려왔고, 2.25가 최솟값이라는 증명도 공개되었다. 2026년의 결과는 모두 프리프린트이며, OpenAI도 자기 문서를 다듬은 논문이 아니라 가공하지 않은 연구 자료로 보아 달라고 적었다. Lean은 증명을 기계로 검사하는 프로그램이다. 지금까지 확인된 범위는 다음과 같다.
+동료 심사를 거친 정수 곱셈의 최고 기록은 2021년의 $O(n \log n)$이다. 행렬 곱셈 지수는 2026년에 상한이 2.25로 내려왔고, 2.25가 최솟값이라는 증명도 공개되었다. 2026년의 결과는 모두 프리프린트이며, OpenAI도 자기 문서를 두고 다듬은 논문이 아니라 가공하지 않은 연구 자료로 보아 달라고 적었다. 지금까지 확인된 범위는 다음과 같다.
 
 - **상한 $\omega \le 9/4$**: OpenAI의 Lean 증명이 있고, 다른 연구자들이 쓴 증명도 여럿 나왔다.
-- **하한 $\omega \ge 9/4$**: OpenAI의 [Lean 증명](https://github.com/openai/math/blob/main/lean/docs/379.md)이 있다. 나눗셈을 허용해도 지수는 같다는 것까지 증명했다. 한 개인이 이 Lean 파일을 [직접 빌드해](https://lilting.ch/en/articles/matrix-multiplication-exponent-nine-fourths-openai) 통과를 확인했다. 다른 연구자가 따로 쓴 증명은 찾지 못했다. 12월 1일 [Scientific American](https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/)은 수학자들이 아직 증명을 다 이해하고 검증하지 못했다고 전했다.
+- **하한 $\omega \ge 9/4$**: OpenAI의 [Lean 증명](https://github.com/openai/math/blob/main/lean/docs/379.md)이 있다. 나눗셈을 허용해도 지수는 같다는 것까지 증명했다. 한 개인이 이 Lean 파일을 [직접 빌드해](https://lilting.ch/en/articles/matrix-multiplication-exponent-nine-fourths-openai) 통과하는 것을 확인했다. 다른 연구자가 따로 쓴 증명은 찾지 못했다. 12월 1일 [Scientific American](https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/)은 수학자들이 아직 증명을 다 이해하고 검증하지 못했다고 전했다.
 - **모든 $n \ge 2$에서 곱셈과 나눗셈이 $\lceil n^{9/4}/2\rceil$번 이상 필요하다는 주장**: 논문에만 있고 Lean으로 확인되지 않았다.
-- **$n \log n$보다 빠른 정수 곱셈**: OpenAI의 [Lean 증명](https://github.com/openai/math/blob/main/lean/docs/109.md)과 Cui 등의 별도 Lean 증명이 있다. $O(n \log n)$ 알고리즘을 만든 Harvey는 10월 20일 9월판 문서를 두고 세부는 대부분 확인하지 않았지만 [그럴듯하다고 썼다](https://web.maths.unsw.edu.au/~davidharvey/research/subnlogn.pdf).
+- **$n \log n$보다 빠른 정수 곱셈**: OpenAI의 [Lean 증명](https://github.com/openai/math/blob/main/lean/docs/109.md)과 Cui 등의 별도 Lean 증명이 있다. $O(n \log n)$ 알고리즘을 만든 Harvey는 10월 20일에 9월판 문서를 두고, 세부는 대부분 확인하지 않았지만 [그럴듯하다고 썼다](https://web.maths.unsw.edu.au/~davidharvey/research/subnlogn.pdf).
 
 이 기록들은 $n$이 아주 클 때의 이론이다. 실제 곱셈 프로그램이 그만큼 빨라진다는 말은 아니다.

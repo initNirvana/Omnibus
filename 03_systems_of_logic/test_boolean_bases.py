@@ -67,7 +67,7 @@ def test_figure_misses_two_bases():
 
 
 def test_minimal_bases_agree_with_posts_theorem():
-    # 에밀 포스트의 정리: 다섯 부류 중 어느 것에도 통째로 들어가지 않아야 완전하다
+    # 에밀 포스트의 정리: 연산들이 다섯 부류 중 어느 것에도 통째로 들어가지 않아야 완전하다
     below = [(0, 1), (0, 2), (1, 3), (2, 3)]
     classes = [
         {n for n, t in TABLES.items() if t[0] == 0},

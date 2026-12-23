@@ -33,7 +33,7 @@ def test_first_six_steps():
     ],
 )
 def test_stages_of_figure_23_1(step, axis, cells):
-    # 줄기의 벽과 전체 세포를 그림에서 따로 읽었다. 기운 가지의 벽은 비교하지 않는다
+    # 줄기의 벽과 전체 세포를 그림에서 따로 읽었다. 기울어진 가지의 벽은 비교하지 않는다
     word = grow(step)[-1]
     assert re.sub(r"[|/\\]", "", word) == cells
     while "(" in word:

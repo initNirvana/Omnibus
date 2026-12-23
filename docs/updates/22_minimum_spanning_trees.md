@@ -18,9 +18,9 @@
 | 1995 | Karger, Klein, Tarjan이 가중치를 비교만 하면서 평균 $O(m)$ 시간에 MST를 구하는 알고리즘을 발표했다. 간선을 무작위로 뽑아 필요 없는 간선을 걸러 낸다. | [Karger, Klein & Tarjan, *J. ACM* (1995)](https://people.csail.mit.edu/karger/Papers/mst.pdf) | 초록 확인 |
 | 2000 | Chazelle이 난수 없는 비교 기반 알고리즘의 시간을 $O(m \alpha(m, n))$으로 줄였다. $\alpha$는 거의 커지지 않는 역 아커만 함수다. | [Chazelle, *J. ACM* (2000)](https://www.cs.princeton.edu/~chazelle/pubs/mst.pdf) | 초록 확인 |
 | 2002 | Pettie와 Ramachandran이 난수 없는 비교 기반 알고리즘 가운데 최적인 것을 만들었다. 시간은 필요한 비교 횟수의 최솟값 $\mathcal{T}^*(m, n)$에 비례한다. 그 값이 $O(m)$인지는 풀지 못했다. | [Pettie & Ramachandran, *J. ACM* (2002)](https://doi.org/10.1145/505241.505243) | 초록 확인 |
-| 2010 | Byrka 등이 원서가 어렵다고 한 스타이너 트리(151쪽)에서 최적값의 $\ln 4 + \varepsilon \approx 1.386$배 안에 드는 답을 다항 시간에 구했다(학술지판은 2013년). | [Byrka 등, *J. ACM* (2013)](https://doi.org/10.1145/2432622.2432628) | 2차 출처 |
+| 2010 | 원서가 어렵다고 한 스타이너 트리(151쪽)에서 Byrka 등이 최적값의 $\ln 4 + \varepsilon \approx 1.386$배 안에 드는 답을 다항 시간에 구했다(학술지판은 2013년). | [Byrka 등, *J. ACM* (2013)](https://doi.org/10.1145/2432622.2432628) | 2차 출처 |
 | 2026 | 11월 23일 Khanna, Putterman, Song이 $\mathcal{T}^*(m, n) = O(m)$을 증명했다는 프리프린트를 공개했다. 2002년 결과와 합치면 난수 없는 $O(m)$ 알고리즘이 된다. 저자들은 주요 아이디어를 AI가 냈고 자신들이 검증하고 다듬었다고 밝혔다. | [Khanna, Putterman & Song, arXiv:2611.31187 (2026)](https://arxiv.org/abs/2611.31187) | 원문 확인 |
-| 2026 | 11월 30일 Zadeh가 큰 $m$에서 필요한 비교 횟수가 최악의 경우 $1.641m$보다 많고 $5.824m$보다 적다는 프리프린트를 공개했다. | [Zadeh, arXiv:2611.40522 (2026)](https://arxiv.org/abs/2611.40522) | 초록 확인 |
+| 2026 | 11월 30일 Zadeh가 $m$이 클 때 필요한 비교 횟수가 최악의 경우 $1.641m$보다 많고 $5.824m$보다 적다는 프리프린트를 공개했다. | [Zadeh, arXiv:2611.40522 (2026)](https://arxiv.org/abs/2611.40522) | 초록 확인 |
 | 2026 | 12월 17일 Li 등이 스타이너 트리의 근사비를 $1.288$로 낮췄다는 프리프린트를 공개했다. 난수를 쓰지 않는 다항 시간 알고리즘이다. | [Li 등, arXiv:2612.27841 (2026)](https://arxiv.org/abs/2612.27841) | 초록 확인 |
 
 ## 2026년 12월 현재

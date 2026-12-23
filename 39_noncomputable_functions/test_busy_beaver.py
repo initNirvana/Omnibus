@@ -17,7 +17,8 @@ def test_sigma_matches_the_book(n, sigma):
 
 
 def test_all_two_state_machines():
-    # 줄이지 않고 12^4개를 모두 돌려도 최대가 같다. 상한을 30으로 늘려도 6단계가 최대다.
+    # 경우를 줄이지 않고 12^4개를 모두 돌려도 최댓값이 같다.
+    # 단계 상한을 30으로 늘려도 최대는 6단계다.
     actions = list(product("ABH", "01", "LR"))
     halted = []
     for table in product(actions, repeat=4):

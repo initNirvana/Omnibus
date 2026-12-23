@@ -8,13 +8,13 @@
 
 원서는 클로드 섀넌(Claude Shannon)이 1948년에 증명한 정리를 소개한다. 전송률 $r$이 통신로의 용량보다 작으면, 부호어 길이 $n$을 늘릴수록 평균 오류 확률 $P(n)$이 0에 가까워지는 부호가 있다(332쪽). 그런데 "불행히도 이 정리는 그 이점을 살리는 부호를 어떻게 만드는지 아무런 힌트도 주지 않는다(Unfortunately, the theorem gives no hint of how to construct codes that exploit the advantage!)"고 적는다(332쪽).
 
-증명에 쓰는 무작위 부호는 길이가 너무 길어 실제로 쓸 수 없다. 훨씬 짧은 길이로 충분할지도 모르지만, 그런 부호는 다른 방법으로 찾아야 하고 앞으로 수십 년 동안 이론가의 숙제로 남을 것이라고 내다봤다(333쪽).
+증명에 쓰는 무작위 부호는 길이가 너무 길어 실제로 쓸 수 없다. 원서는 훨씬 짧은 길이로 충분할지도 모르지만 그런 부호는 다른 방법으로 찾아야 하고 앞으로 수십 년 동안 이론가의 숙제로 남을 것이라고 내다봤다(333쪽).
 
 ## 연도별 변화 (1993–2026)
 
 | 연도 | 내용 | 출처 | 확인 |
 | --- | --- | --- | --- |
-| 1993 | 원서가 나온 해 5월, 베루(Berrou), 글라비외, 티티마지시마가 터보 부호(Turbo codes)를 발표했다. 간단한 부호 두 개를 섞어 번갈아 풀면서 답을 다듬는다. 비트 오류율 10만분의 1에서 섀넌 한계와 약 0.7 dB 차이였다. | [Berrou et al. (DOI:10.1109/ICC.1993.397441)](https://doi.org/10.1109/ICC.1993.397441), [Costello & Forney, *Channel Coding: The Road to Channel Capacity* (arXiv:cs/0611112)](https://arxiv.org/abs/cs/0611112) | 2차 출처 |
+| 1993 | 원서가 나온 해 5월에 베루(Berrou), 글라비외, 티티마지시마가 터보 부호(Turbo codes)를 발표했다. 간단한 부호 두 개를 섞어 번갈아 풀면서 답을 다듬는다. 비트 오류율 10만분의 1에서 섀넌 한계와 약 0.7 dB 차이였다. | [Berrou et al. (DOI:10.1109/ICC.1993.397441)](https://doi.org/10.1109/ICC.1993.397441), [Costello & Forney, *Channel Coding: The Road to Channel Capacity* (arXiv:cs/0611112)](https://arxiv.org/abs/cs/0611112) | 2차 출처 |
 | 1996–2001 | 매케이(MacKay)와 닐(Neal)이 갤러거가 1960년대 초에 만든 LDPC(저밀도 패리티 검사) 부호를 다시 꺼냈다. 1963년 뒤로 거의 잊혔던 부호다. 2001년에는 정세영(Chung) 등이 LDPC 부호를 다듬어 이론값으로는 섀넌 한계에 0.0045 dB 차이까지 다가갔다. 길이 1,000만 비트 모의실험에서는 0.04 dB였다. | [MacKay & Neal (1996)](https://www.inference.org.uk/mackay/abstracts/mncEL.html), [MacKay (1999, DOI:10.1109/18.748992)](https://doi.org/10.1109/18.748992), [Chung et al. (DOI:10.1109/4234.905935)](https://doi.org/10.1109/4234.905935), [Costello & Forney (arXiv:cs/0611112)](https://arxiv.org/abs/cs/0611112) | 2차 출처 |
 | 2008–2009 | 에르달 아리칸(Erdal Arıkan)이 폴라 부호(Polar codes)를 냈다. 통신로를 아주 좋은 것과 아주 나쁜 것으로 나누고 좋은 쪽으로만 정보를 보낸다. 대칭인 이진 입력 채널에서 섀넌 용량에 도달함을 증명했고, 만들고 푸는 계산은 $O(N \log N)$이다. | [Arıkan, *Channel polarization* (arXiv:0807.3917)](https://arxiv.org/abs/0807.3917) | 초록 확인 |
 | 2010 | 폴랸스키(Polyanskiy), 푸어, 베르뒤가 부호어 길이가 정해져 있을 때의 한계를 계산하는 식을 냈다. 100비트처럼 짧은 길이에서도 잘 맞는다. 얼마나 짧아도 되느냐는 원서 333쪽의 물음에 답하는 결과다. | [Polyanskiy et al., *Channel Coding Rate in the Finite Blocklength Regime* (DOI:10.1109/TIT.2010.2043769)](https://doi.org/10.1109/TIT.2010.2043769) | 초록 확인 |

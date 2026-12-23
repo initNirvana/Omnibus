@@ -73,10 +73,10 @@ def busiest(n: int) -> tuple[int, list[Rule]]:
         # 멈추는 명령이 들어갈 자리 하나는 남겨야 한다.
         if len(rules) == 2 * n - 1:
             continue
-        # 상태 이름만 바꾼 기계를 거르려고, 새 상태는 이름순으로 하나만 연다.
+        # 상태 이름만 바꾼 기계를 거르려고 새 상태는 이름순으로 하나만 연다.
         seen = {"A"} | {rule[2] for rule in rules.values()}
         states = "ABCD"[: min(len(seen) + 1, n)]
-        # 좌우를 뒤집은 기계를 거르려고, 첫 이동은 오른쪽으로 고정한다.
+        # 좌우를 뒤집은 기계를 거르려고 첫 이동은 오른쪽으로 고정한다.
         for after, write, move in product(states, "01", "LR" if rules else "R"):
             rule = (state, read, after, write, move)
             stack.append(

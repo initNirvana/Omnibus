@@ -26,8 +26,8 @@ def test_language_up_to_length_16(figure, pattern):
 def counterexample(states, repeats):
     """n < repeats면 01(001)^n 01을 받아들이지만 더 큰 n에서 거부하는 기계를 찾는다.
 
-    받아들이는 상태는 원서처럼 하나다. 필요한 전이만 그때그때 정하고, 새 상태는 나온
-    순서대로 번호를 붙여, 이름만 다른 기계는 한 번만 본다.
+    받아들이는 상태는 원서처럼 하나다. 필요한 전이만 그때그때 정한다. 새 상태에는
+    나온 순서대로 번호를 붙이므로 이름만 다른 기계는 한 번만 본다.
     """
 
     def search(delta, used, n, final):
@@ -53,7 +53,7 @@ def counterexample(states, repeats):
 def test_six_words_are_enough_for_six_states():
     # 원서 11쪽: n = 0, ..., 5에서 받아들이면 모든 n에서 받아들인다
     assert counterexample(6, 6) is None
-    # 받아들이는 상태가 하나면 10쪽의 네 단어로도 충분하고, 세 단어로는 모자란다
+    # 받아들이는 상태가 하나면 10쪽의 네 단어로도 충분하지만 세 단어로는 모자란다
     assert counterexample(6, 4) is None
     assert counterexample(6, 3) is not None
 

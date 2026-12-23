@@ -25,7 +25,7 @@
 | 2024 | Andrea Lattuada 등이 Rust 프로그램을 검증하는 도구 Verus를 SOSP 2024에 발표했다. SMT 솔버를 쓴다. 첫 논문은 2023년에 공개했다. | [Lattuada et al., arXiv:2303.05491](https://arxiv.org/abs/2303.05491) · [SOSP 2024](https://doi.org/10.1145/3694715.3695952) | 초록 확인 |
 | 2024 | 아마존 웹 서비스(AWS)가 접근 권한을 정하는 언어 Cedar의 모형을 Lean으로 만들고, 구성 요소들이 안전성과 보안 성질을 지킨다는 것을 증명했다고 알렸다. | [AWS](https://aws.amazon.com/blogs/opensource/lean-into-verified-software-development/) | 원문 확인 |
 | 2025 | CompCert를 검증한 Coq가 The Rocq Prover로 이름을 바꾸고 첫 판인 9.0을 냈다. | [Rocq 변경 기록](https://rocq-prover.org/changelog) · [이름을 바꾼 이유](https://rocq-prover.org/about) | 원문 확인 |
-| 2026 | Anthropic은 AI가 공개 라이브러리 123개의 시험용 진입점 239개를 대상으로, 정해진 조건에서 프로그램이 죽지 않는다는 증명을 썼다고 발표했다. 아마존도 AI로 양자내성암호 라이브러리 두 개를 빌드한 바이너리(기계어 파일) 11개가 명세대로 계산함을 증명했다고 했다. 증명 검사는 기계가 했다. 둘 다 회사의 자체 발표다. | [Anthropic](https://www.anthropic.com/research/formal-verification) · [Amazon Science](https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level) | 원문 확인 |
+| 2026 | Anthropic은 AI가 공개 라이브러리 123개의 시험용 진입점 239개를 대상으로, 정해진 조건에서 프로그램이 죽지 않는다는 증명을 썼다고 발표했다. 아마존도 양자내성암호 라이브러리 두 개를 빌드한 바이너리(기계어 파일) 11개가 명세대로 계산함을 AI로 증명했다고 했다. 증명 검사는 기계가 했다. 둘 다 회사의 자체 발표다. | [Anthropic](https://www.anthropic.com/research/formal-verification) · [Amazon Science](https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level) | 원문 확인 |
 
 ## 2026년 12월 현재
 

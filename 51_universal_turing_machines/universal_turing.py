@@ -1,12 +1,12 @@
 """51장 Universal Turing Machines: 테이프 두 개를 쓰는 범용 튜링 기계 U.
 
-테이프 1에는 T의 명령 목록과 현재 상황(상태와 읽은 기호)을 적는 작업 공간이,
-테이프 2에는 T의 테이프가 있다. UNIVERSAL은 341쪽 그림 51.3과 342쪽 그림 51.5를
-turing.run이 실행하는 명령 목록으로 옮긴 것이다. T의 기호는 0과 1, 방향은 L과 R뿐이다.
+테이프 1에는 U가 실행할 기계 T의 명령 목록과 현재 상황(상태와 읽은 기호)을 적는
+작업 공간이, 테이프 2에는 T의 테이프가 있다. UNIVERSAL은 341쪽 그림 51.3과 342쪽
+그림 51.5를 turing.run이 실행하는 명령 목록으로 옮긴 것이다. T의 기호는 0과 1, 방향은 L과 R뿐이다.
 
 상태도를 그대로 옮기면 동작하지 않아 다음을 바로잡았다.
 
-1. HALT로 가는 화살표에 기호가 없다. 오른쪽 끝의 Y를 읽을 때 간다.
+1. HALT로 가는 화살표에 기호가 없다. 오른쪽 끝의 Y를 읽을 때 가게 했다.
 2. 모든 전이가 떠나는 상태의 방향으로 움직인다는 규칙(341쪽)의 예외가 있다.
    X를 읽고 START로 갈 때와 Y를 읽고 WRITE로 갈 때는 왼쪽으로 움직여야 하고,
    WRITE에서 테이프 2에 쓸 때 머리 1은 s' 칸에 머물러야 한다.
@@ -94,7 +94,7 @@ def _expand() -> list[tuple[str, ...]]:
             for state, move in DIRECTIONS.items():
                 target, written, move = EDGES.get((state, a), (state, a, move))
                 rules[state, a, b] = (target, written, b, move, "S")
-            # 네모 상태는 머리 2만 움직인다
+            # LEFT와 RIGHT는 머리 2만 움직인다
             rules["LEFT", a, b] = ("READ", a, b, "S", "L")
             rules["RIGHT", a, b] = ("READ", a, b, "S", "R")
             rules["READ", a, b] = ("LAST", "1" if b == "1" else "0", b, "R", "S")
@@ -109,7 +109,7 @@ UNIVERSAL = _expand()
 
 
 def encode(program: Sequence[tuple[str, ...]], start: str, scanned: str) -> str:
-    """테이프 1에 작업 공간, Y, X로 나눈 T의 명령, Y를 차례로 적는다.
+    """테이프 1에 작업 공간, Y, T의 명령, Y를 차례로 적고 명령 사이는 X로 나눈다.
 
     상태 n개를 이름순으로 ⌈log2 n⌉비트 번호로 바꾼다. 방향은 L이 0, R이 1이다.
     작업 공간에는 처음 상태와 테이프 2에서 처음 읽는 기호 scanned를 적는다.

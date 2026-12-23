@@ -8,7 +8,7 @@
 
 원서는 George B. Dantzig의 심플렉스 방법을 가장 잘 알려진 선형 계획법(LP) 알고리즘으로 소개한다(`374쪽`). 원서 `378쪽`은 이름을 "Danzig"으로 적고 발견한 해를 1951년이라고 했지만, 실제로는 [1947년에 고안했다](https://gauss.dartmouth.edu/~m16s07/dantzig.pdf). 최악의 성능에 대해서는 "매우 일어나기 어렵지만 실제로는 매우 나쁠 수 있다. 어떤 경우 필요한 피벗 횟수가 변수 수에 대해 지수적이다(its worst-case performance, though very unlikely, can be very bad indeed: In some cases the number of pivots needed is exponential in the number of variables!)"라고 적는다(`380쪽`).
 
-또 선형 계획법이 현실적인 시간에 풀 수 없는 문제가 아닌지 의심하던 1979년에 아르메니아 수학자 L. G. Khachiyan(원서 표기 "Kachian")이 언제나 다항 단계 안에 끝나는 타원체법(ellipsoid algorithm)을 발견했다고 설명한다(`380쪽`). 1984년에 나온 [Karmarkar의 내부점법](https://link.springer.com/article/10.1007/BF02579150)은 다루지 않는다. 다면체의 모서리가 아니라 안쪽을 지나가는 다항 시간 방법이다.
+또 선형 계획법이 현실적인 시간에 풀 수 없는 문제가 아닌지 의심받던 1979년에 아르메니아 수학자 L. G. Khachiyan(원서 표기 "Kachian")이 언제나 다항 단계 안에 끝나는 타원체법(ellipsoid algorithm)을 발견했다고 설명한다(`380쪽`). 1984년에 나온 [Karmarkar의 내부점법](https://link.springer.com/article/10.1007/BF02579150)은 다루지 않는다. 내부점법은 다면체의 모서리가 아니라 안쪽을 지나가는 다항 시간 방법이다.
 
 ## 연도별 변화 (1993–2026)
 
@@ -17,11 +17,11 @@
 | 1998 | Smale이 다음 세기의 수학 문제 18개를 꼽았다. 그 가운데 아홉째 문제에서 강한 다항 시간(strongly polynomial) LP 알고리즘이 있는지를 물었다. 계산 횟수가 변수와 제약의 수로만 정해지고 입력 숫자의 길이와는 무관한 알고리즘을 말한다. | [Smale, Mathematical Intelligencer 1998](https://doi.org/10.1007/BF03025291) | 2차 출처 |
 | 2001 | Spielman과 Teng이 평활 분석(smoothed analysis)을 내놓았다. 최악의 입력도 아주 조금 무작위로 흔들면 심플렉스 방법이 평균 다항 시간에 끝난다는 결과다. 원서 380쪽의 "최악은 나쁘지만 매우 드물다"를 이론으로 설명했다. | [Spielman & Teng, arXiv:cs/0111050](https://arxiv.org/abs/cs/0111050) | 초록 확인 |
 | 2010 | Santos가 1957년에 나온 허쉬 추측(Hirsch conjecture)의 반례를 찾았다(2012년 게재). 면이 $n$개인 $d$차원 다면체에서 두 꼭짓점은 모서리 $n-d$개 이내로 이어진다는 추측이다. 반례는 43차원이고 면이 86개다. | [Santos, arXiv:1006.2814](https://arxiv.org/abs/1006.2814), [Annals of Mathematics 2012](https://annals.math.princeton.edu/2012/176-1/p07) | 초록 확인 |
-| 2017 | Allamigeon 등이 내부점법의 한 갈래인 로그 장벽 방법에 최악의 경우 $\Omega(2^r)$번의 반복이 필요한 문제를 만들었다(변수 $2r$개, 부등식 $3r+1$개). 이 방법은 강한 다항 시간이 아니라는 뜻이다. | [Allamigeon et al., arXiv:1708.01544](https://arxiv.org/abs/1708.01544) | 초록 확인 |
+| 2017 | Allamigeon 등이 내부점법의 한 갈래인 로그 장벽 방법이 최악의 경우 $\Omega(2^r)$번 반복해야 하는 문제를 만들었다(변수 $2r$개, 부등식 $3r+1$개). 이 방법은 강한 다항 시간이 아니라는 뜻이다. | [Allamigeon et al., arXiv:1708.01544](https://arxiv.org/abs/1708.01544) | 초록 확인 |
 | 2017 | Dadush와 Huiberts가 심플렉스 방법의 평활 분석을 더 단순하게 고치고 단계 수의 한계도 낮췄다. | [Dadush & Huiberts, arXiv:1711.05667](https://arxiv.org/abs/1711.05667) | 초록 확인 |
 | 2018–2019 | Cohen, Lee, Song이 LP를 현재의 행렬 곱셈과 거의 같은 시간 $O^*(n^\omega \log(n/\delta))$에 푸는 무작위 알고리즘을 발표했다. $\delta$는 허용 오차다. van den Brand가 이듬해 무작위성을 없앴다. | [Cohen, Lee & Song, arXiv:1810.07896](https://arxiv.org/abs/1810.07896), [van den Brand, arXiv:1910.11957](https://arxiv.org/abs/1910.11957) | 초록 확인 |
 | 2021 | Applegate 등이 큰 LP를 풀기 위한 PDLP를 발표했다(NeurIPS 2021). 심플렉스 방법이나 내부점법과 달리 행렬을 분해하지 않고 행렬과 벡터의 곱만 되풀이한다. | [Applegate et al., arXiv:2106.04756](https://arxiv.org/abs/2106.04756) | 초록 확인 |
-| 2025 | Bach와 Huiberts가 평활 분석의 한계를 다시 줄였다. 흔드는 크기에 따라 단계 수가 변하는 정도는 이제 더 줄일 여지가 거의 없다. 이어 동료들과 함께, 무작위로 흔드는 대신 실제 프로그램이 쓰는 허용 오차 같은 조건을 넣어도 심플렉스 방법이 다항 시간에 끝남을 보였다. | [Bach & Huiberts, arXiv:2504.04197](https://arxiv.org/abs/2504.04197), [Bach et al., arXiv:2510.21613](https://arxiv.org/abs/2510.21613) | 초록 확인 |
+| 2025 | Bach와 Huiberts가 평활 분석으로 구한 단계 수의 한계를 다시 낮췄다. 흔드는 크기에 따라 단계 수가 변하는 정도는 이제 더 줄일 여지가 거의 없다. 이어 동료들과 함께, 무작위로 흔드는 대신 실제 프로그램이 쓰는 허용 오차 같은 조건을 넣어도 심플렉스 방법이 다항 시간에 끝남을 보였다. | [Bach & Huiberts, arXiv:2504.04197](https://arxiv.org/abs/2504.04197), [Bach et al., arXiv:2510.21613](https://arxiv.org/abs/2510.21613) | 초록 확인 |
 | 2026 | 11월 24일 OpenAI가 강한 다항 시간 LP 알고리즘을 공개했다. 맞다면 Smale의 아홉째 문제가 풀린다. 논문은 실수 계수를 다루지만 Lean 증명은 입력이 유리수인 경우만 확인했다. 동료심사 전이며 검증 중이다. | [OpenAI, Strongly polynomial linear programming](https://github.com/openai/math/tree/main/preprints/Strongly-polynomial-linear-programming-November-24-2026), [Lean 범위](https://github.com/openai/math/blob/main/lean/docs/380.md) | 초록 확인 |
 | 2026 | 같은 날 OpenAI가 다항 허쉬 추측도 거짓이라는 증명을 공개했다. 두 꼭짓점 사이의 가장 짧은 경로가 면 수의 어떤 다항식보다도 길어지는 다면체들이 있다는 것이다. 맞다면 모서리를 따라가는 심플렉스 방법은 어떤 피벗 규칙을 써도 다항 단계를 보장할 수 없다. Lean 증명이 있으나 동료심사 전이며 검증 중이다. | [OpenAI, Superpolynomial graph diameter](https://github.com/openai/math/tree/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026), [Kalai의 해설](https://gilkalai.wordpress.com/2026/11/28/the-polynomial-hirsch-conjecture-is-false-and-other-big-news-on-linear-programming/) | 초록 확인 |
 

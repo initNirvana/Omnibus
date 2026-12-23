@@ -20,8 +20,8 @@ def test_encoder_and_decoder_are_opposites(d, b):
 
 
 def test_encoder_needs_exactly_one_active_line():
-    # 가정을 어기면 아무 선도 1이 아닐 때와 d0일 때, d1·d2가 함께 1일 때와 d3일 때가
-    # 구별되지 않는다
+    # 가정을 어기면 입력을 구별할 수 없다. 1인 선이 없으면 d0일 때와 출력이 같고,
+    # d1과 d2가 함께 1이면 d3일 때와 같다
     assert encoder(0, 0, 0, 0) == encoder(1, 0, 0, 0)
     assert encoder(0, 1, 1, 0) == encoder(0, 0, 0, 1)
 

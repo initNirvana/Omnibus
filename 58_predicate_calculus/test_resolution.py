@@ -20,7 +20,7 @@ STATES = list(product((0, 1), repeat=4))
 
 
 def crossings(state):
-    """절을 쓰지 않은 실제 규칙. 혼자 또는 하나를 태우고 건넌다."""
+    """절을 쓰지 않은 실제 규칙. 사람은 혼자 건너거나 하나를 태우고 건넌다."""
 
     def safe(m, w, g, c):
         return m == g or g not in (w, c)
@@ -100,7 +100,7 @@ def test_not_unifiable(a, b):
 
 
 def test_equality_axioms_do_not_contradict():
-    # 자기 포함을 확인하지 않으면 E(x, x)와 ~E(x, f(x))에서 모순이 나온다
+    # 변수가 자기 자신을 포함하는지 확인하지 않으면 E(x, x)와 ~E(x, f(x))에서 모순이 나온다
     assert resolve(PRINTED[1], PRINTED[2]) == set()
 
 

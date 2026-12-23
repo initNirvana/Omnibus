@@ -12,7 +12,7 @@
 
 | 연도 | 내용 | 출처 | 확인 |
 | --- | --- | --- | --- |
-| 1994 | Coppersmith가 길이 $N = 2^L$인 양자 푸리에 변환을 양자 연산 $L^2$번 정도로 하는 방법을 내놓았다. 조금 틀려도 되면 더 적게 든다. Shor의 소인수분해 알고리즘에 쓰려고 만들었다. 결과가 양자 상태로 남으므로 FFT처럼 값 $N$개를 모두 읽어 낼 수는 없다. | [Coppersmith, arXiv:quant-ph/0201067 (1994년 보고서, 2002년 공개)](https://arxiv.org/abs/quant-ph/0201067) | 원문 확인 |
+| 1994 | Coppersmith가 길이 $N = 2^L$인 양자 푸리에 변환을 양자 연산 $L^2$번 정도로 하는 방법을 내놓았다. 오차를 조금 허용하면 연산이 더 적게 든다. Shor의 소인수분해 알고리즘에 쓰려고 만들었다. 결과가 양자 상태로 남으므로 FFT처럼 값 $N$개를 모두 읽어 낼 수는 없다. | [Coppersmith, arXiv:quant-ph/0201067 (1994년 보고서, 2002년 공개)](https://arxiv.org/abs/quant-ph/0201067) | 원문 확인 |
 | 1997–2005 | Frigo와 Johnson이 FFTW 라이브러리를 만들었다. 실행하는 컴퓨터에 맞춰 계산 순서를 고르고, 소수를 포함한 모든 길이 $n$을 $O(n \log n)$에 처리한다. 220쪽처럼 길이를 2의 거듭제곱으로 맞출 필요가 없다. | [Frigo & Johnson, *Proc. IEEE* (2005)](https://www.fftw.org/fftw-paper-ieee.pdf) | 원문 확인 |
 | 2004 | van der Hoeven이 절단 푸리에 변환을 발표했다. 다항식 곱셈(221쪽)에서 길이가 2의 거듭제곱을 막 넘을 때 0을 채우느라(220쪽) 연산이 두 배로 뛰는 문제를 없앤다. | [van der Hoeven, *ISSAC* (2004)](https://doi.org/10.1145/1005285.1005327) | 2차 출처 |
 | 2007 | Johnson과 Frigo가 길이 $N=2^m$인 DFT의 실수 연산 수를 약 $\frac{34}{9} N \log_2 N$으로 줄이는 간단한 방법을 발표했다. 1968년 Yavne의 $4 N \log_2 N$보다 약 6% 적고, 2004년 Van Buskirk가 먼저 세운 기록과 같다. | [Johnson & Frigo, *IEEE Trans. Signal Process.* (2007)](https://www.fftw.org/newsplit.pdf) | 원문 확인 |
@@ -25,4 +25,4 @@
 
 실제로 쓰는 FFT는 여전히 $n \log n$ 방법이다. 길이를 2의 거듭제곱으로 맞춰야 한다는 제약은 FFTW 같은 라이브러리에서 사라졌고, 주파수 성분이 몇 개뿐인 신호는 희소 FFT로 더 빨리 계산한다.
 
-$n \log n$보다 적은 연산으로 계산한다는 2026년의 결과는 곱하는 계수의 크기에 제한이 없는 정확한 계산을 가정한다. 계수의 크기를 1 이하로 묶으면 $\frac{1}{2} N \log_2 N$번의 덧셈이 필요하다는 1973년 Morgenstern의 하한이 있지만 두 결과는 모순되지 않는다. OpenAI는 DFT의 상한과 하한에 [Lean 증명](https://github.com/openai/math/blob/main/lean/docs/379.md)을 붙였다. 다항식 곱셈은 상한만 Lean으로 확인했다. 한 개인이 DFT의 Lean 파일을 [직접 빌드해](https://lilting.ch/en/articles/finite-fourier-transform-logarithmic-exponent-openai) 통과를 확인했다. 동료 심사는 아직 거치지 않았다.
+$n \log n$보다 적은 연산으로 계산한다는 2026년의 결과는 곱하는 계수의 크기에 제한이 없는 정확한 계산을 가정한다. 계수의 크기를 1 이하로 묶으면 $\frac{1}{2} N \log_2 N$번의 덧셈이 필요하다는 1973년 Morgenstern의 하한이 있지만 두 결과는 모순되지 않는다. OpenAI는 DFT의 상한과 하한에 [Lean 증명](https://github.com/openai/math/blob/main/lean/docs/379.md)을 붙였지만 다항식 곱셈은 상한만 Lean으로 확인했다. 한 개인이 DFT의 Lean 파일을 [직접 빌드해](https://lilting.ch/en/articles/finite-fourier-transform-logarithmic-exponent-openai) 통과를 확인했다. 동료 심사는 아직 거치지 않았다.

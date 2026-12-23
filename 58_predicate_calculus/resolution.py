@@ -161,7 +161,7 @@ def unit_closure(clauses: Iterable[Clause]) -> set[Clause]:
 
     원서 389쪽의 단위 우선 전략을 더 좁혀, 한쪽이 리터럴 하나인 쌍만 도출한다. 그래서
     EMPTY가 없다고 모순이 없다는 뜻은 아니다. 새 절이 끝없이 나오면 멈추지 않는다.
-    강 건너기 문제에서는 f를 계산하므로 절이 유한하다.
+    강 건너기 문제에서는 f를 계산하므로 절의 수가 유한하다.
     """
     derived = set(clauses)
     while (

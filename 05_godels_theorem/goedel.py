@@ -19,7 +19,7 @@ SIGNS = {sign: number for number, sign in enumerate("~∨⊃∃=0s(),+×", start
 SIGN_OF = {number: sign for sign, number in SIGNS.items()}
 
 # 변항의 번호는 12보다 큰 소수의 거듭제곱이다. 숫자 변항은 1제곱, 문장 변항은 2제곱,
-# 술어 변항은 3제곱. 세 글자를 다 쓰면 x`, y`처럼 `를 붙인다.
+# 술어 변항은 3제곱이다. 세 글자를 다 쓰면 x`, y`처럼 `를 붙인다.
 VARIABLES = {1: "xyz", 2: "pqr", 3: "PQR"}
 
 TOKEN = re.compile(r"[~∨⊃∃=0s(),+×]|[xyzpqrPQR]`*")

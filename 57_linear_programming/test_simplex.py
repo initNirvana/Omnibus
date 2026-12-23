@@ -76,7 +76,7 @@ def test_random_problems_agree_with_the_vertices():
 
 @pytest.mark.parametrize("n", range(1, 8))
 def test_klee_minty_needs_exponentially_many_pivots(n):
-    # 380쪽: 피벗 횟수가 변수 개수에 따라 지수로 늘 수 있다. 이 문제는 원서에 없다
+    # 380쪽: 피벗 횟수가 변수 개수에 따라 지수적으로 늘 수 있다. 이 문제는 원서에 없다
     c = [2 ** (n - 1 - j) for j in range(n)]
     a = [
         [2 ** (i - j + 1) if j < i else int(i == j) for j in range(n)] for i in range(n)
@@ -102,7 +102,7 @@ def test_rejects_mismatched_sizes():
 
 
 def test_rejects_cycling():
-    # 빌(Beale)의 예. 최댓값은 1/20이지만 원서의 규칙으로는 여섯 번마다 되돌아온다
+    # 빌(Beale)의 예. 최댓값은 1/20이지만 원서의 규칙으로는 피벗 여섯 번마다 되돌아온다
     a = [[F(1, 4), -60, F(-1, 25), 9], [F(1, 2), -90, F(-1, 50), 3], [0, 0, 1, 0]]
     with pytest.raises(ValueError, match="되풀이"):
         simplex([F(3, 4), -150, F(1, 50), -6], a, [0, 0, 1])

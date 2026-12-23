@@ -5,7 +5,7 @@ import pytest
 from random_numbers import lcg, logistic_map
 
 
-# 수열은 원서와 같은 매개변수에서 시작하지만 주기는 직접 계산한 값이다
+# 수열의 매개변수는 원서와 같지만 주기는 직접 계산한 값이다
 @pytest.mark.parametrize(("m", "period"), [(100, 10), (101, 25)])
 def test_lcg_period(m, period):
     values = list(islice(lcg(k=19, c=51, m=m, seed=25), period + 1))

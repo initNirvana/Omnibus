@@ -29,7 +29,7 @@ def test_best_solution_never_gets_worse(seed):
 
 
 def test_usually_finds_a_single_peak_in_20_generations():
-    # 93%쯤이다. 기준 85%는 그 결과를 보고 여유를 두어 정했다
+    # 성공률은 93%쯤이다. 기준 85%는 그 결과를 보고 여유를 두어 정했다
     best = [
         value(maximize(lambda x: -((x - 0.3) ** 2), 20, Random(seed))[0])
         for seed in range(300)
@@ -46,7 +46,7 @@ def test_population_can_be_stuck_next_to_the_peak():
 
 
 def test_printed_function_peaks_outside_the_chromosomes():
-    # 원서 107쪽의 함수는 [0, 1]에서 증가한다. 기준은 1/64보다 작아야 성공이다
+    # 원서 107쪽의 함수는 [0, 1]에서 증가한다. 차이가 1/64보다 작아야 성공이다
     points = [8 * x * x + 8 * x - 1 for x in (i / 64 for i in range(65))]
     assert points == sorted(points)
     assert 1 - value("111111") == 1 / 64

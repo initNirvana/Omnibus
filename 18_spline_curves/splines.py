@@ -17,7 +17,7 @@ type Floats = NDArray[np.float64]
 
 
 def coefficients(x0: Floats, x1: Floats, s0: Floats, s1: Floats) -> Floats:
-    """0에서 값 x0과 미분 s0, 1에서 값 x1과 미분 s1을 갖는 3차식의 a, b, c, d.
+    """0에서 값이 x0이고 미분이 s0, 1에서 값이 x1이고 미분이 s1인 3차식의 a, b, c, d.
 
     원서 118쪽의 식이고, 조건 (1)~(4)의 해가 맞다.
     """
@@ -25,7 +25,7 @@ def coefficients(x0: Floats, x1: Floats, s0: Floats, s1: Floats) -> Floats:
 
 
 def chord_knots(points: NDArray) -> Floats:
-    """이웃한 제어점 사이의 거리에 비례하는 매개변수 간격. 0에서 1까지다."""
+    """제어점마다 매길 0에서 1까지의 매개변수. 이웃한 값의 간격은 두 점의 거리에 비례한다."""
     distance = np.linalg.norm(np.diff(points, axis=0), axis=1).cumsum()
     return np.concatenate([[0], distance / distance[-1]])
 
