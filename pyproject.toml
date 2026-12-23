@@ -41,6 +41,7 @@ dev-mode-dirs = [
     "50_detecting_primes",
     "51_universal_turing_machines",
     "57_linear_programming",
+    "58_predicate_calculus",
 ]
 
 [tool.pytest.ini_options]
