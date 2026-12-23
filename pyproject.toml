@@ -1,0 +1,28 @@
+[project]
+name = "omnibus"
+version = "0.1.0"
+description = "The (New) Turing Omnibus의 내용을 코드로 직접 구현하고 확인하는 저장소"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2.5"]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4",
+    "matplotlib>=3.11",
+    "nbmake>=1.5",
+    "pytest>=9.2",
+    "ruff>=0.17.8",
+    "ty>=1.5",
+]
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+addopts = "--doctest-modules --nbmake"
+testpaths = ["src", "tests", "notebooks"]
+
+[tool.ruff.lint]
+extend-select = ["I"]
