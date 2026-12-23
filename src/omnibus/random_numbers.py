@@ -21,7 +21,7 @@ def lcg(k: int, c: int, m: int, seed: int) -> Iterator[int]:
 def logistic_map(r: float, seed: float) -> Iterator[float]:
     """로지스틱 맵: x = r * x * (1 - x).
 
-    seed는 0과 1 사이의 값이고, r이 3.57에서 4 사이일 때 난수처럼 보인다.
+    seed는 0과 1 사이의 값이고, r이 3.57에서 4 사이일 때 대체로 난수처럼 보인다.
     """
     x = seed
     while True:
