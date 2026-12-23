@@ -1,6 +1,21 @@
 /* 코드 글꼴에는 한글이 없어 Windows에서 비트맵 글꼴로 깨져 보인다. */
 .md-typeset :is(code, kbd, pre) { font-family: "JetBrains Mono", Consolas, Menlo, "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", monospace; }
 
+/* 장별 목차의 상태 라벨 */
+.md-typeset .status { display: inline-block; margin: .1em .3em .1em 0; padding: 0 .55em; border-radius: 1em; font-weight: 600; white-space: nowrap; color: var(--status); background: color-mix(in srgb, var(--status) 12%, transparent); }
+.status.solved { --status: #116329; }
+.status.open { --status: #953800; }
+.status.review { --status: #7a5200; }
+.status.progress { --status: #0550ae; }
+.status.record { --status: #6639ba; }
+.status.changed { --status: #4d5560; }
+[data-md-color-scheme="slate"] .status.solved { --status: #6fdd8b; }
+[data-md-color-scheme="slate"] .status.open { --status: #ffa657; }
+[data-md-color-scheme="slate"] .status.review { --status: #eac54f; }
+[data-md-color-scheme="slate"] .status.progress { --status: #80ccff; }
+[data-md-color-scheme="slate"] .status.record { --status: #d2a8ff; }
+[data-md-color-scheme="slate"] .status.changed { --status: #b6bfca; }
+
 /* 휴대폰에서는 네 칸 이상인 표의 한 행을 카드 하나로 보여 준다. 칸이 더 적은 표는 칸의 최소 너비를 없애고 여백을 줄인다. */
 @media (max-width: 44.9em) {
   .md-typeset table:not([class]) th { min-width: 0; padding-inline: .8em; }
