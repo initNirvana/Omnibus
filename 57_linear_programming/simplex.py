@@ -76,10 +76,10 @@ def pivot(t: Tableau, entering: str, leaving: str) -> Tableau:
 def simplex(
     c: Sequence[Number], a: Sequence[Sequence[Number]], b: Sequence[Number]
 ) -> list[Tableau]:
-    """ax ≤ b, x ≥ 0에서 cx를 최대로 만드는 모든 단계의 표. 마지막이 최적해다.
+    """ax ≤ b, x ≥ 0에서 cx를 최대로 만드는 과정의 단계별 표. 마지막이 최적해다.
 
     목적식의 계수가 가장 큰 변수가 들어오고, 계수/상수의 비가 가장 큰 식의 변수가
-    나간다(379쪽). 목적식에 양의 계수가 없으면 멈춘다(380쪽). 원서에 없는 것은 셋이다.
+    나간다(379쪽). 목적식에 양의 계수가 없으면 멈춘다(380쪽). 원서에 없는 규칙은 셋이다.
 
     - 비가 같으면 앞의 것을 고른다.
     - 비는 계수가 양수인 식에서만 비교한다. 그런 식이 없으면 z가 끝없이 커진다.

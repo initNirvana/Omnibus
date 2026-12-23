@@ -78,7 +78,7 @@ def is_complete(names: Iterable[str]) -> bool:
 
 
 def minimal_bases() -> list[frozenset[str]]:
-    """어느 연산을 빼도 완전하지 않게 되는 완전한 기저를 작은 것부터 모두 구한다."""
+    """하나라도 빼면 완전하지 않게 되는 완전한 기저를 작은 것부터 모두 구한다."""
     bases: list[frozenset[str]] = []
     for size in range(1, len(OPERATIONS) + 1):
         for names in map(frozenset, combinations(OPERATIONS, size)):
@@ -104,7 +104,7 @@ def nand_gate(*inputs: int) -> int:
 
 
 def product_form(zero_rows: Iterable[Sequence[int]], inputs: Sequence[int]) -> int:
-    """함숫값이 0인 행들로 만든 15~17쪽의 식을 ·와 '만 써서 계산한다.
+    """함숫값이 0인 행으로 만든 15~17쪽의 식을 ·와 '만 써서 계산한다.
 
     행마다 0인 변수에 '를 붙여 곱한 뒤 전체에 '를 붙이고, 그 식들을 모두 곱한다.
     0인 행이 없는 함수는 원서에 설명이 없다. 여기서는 빈 곱이라 1이 되고,

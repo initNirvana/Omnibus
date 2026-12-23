@@ -37,7 +37,7 @@ def test_back_propagation_follows_numerical_gradient():
     expected_two = downhill(synone, syntwo, syntwo)
     medout, output = convert(synone, syntwo, INPUTS)
     new_one, new_two = synone.copy(), syntwo.copy()
-    rate = 1e-7  # 고친 syntwo로 sigma를 구하는 차이를 무시할 만큼 작게 한다
+    rate = 1e-7  # 고친 syntwo로 sigma를 구해 생기는 차이를 무시할 만큼 작게 한다
     back_propagate(new_one, new_two, INPUTS, medout, TARGET - output, rate)
     assert (new_one - synone) / rate == pytest.approx(expected_one, abs=1e-5)
     assert (new_two - syntwo) / rate == pytest.approx(expected_two, abs=1e-5)

@@ -51,7 +51,7 @@ def test_grammar_generates_exactly_the_palindromes():
 
 def test_figure_23_4():
     rules = [("p", "q1"), ("q", "r1"), ("r", "s0"), ("s", "")]
-    assert language(rules, "p", 5) == {"011"}  # 받아들인 110의 역
+    assert language(rules, "p", 5) == {"011"}  # 받아들인 110을 뒤집은 것
 
 
 def test_transitions_become_a_grammar_for_the_reverse():

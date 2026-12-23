@@ -19,7 +19,7 @@ def test_printed_coefficients_solve_the_four_conditions():
 
 
 def test_weights_of_the_two_vertices_sum_to_one():
-    # x0에 곱해지는 식과 x1에 곱해지는 식을 더하면 상수 1이다
+    # x0에 곱하는 식과 x1에 곱하는 식을 더하면 상수 1이다
     x0, x1, s0, s1 = np.eye(4)
     weights = coefficients(x0, x1, s0, s1)
     assert (weights[:, 0] + weights[:, 1] == [1, 0, 0, 0]).all()

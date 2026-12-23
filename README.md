@@ -1,9 +1,9 @@
 # Omnibus
 
-컴퓨터 사이언스와 관련된 지식들을 코드로 직접 구현하고 확인하는 저장소.
+컴퓨터 사이언스 지식을 코드로 직접 구현하고 확인하는 저장소다.
 A. K. Dewdney의 "The (New) Turing Omnibus"를 따라간다.
 
-장마다 폴더가 하나씩 있고, 코드와 테스트(`test_*.py`), 노트북이 같이 들어 있다.
+장마다 폴더가 하나씩 있고 그 안에 코드와 테스트(`test_*.py`), 노트북이 같이 들어 있다.
 
 | 폴더 | 내용 | 파일 |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ A. K. Dewdney의 "The (New) Turing Omnibus"를 따라간다.
 
 ## 실행
 
-[uv](https://docs.astral.sh/uv/)만 있으면 된다. Python 3.12 이상이 필요하고, 없으면 uv가 받는다.
+[uv](https://docs.astral.sh/uv/)만 있으면 된다. Python은 3.12 이상이어야 하는데, 없으면 uv가 내려받는다.
 
 ```bash
 uv sync

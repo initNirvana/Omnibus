@@ -20,7 +20,7 @@ def test_large_primes(n):
 
 
 def test_more_than_half_are_witnesses():
-    # 원서의 정리: 합성수 n에서는 2부터 n-1까지의 절반 넘게 증거다
+    # 원서의 정리: 합성수 n이면 2부터 n-1까지의 수 가운데 절반 넘는 수가 증거다
     for n in (9, 15, 561, 1105):
         assert sum(is_witness(w, n) for w in range(2, n)) > (n - 2) / 2
 

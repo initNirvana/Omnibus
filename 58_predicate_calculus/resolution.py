@@ -28,7 +28,7 @@ VALUES: dict[Term, Term] = {("f", 0): 1, ("f", 1): 0}
 
 
 def P(*terms: Term) -> Term:
-    """사람, 늑대, 염소, 양배추가 차례로 이 자리에 있을 수 있다. 0이 출발한 쪽이다."""
+    """사람, 늑대, 염소, 양배추의 자리가 차례로 이 값일 수 있다. 0이 출발한 쪽이다."""
     return ("P", *terms)
 
 
@@ -97,7 +97,7 @@ def substitute(term: Term, s: Substitution) -> Term:
 def unify(a: Term, b: Term, s: Substitution | None = None) -> Substitution | None:
     """a와 b를 같게 만드는 가장 일반적인 대입. 없으면 None이다.
 
-    원서 387쪽의 예로, x = a이고 y = f(a)다.
+    원서 387쪽의 예이고, 답은 x = a, y = f(a)다.
 
     >>> unify(P(("a",), f("x")), P("x", "y"))
     {'x': ('a',), 'y': ('f', ('a',))}

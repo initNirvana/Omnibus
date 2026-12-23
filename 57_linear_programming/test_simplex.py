@@ -76,7 +76,7 @@ def test_random_problems_agree_with_the_vertices():
 
 @pytest.mark.parametrize("n", range(1, 8))
 def test_klee_minty_needs_exponentially_many_pivots(n):
-    # 380쪽: 피벗 횟수가 변수 개수의 지수로 늘 수 있다. 문제는 원서에 없다
+    # 380쪽: 피벗 횟수가 변수 개수에 따라 지수로 늘 수 있다. 이 문제는 원서에 없다
     c = [2 ** (n - 1 - j) for j in range(n)]
     a = [
         [2 ** (i - j + 1) if j < i else int(i == j) for j in range(n)] for i in range(n)

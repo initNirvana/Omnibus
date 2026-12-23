@@ -1,7 +1,7 @@
 """18장 Spline Curves: 제어점을 모두 지나는 3차 스플라인.
 
-이웃한 두 제어점 사이마다 3차식 x(t) = a + bt + ct² + dt³을 하나씩 둔다. 좌표는
-서로 따로 계산하므로 점이 몇 차원이든 식이 같다.
+이웃한 두 제어점 사이마다 3차식 x(t) = a + bt + ct² + dt³을 하나씩 둔다. 좌표마다
+따로 계산하므로 점이 몇 차원이든 식이 같다.
 
 >>> points = np.array([[0, 0], [1, 2], [3, 1], [4, 3]])
 >>> spline(points, np.linspace(0, 1, 4), np.array([0, 1 / 2, 1]))
@@ -44,7 +44,7 @@ def segments(points: NDArray, knots: Floats) -> Floats:
 
     원서 119쪽은 0과 1 대신 구간의 양 끝을 넣어 계수를 다시 구하라고 한다. 여기서는
     u = (t - 시작) / 길이로 바꿔 118쪽의 식을 그대로 쓴다. u로 미분한 값은 t로 미분한
-    값에 구간의 길이를 곱한 것이다. 두 방법의 곡선은 같다.
+    값에 구간의 길이를 곱한 것이다. 어느 쪽으로 해도 곡선은 같다.
     """
     length = np.diff(knots)
     if len(knots) != len(points) or (length <= 0).any():
@@ -54,7 +54,7 @@ def segments(points: NDArray, knots: Floats) -> Floats:
 
 
 def spline(points: NDArray, knots: Floats, t: Floats) -> Floats:
-    """매개변수 t마다 곡선 위의 점을 구한다. i번째 제어점은 t = knots[i]에서 지난다.
+    """매개변수 t마다 곡선 위의 점을 구한다. i번째 제어점은 t = knots[i]일 때 지난다.
 
     균일 3차 스플라인은 knots가 np.linspace(0, 1, 제어점 수)인 경우다.
     """

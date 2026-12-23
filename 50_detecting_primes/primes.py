@@ -31,7 +31,7 @@ def is_witness(w: int, n: int) -> bool:
 
 
 def is_prime(n: int, trials: int = 40) -> bool:
-    """2부터 n-1까지에서 무작위로 trials개를 골라 증거가 없으면 소수로 본다.
+    """2부터 n-1까지의 수에서 무작위로 trials개를 골라 증거가 없으면 소수로 본다.
 
     False는 항상 맞다. 합성수를 소수라고 할 확률은 2^-trials보다 작다.
     """

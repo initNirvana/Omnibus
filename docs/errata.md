@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | 15 | 안전벨트 경고 진리표의 열 제목 `S` | `A` |
 | 18 | 그림 3.1의 최소 완전 기저 15개 | 17개. `x'+y`와 `x'·y+x·y'`, `x'·y`와 `x·y+x'·y'`를 잇는 선이 빠졌다 |
-| 19 | `S0=0`, `S1=1`이면 출력이 1번 선에 달렸다 | 2번 선 |
+| 19 | `S0=0`, `S1=1`이면 출력이 1번 선에 따라 정해진다 | 2번 선 |
 | 50 | 난수 수열에서 6 다음이 47 | 65 |
 | 51 | `m=101`인 수열의 주기가 18 | 25. 26번째 값도 76이 아니라 25다 |
 | 106 | `ABCDEF`의 부호가 123456 | 본문의 방법으로는 111111 |
@@ -27,7 +27,7 @@
 | 388 | 강 건너기 문제의 절 6 | 염소의 자리가 `x`가 아니라 `z`다. 그대로는 답에 닿지 못한다 |
 | 388 | `f(0) = 1`, `f(1) = 0`이 절에 없다 | 이 값도 써야 모순이 나온다 |
 
-8장의 두 곳은 London Computation Club의 [8장 노트](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-8-Random-Numbers)에, 243쪽과 247쪽의 앞 두 곳은 이 모임의 [정오표](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Errata)에도 있다. 나머지는 직접 실행하고 계산해서 판단한 것이다.
+8장의 두 곳은 London Computation Club의 [8장 노트](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-8-Random-Numbers)에도 나온다. 243쪽과 247쪽의 앞 두 곳은 이 모임의 [정오표](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Errata)에도 있다. 나머지는 직접 실행하고 계산해서 판단했다.
 
 246쪽의 "중간층을 15개씩 2층으로 만들면 25,000번 만에 오차가 1.5%"라는 결과는 재현하지 못했다. 원서에 학습률과 초깃값이 없어 틀렸다고 단정할 수는 없다.
 
