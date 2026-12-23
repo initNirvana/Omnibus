@@ -37,8 +37,17 @@
 /* 누르면 용어집 풀이가 뜨는 말 */
 .md-typeset a.term { color: inherit; text-decoration: underline dotted var(--md-default-fg-color--light); text-underline-offset: .25em; }
 .md-typeset a.term:is(:hover, :focus-visible) { color: var(--md-typeset-a-color); }
-.term-box { position: fixed; inset: auto; margin: 0; box-sizing: border-box; width: max-content; max-width: min(28rem, calc(100vw - 16px)); max-height: 60vh; overflow: auto; padding: .7em 1em; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .3em; font-size: .75rem; color: var(--md-typeset-color); background: var(--md-default-bg-color); box-shadow: var(--md-shadow-z2); }
+.term-box { position: fixed; inset: auto; margin: 0; padding: 0; box-sizing: border-box; width: max-content; max-width: min(28rem, calc(100vw - 16px)); max-height: 60vh; overflow: auto; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .3em; font-size: .75rem; color: var(--md-typeset-color); background: var(--md-default-bg-color); box-shadow: var(--md-shadow-z2); }
+.term-box > div { padding: .7em 1em; }
 .term-box p { margin: .3em 0 .5em; }
+.term-box button { display: none; }
+/* 휴대폰: 누른 자리와 상관없이 늘 화면 가운데에 같은 너비로 띄운다. */
+.term-box:modal { inset: 0; margin: auto; width: calc(100vw - 32px); height: fit-content; max-height: 80vh; border: 0; border-radius: .8em; font-size: .8rem; overscroll-behavior: contain; }
+.term-box:modal > div { padding: 1.1em 1.2em; }
+.term-box:modal button { display: block; float: right; width: 2.75rem; height: 2.75rem; margin: -.7rem -.8rem -.7rem .2rem; font-size: 1rem; color: var(--md-default-fg-color--light); cursor: pointer; }
+.term-box:modal a { display: inline-block; padding: .4em 0; }
+.term-box::backdrop { background: transparent; }
+.term-box:modal::backdrop { background: rgb(0 0 0 / .45); }
 
 /* 장별 목차의 요약 목록 */
 .md-typeset td > ul { margin: 0; }

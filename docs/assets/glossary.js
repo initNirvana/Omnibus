@@ -1,4 +1,5 @@
-// 본문에 나온 용어에 점선 밑줄을 긋고, 누르거나 마우스를 올리면 용어집의 풀이를 바로 보여 준다.
+// 본문에 나온 용어에 점선 밑줄을 긋고 용어집의 풀이를 바로 보여 준다.
+// 넓은 화면에서는 마우스를 올리면 말풍선으로, 휴대폰에서는 누르면 화면 가운데 팝업으로 뜬다.
 (() => {
   const page = new URL("../glossary/", document.currentScript.src).href;
   const josa = "(?:들|은|는|이|가|을|를|의|에|와|과|도|만|로|으로|나|이나|란|이란|라|이라|라는|이라는|라고|이라고|다|이다|인|며|이며|고|이고|에서|까지|부터|보다|처럼|마다|에게|뿐)";
@@ -36,19 +37,30 @@
     return { terms, pattern: new RegExp(`(?<!${letter}|-)(?:${any})(?=${josa}{0,2}(?!${letter}|[-:]))`, "gu") };
   };
 
-  const box = document.createElement("div");
+  const box = document.createElement("dialog");
   box.className = "term-box md-typeset";
   box.popover = "auto";
+  const phone = matchMedia("(max-width: 44.9em), (hover: none)");
   let timer;
   const leave = (e) => { if (e.pointerType === "mouse") timer = setTimeout(() => box.hidePopover(), 200); };
   box.addEventListener("pointerenter", () => clearTimeout(timer));
   box.addEventListener("pointerleave", leave);
+  // 팝업의 바깥, 닫기 단추, 용어집 링크를 누르면 닫는다.
+  box.addEventListener("click", (e) => { if (e.target === box || e.target.closest("button, a")) box.close(); });
   addEventListener("scroll", () => box.isConnected && box.hidePopover(), { passive: true });
 
   const show = async (link, term) => {
     clearTimeout(timer);
-    box.innerHTML = `<strong></strong><p>${term.html}</p><a href="${link.href}">용어집에서 보기</a>`;
-    box.firstChild.textContent = term.title;
+    if (box.open) return;
+    box.innerHTML = `<div><button type="button" aria-label="닫기">✕</button><strong></strong><p>${term.html}</p><a href="${link.href}">용어집에서 보기</a></div>`;
+    box.querySelector("strong").textContent = term.title;
+    box.style.cssText = "";
+    if (phone.matches) {
+      box.hidePopover();
+      box.showModal();
+      await window.MathJax?.typesetPromise?.([box]);
+      return;
+    }
     box.showPopover({ source: link });
     const place = () => {
       const at = link.getClientRects()[0], gap = 8;
@@ -99,13 +111,14 @@
         e.stopPropagation();
         show(link, term);
       });
-      link.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") show(link, term); });
+      link.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse" && !phone.matches) show(link, term); });
       link.addEventListener("pointerleave", leave);
     }
   };
 
   let glossary;
   document$.subscribe(async () => {
+    box.close();
     document.body.append(box);
     mark(await (glossary ??= load()));
   });

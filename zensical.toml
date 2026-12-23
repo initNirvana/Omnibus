@@ -2,8 +2,9 @@
 site_name = "튜링 옴니버스, 그 뒤"
 site_url = "https://initnirvana.github.io/Omnibus/"
 repo_url = "https://github.com/initNirvana/Omnibus"
-extra_css = ["assets/book.css"]
-extra_javascript = ["assets/glossary.js", "assets/mathjax.js", "https://unpkg.com/mathjax@3.2.2/es5/tex-mml-chtml.js"]
+# 주소 뒤의 v는 파일을 고칠 때마다 올린다. 브라우저에 남은 예전 파일이 새 파일과 섞이면 화면이 깨진다.
+extra_css = ["assets/book.css?v=2"]
+extra_javascript = ["assets/glossary.js?v=2", "assets/mathjax.js", "https://unpkg.com/mathjax@3.2.2/es5/tex-mml-chtml.js"]
 nav = [
     { "처음" = "index.md" },
     { "한눈에 보기" = "since_the_book.md" },
