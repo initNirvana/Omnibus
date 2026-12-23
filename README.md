@@ -51,3 +51,6 @@ uv run pytest         # 테스트, docstring 예제, 노트북 실행
 - 50쪽: `k=19, c=51, m=100, x0=25`에서 6 다음은 47이 아니라 65다.
 - 51쪽: `m=101`로 바꾼 수열의 주기는 18이 아니라 25다. 26번째 값도 76이 아니라 25다.
 - 336쪽: 소수 판별의 조건 1은 `=`가 아니라 `≠`이고, 조건 2의 `w^n - 1`은 `w^m - 1`이다. 인쇄된 대로면 소수에서도 증거가 나온다.
+
+8장의 두 곳은 London Computation Club의 [8장 노트](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Chapter-8-Random-Numbers)에도 같은 내용이 있다. 336쪽은 직접 계산해서 판단한 것이다.
+이 모임이 만든 [정오표](https://github.com/computationclub/computationclub.github.io/wiki/The-New-Turing-Omnibus-Errata)에는 36장의 오류가 정리되어 있다.
