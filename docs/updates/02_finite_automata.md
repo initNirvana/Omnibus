@@ -18,7 +18,7 @@
 | 2013 | Aarts 등이 은행 카드를 검은 상자로 두고 신호를 주고받아 상태도를 저절로 그려 냈다. 수고가 적게 들고 빨랐으며, 보통의 시험에서 놓치기 쉬운 뜻밖의 기능도 드러낼 수 있다고 보고했다. | [Aarts, de Ruiter & Poll, Formal models of bank cards for free](https://www.cs.ru.nl/~erikpoll/papers/emvlearning_sectest13.pdf) | 초록 확인 |
 | 2015 | de Ruiter와 Poll이 웹 통신을 암호로 지키는 TLS 프로그램들의 상태도를 같은 방식으로 그렸다. GnuTLS, 자바의 보안 통신 기능, OpenSSL에서 새로운 보안 결함을 찾았다. | [de Ruiter & Poll, USENIX Security 2015](https://www.usenix.org/conference/usenixsecurity15/technical-sessions/presentation/de-ruiter) | 초록 확인 |
 | 2021 | Vaandrager 등이 상태도를 알아내는 새 알고리즘 L#을 발표했다. 두 상태가 같다는 것보다 다르다는 증거를 모은다. 필요한 실험 횟수가 늘어나는 정도는 가장 좋은 기존 방법과 같고 구조는 더 단순하다. | [Vaandrager 등, arXiv:2107.05419](https://arxiv.org/abs/2107.05419) | 초록 확인 |
-| 2025 | Pellen 등이 실제 통신 프로그램과 제어 장치에서 얻은 모형 77개로 1999년의 방법을 시험했다. 상태도를 끝까지 알아낼 수 있을 때는, 다 그린 뒤에야 검사하는 방법이 던지는 질문의 3.4%만으로 오류를 찾았다. | [Pellen 등, arXiv:2512.07434](https://arxiv.org/abs/2512.07434) | 초록 확인 |
+| 2025–2026 | Pellen 등이 실제 통신 프로그램과 제어 장치에서 얻은 모형 77개로 1999년의 방법을 시험했다. 상태도를 끝까지 알아낼 수 있을 때는, 다 그린 뒤에야 검사하는 방법이 던지는 질문의 3.4%만으로 오류를 찾았다(2025년 공개, ASE 2026 게재). | [Pellen 등, arXiv:2512.07434](https://arxiv.org/abs/2512.07434), [ASE 2026 (DOI)](https://doi.org/10.1145/3832783.3834347) | 초록 확인 |
 
 ## 2026년 12월 현재
 

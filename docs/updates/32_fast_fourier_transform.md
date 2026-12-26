@@ -20,6 +20,7 @@
 | 2022 | Alman과 Rao가 연산 수의 상수를 $\frac{15}{4} = 3.75$로 낮췄다. 218쪽의 Cooley와 Tukey 방법은 이 상수가 5다. | [Alman & Rao, arXiv:2211.06459 (2022)](https://arxiv.org/abs/2211.06459) | 초록 확인 |
 | 2026 | 10월 6일 OpenAI가 DFT를 $O(n(\log n)^{1-\delta})$번의 연산으로 계산한다는 프리프린트를 공개했다(문서 날짜 9월 25일). $\delta = 10^{-13}$이다. 이어 다른 연구자들이 $\delta$를 0.003쯤으로 키우고 Lean 증명을 붙였다. 검증 중이다. | [OpenAI의 결과와 Lean 범위 (2026)](https://github.com/openai/math/blob/main/lean/docs/130.md) / [Yao & Liu, arXiv:2611.01257 (2026)](https://arxiv.org/abs/2611.01257) | 초록 확인 |
 | 2026 | 11월 24일 OpenAI가 DFT에 필요한 최소 연산이 $N(\log N)^{1/2+o(1)}$번이라는 프리프린트를 공개했다. 더 빠른 방법이 있다는 상한과 $\Omega(N\sqrt{\log N})$번은 필요하다는 하한을 함께 주장한다. 다항식 곱셈의 로그 지수도 같다고 한다. 검증 중이다. | [OpenAI, *The logarithmic exponent of finite Fourier transforms* (2026)](https://github.com/openai/math/tree/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026) | 초록 확인 |
+| 2026 | 12월에는 양자 푸리에 변환(1994년 Coppersmith 항목)의 게이트 수 한계를 둘러싼 논문 두 편이 나왔다. Dong과 Fan(12월 13일)은 Weak #ETH 가정 아래 정확한 $n$-큐비트 QFT에 $\Omega(n\sqrt{\log n})$개의 2-큐비트 게이트가 필요하다고 주장했다. 반대로 Mele, Eisert, Bittel(12월 21일)은 오차를 허용하는 근사 QFT를 적응형 회로로 점근적 최적인 $\Theta(n)$개 연산에 구현하는 방법을 발표했다. 둘 다 동료 심사 전이다(검증 중). | [Dong & Fan, arXiv:2612.20597](https://arxiv.org/abs/2612.20597) / [Mele, Eisert & Bittel, arXiv:2612.35432](https://arxiv.org/abs/2612.35432) | 초록 확인 |
 
 ## 2026년 12월 현재
 

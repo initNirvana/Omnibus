@@ -18,6 +18,7 @@
 | 2009 | Klein 등이 운영체제의 핵심부인 커널 seL4가 명세대로 동작한다는 것을 컴퓨터로 검사한 증명으로 보였다. C 코드 8,700줄짜리다. 저자들은 범용 운영체제 커널 전체로는 첫 증명으로 안다고 적었다. | [Klein 등, SOSP 2009](https://www.sigops.org/s/conferences/sosp/2009/papers/klein-sosp09.pdf) | 초록 확인 |
 | 2018 | ESET이 메인보드의 플래시 메모리에 숨는 악성 코드 LoJax를 공개했다. 운영체제를 다시 깔거나 하드디스크를 바꾸어도 남는다. 자세한 내용은 [60장](60_computer_viruses.md)에 있다. | [ESET, LoJax (2018-09-27)](https://www.welivesecurity.com/2018/09/27/lojax-first-uefi-rootkit-found-wild-courtesy-sednit-group/) | 원문 확인 |
 | 2021 | Windows 11이 BIOS를 대신하는 UEFI를 최소 사양으로 요구했다. UEFI는 디스크의 부트 섹터 대신 EFI 시스템 파티션이라는 구역에서 운영체제를 부르는 파일을 찾는다. | [Microsoft, Windows 11 요구 사항](https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements), [FreeBSD 설명서 uefi(8)](https://man.freebsd.org/cgi/man.cgi?query=uefi&sektion=8) | 원문 확인 |
+| 2026 | 12월에 Microsoft가 향후 Windows 11과 Windows Server의 새 판에서 구형 BIOS(Legacy BIOS) 부팅 지원을 완전히 빼고 UEFI만 지원한다고 공식 발표했다. 2027년 1월 시험판(Windows Insider Preview)부터 적용된다. | [Microsoft KB5143468 (2026-12)](https://support.microsoft.com/en-us/servicing/os/windows/docs/2026/12/kb5143468-legacy-bios-boot-support-removal-from-future-windows-releases), [Windows Insider 블로그 (2026-12-14)](https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/) | 원문 확인 |
 
 ## 2026년 12월 현재
 

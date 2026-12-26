@@ -26,7 +26,7 @@ $S(n)$은 $n$상태 기계가 빈 테이프에서 시작해 멈출 때까지 걷
 | 2024 | 7월에 `bbchallenge`가 5상태 문제를 풀었다고 발표했다. $S(5) = 47,176,870$은 증명 보조기 Coq(지금의 Rocq)로 증명했다. $\Sigma(5) = 4,098$은 그 증명에서 뽑은 기계 목록으로 계산했고 세 번 따로 재현했다. 논문은 2025년 9월에 공개했다. | [The bbchallenge Collaboration, arXiv:2509.12337](https://arxiv.org/abs/2509.12337) / [Coq-BB5](https://github.com/ccz181078/Coq-BB5) | 원문 확인 |
 | 2024 | 10월에 시작한 공개 저장소가 골드바흐 추측에 반례가 있을 때만 멈추는 25상태 기계를 Lean 4로 검증했다. 268쪽의 말이 구체적인 상태 수로 확인되었다. | [lengyijun/goldbach_tm](https://github.com/lengyijun/goldbach_tm) | 원문 확인 |
 | 2025 | 6월에 `mxdys`가 $S(6)$과 $\Sigma(6)$의 하한을 $10\uparrow\uparrow 10\uparrow\uparrow 10\uparrow\uparrow 8$까지 올렸다. 2026년 12월에도 이 기록이 최고다. | [BusyBeaverWiki, BB(6)](https://wiki.bbchallenge.org/wiki/BB%286%29) / [2025년 정리](https://wiki.bbchallenge.org/wiki/TYBR:_2025) | 원문 확인 |
-| 2026 | 멈추는지 모르는 6상태 기계가 11월 29일 목록에서 515개로 줄었다. 2023년 5월에는 1,458,704개였다. 같은 동작을 하는 기계는 하나로 묶어 셌다. 위키에 누구나 올릴 수 있는 목록이라 독립된 검증을 거친 것은 아니다. | [BusyBeaverWiki, Holdouts lists](https://wiki.bbchallenge.org/wiki/Holdouts_lists) | 원문 확인 |
+| 2026 | 멈추는지 모르는 6상태 기계가 12월 25일 목록에서 465개로 줄었다. 2023년 5월에는 1,458,704개, 2026년 11월 29일에는 515개였다. 같은 동작을 하는 기계는 하나로 묶어 셌다. 위키에 누구나 올릴 수 있는 목록이라 독립된 검증을 거친 것은 아니다. | [BusyBeaverWiki, Holdouts lists](https://wiki.bbchallenge.org/wiki/Holdouts_lists) | 원문 확인 |
 | 2026 | 12월 3일에 골드바흐 추측을 담은 기계가 19상태까지 작아졌다. AI의 도움을 받았고 Lean 증명이 붙어 있다. 기계를 줄인 것이지 추측을 푼 것은 아니다. | [google-deepmind/cryptids, 19상태 기계](https://github.com/google-deepmind/cryptids/pull/47) | 원문 확인 |
 | 2026 | 멈추는지를 ZF 공리계로 증명할 수 없는 기계가 155상태(12월 12일, Lean 확인)를 거쳐 145상태(12월 21일)까지 작아졌다. 145상태 기계는 글로 쓴 증명만 있어 검증 중이다. 대부분 AI의 도움을 받은 결과다. | [BusyBeaverWiki, Logical independence](https://wiki.bbchallenge.org/wiki/Logical_independence) | 원문 확인 |
 

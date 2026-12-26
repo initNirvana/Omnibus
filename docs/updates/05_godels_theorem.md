@@ -30,6 +30,6 @@
 
 원서(35쪽)가 예로 든 골드바흐 추측은 여전히 미해결이다. $4 \times 10^{18}$까지는 반례가 없고, 홀수에 대한 약한 추측은 증명되었다. 원래 추측이 어떤 공리계에서 증명할 수 없는 명제인지도 밝혀지지 않았다.
 
-2026년 11월에는 AI로 찾은 [리만 가설의 Lean 증명](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)이 공개되었다. Lean 재단(Lean FRO)과 Mathlib Initiative는 명제와 증명이 옳다고 확인했고, 사람이 내용을 읽는 [검토](https://arxiv.org/abs/2612.08225)는 진행 중이다. 이 검토는 읽기 쉽게 다시 쓴 증명을 803개 단위로 나누고, 두 사람이 따로 승인해야 통과로 친다. 12월 18일까지 통과한 단위는 3개다. 위에 적은 Li와 Shen의 논문도 이때 함께 공개된 일반화된 리만 가설의 증명을 이용한다. 리만 가설이 참이라고 해서 골드바흐 추측이 바로 따라 나오지는 않는다.
+2026년 11월에는 AI로 찾은 [리만 가설의 Lean 증명](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)이 공개되었다. Lean 재단(Lean FRO)과 Mathlib Initiative는 명제와 증명이 옳다고 확인했고, 사람이 내용을 읽는 [검토](https://arxiv.org/abs/2612.08225)는 진행 중이다. 이 검토는 읽기 쉽게 다시 쓴 증명을 803개 단위로 나누고, 두 사람이 따로 승인해야 통과로 친다. 공개 검토 현황([Riemann Proof Atlas](https://ahmadhassant.github.io/riemann-proof-atlas/))에 따르면 12월 26일까지 통과한 단위는 4개다. 위에 적은 Li와 Shen의 논문도 이때 함께 공개된 일반화된 리만 가설의 증명을 이용한다. 리만 가설이 참이라고 해서 골드바흐 추측이 바로 따라 나오지는 않는다.
 
 괴델의 정리 자체는 이제 Coq(현 Rocq), Isabelle/HOL, [Lean 4](https://arxiv.org/abs/2609.13780)로 검증되어 있다. 멈추는지를 ZFC로 결정할 수 없는 튜링 기계도 2016년 7,910상태에서 2026년 12월 155상태(글로 쓴 증명까지 치면 145상태)로 작아졌다.

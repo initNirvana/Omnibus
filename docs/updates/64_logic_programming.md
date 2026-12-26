@@ -21,7 +21,7 @@
 | 2000년대–2026 | 포츠담 대학교의 ASP 시스템 clingo가 충족 가능성(SAT) 솔버의 기술을 받아들였고, 조합 문제를 푸는 데 널리 쓰인다. 슈퍼컴퓨터용 패키지 관리자 Spack은 프로그램 사이의 의존 관계를 clingo로 푼다. | [Potassco](https://potassco.org/), [Gamblin et al., arXiv:2210.08404](https://arxiv.org/abs/2210.08404) | 원문 확인 |
 | 2011 | 퀴즈 쇼에서 우승한 IBM의 왓슨은 질문을 분석하는 규칙을 Prolog로 썼다. 전문가 시스템(424쪽)의 본체가 아니라 큰 시스템의 부품으로 쓰인 예다. | [Lally & Fodor (2011)](https://logicprogramming.org/2011/03/natural-language-processing-with-prolog-in-the-ibm-watson-system) | 원문 확인 |
 | 2016–2026 | Jordan 등이 Soufflé를 발표했다(2016). Prolog의 간단한 친척인 Datalog로 규칙을 쓰면 프로그램 분석기를 병렬 C++ 코드로 만들어 준다. 보안 취약점을 찾는 GitHub의 CodeQL도 자기 언어의 뜻을 Datalog를 바탕으로 정한다. | [Jordan, Scholz & Subotić, CAV 2016 (Springer)](https://link.springer.com/chapter/10.1007/978-3-319-41540-6_23), [Soufflé](https://souffle-lang.github.io/), [CodeQL 문서](https://codeql.github.com/docs/ql-language-reference/about-the-ql-language/) | 초록 확인 (Soufflé), 원문 확인 (CodeQL) |
-| 2023 | Sun 등이 Datalog를 GPU에서 돌리는 GPUlog를 발표했다. 한 프로그램 분석 문제에서는 CPU를 쓰는 Soufflé보다 최대 45배 빨랐다. 논리 프로그램에는 많은 가지를 한꺼번에 시험하는 병렬 컴퓨터가 맞는다는 425쪽의 말과 이어지는 결과다. | [Sun et al., arXiv:2311.02206](https://arxiv.org/abs/2311.02206) | 초록 확인 |
+| 2023–2025 | Sun 등이 Datalog를 GPU에서 돌리는 GPUlog를 발표했다(2023년 공개, ASPLOS 2025 게재). 한 프로그램 분석 문제에서는 CPU를 쓰는 Soufflé보다 최대 45배 빨랐다. 논리 프로그램에는 많은 가지를 한꺼번에 시험하는 병렬 컴퓨터가 맞는다는 425쪽의 말과 이어지는 결과다. | [Sun et al., ASPLOS 2025 (DOI)](https://doi.org/10.1145/3669940.3707274), [arXiv:2311.02206](https://arxiv.org/abs/2311.02206) | 초록 확인 |
 
 ## 2026년 12월 현재
 
